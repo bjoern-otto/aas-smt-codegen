@@ -1,0 +1,774 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    defaultThumbnail:
+      contentType: image/png
+      path: /aasx/files/title-page.png
+    globalAssetId: https://admin-shell.io/idta/asset/AssetInterfacesMappingConfiguration/2/0
+  displayName:
+  - language: en
+    text: Asset interface mapping configuration AAS
+  id: https://admin-shell.io/idta/aas/AssetInterfacesMappingConfiguration/2/0
+  idShort: AssetInterfaceMappingConfigurationAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/AssetInterfacesMappingConfiguration/2/0
+    type: ModelReference
+conceptDescriptions:
+- description:
+  - language: en
+    text: The AIMC 2.0 is used to describe how data is mapped from asset to AAS or
+      from AAS to AAS.
+  displayName:
+  - language: en
+    text: Asset interfaces mapping configuration
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The AIMC 2.0 is used to describe how data is mapped from asset to AAS
+          or from AAS to AAS.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AssetInterfacesMappingConfiguration
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/Submodel
+  idShort: AssetInterfacesMappingConfiguration
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: List of MappingConfigurations that each map and transform data from their
+      sources to their sinks.
+  displayName:
+  - language: en
+    text: Mapping configurations
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: List of MappingConfigurations that each map and transform data from
+          their sources to their sinks.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MappingConfigurations
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/1/0/MappingConfigurations
+  idShort: MappingConfigurations
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: A MappingConfiguration defines one logical unit of sources (inputs) and
+      sinks (outputs) that are in relation to one another. The relation can be expressed
+      via a transformation.
+  displayName:
+  - language: en
+    text: Mapping configuration
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: A MappingConfiguration defines one logical unit of sources (inputs)
+          and sinks (outputs) that are in relation to one another. The relation can
+          be expressed via a transformation.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MappingConfiguration
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration
+  idShort: MappingConfiguration
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The DefaultPollingInterval defines the default time interval in seconds
+      for fetching new data from the synchronous data sources defined in this MappingConfiguration.
+      It must be greater than zero for synchronous protocols (e.g. HTTP) that need
+      polling and is ignored for asynchronous protocols (e.g. MQTT).
+  displayName:
+  - language: en
+    text: Default polling interval
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The DefaultPollingInterval defines the default time interval in seconds
+          for fetching new data from the synchronous data sources defined in this
+          MappingConfiguration. It must be greater than zero for synchronous protocols
+          (e.g. HTTP) that need polling and is ignored for asynchronous protocols
+          (e.g. MQTT).
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DefaultPollingInterval
+      unit: s
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/DefaultPollingInterval
+  idShort: DefaultPollingInterval
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The transformation allows for transforming incoming data before writing
+      it to the sinks. The transformation must contain an "aimc_main(sources)" entrypoint
+      function in Lua.
+  displayName:
+  - language: en
+    text: Transformation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The transformation allows for transforming incoming data before writing
+          it to the sinks. The transformation must contain an "aimc_main(sources)"
+          entrypoint function in Lua.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Transformation
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Transformation
+  idShort: Transformation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This list includes all data sources that are used in this MappingConfiguration.
+  displayName:
+  - language: en
+    text: Sources
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This list includes all data sources that are used in this MappingConfiguration.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Sources
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sources
+  idShort: Sources
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: A data source is defined by a Source reference, PollingInterval and SourceId.
+  displayName:
+  - language: en
+    text: Source
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: A data source is defined by a Source reference, PollingInterval and
+          SourceId.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Source
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source
+  idShort: Source
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This holds a reference to the respective SubmodelElement used as data source.
+      A data source can be any SubmodelElement including those defined in the InteractionMetadata
+      of AID Submodels for fetching live-data from assets.
+  displayName:
+  - language: en
+    text: Source
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This holds a reference to the respective SubmodelElement used as data
+          source. A data source can be any SubmodelElement including those defined
+          in the InteractionMetadata of AID Submodels for fetching live-data from
+          assets.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Source
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source/Source
+  idShort: Source
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The PollingInterval defines the time interval in seconds for fetching new
+      data from the given synchronous data source. It must be greater than zero for
+      synchronous protocols (e.g. HTTP) that need polling and is ignored for asynchronous
+      protocols (e.g. MQTT). It overwrites the DefaultPollingInterval of the respective
+      MappingConfiguration of this source.
+  displayName:
+  - language: en
+    text: Polling interval
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The PollingInterval defines the time interval in seconds for fetching
+          new data from the given synchronous data source. It must be greater than
+          zero for synchronous protocols (e.g. HTTP) that need polling and is ignored
+          for asynchronous protocols (e.g. MQTT). It overwrites the DefaultPollingInterval
+          of the respective MappingConfiguration of this source.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PollingInterval
+      unit: s
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source/PollingInterval
+  idShort: PollingInterval
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is a unique and non-empty identifier that facilitates data access in
+      the Lua transformation or establishes a relationship to a corresponding sink
+      when no transformation is given. It must only be unique with respect to the
+      Sources-list of the parent MappingConfiguration and not globally.
+  displayName:
+  - language: en
+    text: Source ID
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is a unique and non-empty identifier that facilitates data access
+          in the Lua transformation or establishes a relationship to a corresponding
+          sink when no transformation is given. It must only be unique with respect
+          to the Sources-list of the parent MappingConfiguration and not globally.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SourceId
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source/SourceId
+  idShort: SourceId
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This list includes all data sinks that are used in this MappingConfiguration.
+  displayName:
+  - language: en
+    text: Sinks
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This list includes all data sinks that are used in this MappingConfiguration.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Sinks
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sinks
+  idShort: Sinks
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: A data sink is defined by a Sink reference and SinkId.
+  displayName:
+  - language: en
+    text: Sink
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: A data sink is defined by a Sink reference and SinkId.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Sink
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink
+  idShort: Sink
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This holds a reference to the respective SubmodelElement used as data sink
+      for live-data.
+  displayName:
+  - language: en
+    text: Sink
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This holds a reference to the respective SubmodelElement used as data
+          sink for live-data.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Sink
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/Sink
+  idShort: Sink
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is a unique and non-empty identifier that facilitates data writing
+      in the Lua transformation or establishes a relationship to a corresponding source
+      when no transformation is given. It must only be unique with respect to the
+      Sinks-list of the containing MappingConfiguration and not globally.
+  displayName:
+  - language: en
+    text: Sink ID
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is a unique and non-empty identifier that facilitates data writing
+          in the Lua transformation or establishes a relationship to a corresponding
+          source when no transformation is given. It must only be unique with respect
+          to the Sinks-list of the containing MappingConfiguration and not globally.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SinkId
+  id: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId
+  idShort: SinkId
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/IDTA 02027-2-0
+    version: '2'
+  description:
+  - language: en
+    text: The AIMC 2.0 is used to describe how data is mapped from asset to AAS or
+      from AAS to AAS.
+  displayName:
+  - language: en
+    text: Asset interfaces mapping configuration
+  id: https://admin-shell.io/idta/SubmodelTemplate/AssetInterfacesMappingConfiguration/2/0
+  idShort: AssetInterfacesMappingConfiguration
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/Submodel
+    type: ExternalReference
+  submodelElements:
+  - description:
+    - language: en
+      text: List of MappingConfigurations that each map and transform data from their
+        sources to their sinks.
+    displayName:
+    - language: en
+      text: Mapping configurations
+    idShort: MappingConfigurations
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/1/0/MappingConfigurations
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: A MappingConfiguration defines one logical unit of sources (inputs)
+          and sinks (outputs) that are in relation to one another. The relation can
+          be expressed via a transformation.
+      displayName:
+      - language: en
+        text: Mapping configuration
+      idShort: MappingConfiguration
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: The DefaultPollingInterval defines the default time interval in seconds
+            for fetching new data from the synchronous data sources defined in this
+            MappingConfiguration. It must be greater than zero for synchronous protocols
+            (e.g. HTTP) that need polling and is ignored for asynchronous protocols
+            (e.g. MQTT).
+        displayName:
+        - language: en
+          text: Default polling interval
+        idShort: DefaultPollingInterval
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/DefaultPollingInterval
+          type: ExternalReference
+        value: '1.0'
+        valueType: xs:double
+      - contentType: text/plain
+        description:
+        - language: en
+          text: The transformation allows for transforming incoming data before writing
+            it to the sinks. The transformation must contain an "aimc_main(sources)"
+            entrypoint function in Lua.
+        displayName:
+        - language: en
+          text: Transformation
+        idShort: Transformation
+        modelType: Blob
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Transformation
+          type: ExternalReference
+      - description:
+        - language: en
+          text: This list includes all data sources that are used in this MappingConfiguration.
+        displayName:
+        - language: en
+          text: Sources
+        idShort: Sources
+        modelType: SubmodelElementList
+        orderRelevant: false
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sources
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: A data source is defined by a Source reference, PollingInterval
+              and SourceId.
+          displayName:
+          - language: en
+            text: Source
+          idShort: Source
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: This holds a reference to the respective SubmodelElement used
+                as data source. A data source can be any SubmodelElement including
+                those defined in the InteractionMetadata of AID Submodels for fetching
+                live-data from assets.
+            displayName:
+            - language: en
+              text: Source
+            idShort: Source
+            modelType: ReferenceElement
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source/Source
+              type: ExternalReference
+          - description:
+            - language: en
+              text: The PollingInterval defines the time interval in seconds for fetching
+                new data from the given synchronous data source. It must be greater
+                than zero for synchronous protocols (e.g. HTTP) that need polling
+                and is ignored for asynchronous protocols (e.g. MQTT). It overwrites
+                the DefaultPollingInterval of the respective MappingConfiguration
+                of this source.
+            displayName:
+            - language: en
+              text: Polling interval
+            idShort: PollingInterval
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source/PollingInterval
+              type: ExternalReference
+            value: '1.0'
+            valueType: xs:double
+          - description:
+            - language: en
+              text: This is a unique and non-empty identifier that facilitates data
+                access in the Lua transformation or establishes a relationship to
+                a corresponding sink when no transformation is given. It must only
+                be unique with respect to the Sources-list of the parent MappingConfiguration
+                and not globally.
+            displayName:
+            - language: en
+              text: Source ID
+            idShort: SourceId
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source/SourceId
+              type: ExternalReference
+            valueType: xs:string
+      - description:
+        - language: en
+          text: This list includes all data sinks that are used in this MappingConfiguration.
+        displayName:
+        - language: en
+          text: Sinks
+        idShort: Sinks
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sinks
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: A data sink is defined by a Sink reference and SinkId.
+          displayName:
+          - language: en
+            text: Sink
+          idShort: Sink
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: This holds a reference to the respective SubmodelElement used
+                as data sink for live-data.
+            displayName:
+            - language: en
+              text: Sink
+            idShort: Sink
+            modelType: ReferenceElement
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/Sink
+              type: ExternalReference
+          - description:
+            - language: en
+              text: This is a unique and non-empty identifier that facilitates data
+                writing in the Lua transformation or establishes a relationship to
+                a corresponding source when no transformation is given. It must only
+                be unique with respect to the Sinks-list of the containing MappingConfiguration
+                and not globally.
+            displayName:
+            - language: en
+              text: Sink ID
+            idShort: SinkId
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink/SinkId
+              type: ExternalReference
+            valueType: xs:string

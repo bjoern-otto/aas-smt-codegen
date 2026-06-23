@@ -1,0 +1,5096 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    defaultThumbnail:
+      contentType: image/png
+      path: /aasx/files/IDTA-02032-1-0_Submodel-Inspecon-Documents-of-Steel-Products-Title.png
+    globalAssetId: https://admin-shell.io/idta/asset/InspectionDocumentsOfSteelProduct/1/0
+  id: https://admin-shell.io/idta/aas/InspectionDocumentsOfSteelProduct/1/0
+  idShort: InspectionDocumentsOfSteelProductsAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/InspectionDocumentsOfSteelProducts/1/0
+    type: ModelReference
+conceptDescriptions:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of tungsten in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_W
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_W/1/0
+  idShort: MassFraction_W
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of vanadium in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_V
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_V/1/0
+  idShort: MassFraction_V
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of titanium in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Ti
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Ti/1/0
+  idShort: MassFraction_Ti
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of tantalum in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Ta
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Ta/1/0
+  idShort: MassFraction_Ta
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of silicon in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Si
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Si/1/0
+  idShort: MassFraction_Si
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of sulfur in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_S
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_S/1/0
+  idShort: MassFraction_S
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of lead in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Pb
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Pb/1/0
+  idShort: MassFraction_Pb
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of phosphorus in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_P
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_P/1/0
+  idShort: MassFraction_P
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of nickel in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Ni
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Ni/1/0
+  idShort: MassFraction_Ni
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of niobium in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Nb
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Nb/1/0
+  idShort: MassFraction_Nb
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of nitrogen in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_N
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_N/1/0
+  idShort: MassFraction_N
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of molybdenum in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Mo
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Mo/1/0
+  idShort: MassFraction_Mo
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of manganese in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Mn
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Mn/1/0
+  idShort: MassFraction_Mn
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of copper in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Cu
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Cu/1/0
+  idShort: MassFraction_Cu
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of chromium in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Cr
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Cr/1/0
+  idShort: MassFraction_Cr
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of carbon in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_C
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_C/1/0
+  idShort: MassFraction_C
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of beryllium in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Be
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Be/1/0
+  idShort: MassFraction_Be
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Mass fraction of aluminum in the alloy, measured during chemical analysis.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MassFraction_Al
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Al/1/0
+  idShort: MassFraction_Al
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: DATE
+      definition:
+      - language: en
+        text: An OrderDate refers to the specific date on which the order was placed.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: OrderDate
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/OrderDate/1/0
+  idShort: OrderDate
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: A DeliveryNoteNumber is a unique identifier assigned to a specific delivery
+          note, which is a document accompanying a shipment of goods.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DeliveryNoteNumber
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/DeliveryNoteNumber/1/0
+  idShort: DeliveryNoteNumber
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: DATE
+      definition:
+      - language: en
+        text: The DateOfIssue refers to the specific date when an inspection document
+          is officially approved as meeting the defined specifications or standards.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DateOfIssue
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/DateOfIssue/1/0
+  idShort: DateOfIssue
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: BOOLEAN
+      definition:
+      - language: en
+        text: The StatementOfCompliance refers to a formal declaration confirming
+          that a steel product complies with specified requirements, regulations,
+          standards, or contractual obligations.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: StatementOfCompliance
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/StatementOfCompliance/1/0
+  idShort: StatementOfCompliance
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The OriginatorOfDocument refers to the individual, entity, or source
+          responsible for making the StatementOfCompliance.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: OriginatorOfDocument
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/OriginatorOfDocument/1/0
+  idShort: OriginatorOfDocument
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The CE marking, with which the manufacturer declares that the product
+          complies with the applicable requirements.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CEMarking
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/CEMarking/1/0
+  idShort: CEMarking
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The identification number of the Notified body. Refer to https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:31993L0068:en:HTML
+          and https://ec.europa.eu/growth/tools-databases/nando/index.cfm?fuseaction=notifiedbody.main.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CENotifiedBodyNumber
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/CENotifiedBodyNumber/1/0
+  idShort: CENotifiedBodyNumber
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The TheoreticalMass typically denotes the calculated or predicted mass
+          of a steel product based on theoretical models, formulas or equations.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TheoreticalMass
+      shortName:
+      - language: en
+        text: kilogram
+      unit: kg
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA594
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TheoreticalMass/1/0
+  idShort: TheoreticalMass
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The year when the declaration of conformance was issued.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CEYear
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/CEYear/1/0
+  idShort: CEYear
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The declaration of conformance document number.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CENumber
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/CENumber/1/0
+  idShort: CENumber
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The CE image as base64 encoded png file.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CEImage
+      value: data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABACAMAAACtO5DNAAAAmVBMVEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAjHWqVAAAAMnRSTlMAzexb/E0FmyQJ+NLj3/Hn2qynhlOiuZJ8VzsqFQyf1caPjG5CMCEP9b6wgHVpHZRHHxEaALYAAAHuSURBVFjDxZjZcoMwDEUNYQ0QAoSUACFbsy9t9f8f14d2bIfgIjOj6X2+PgO2LEtiKh3tollH5tgyI5vh5Y2yJAgn1smMug1VZljANUJiHbsJQajD4d8N4MKjDxuTr+hGL28xgD66yvlvqtCLEEAfvdxysAr9mAMMQNth17JniwkD0M4GoA99BRiArtfQh3ZcGII+TKEP7STwInOdNG5zeWdqeTG0ZU3nqevmc+5pf/Mknx1Yr+qotSy4ln7Lkz07jIXPEFoGIGvs7jvC58mywmaNFGTljw7LlynvVeYgyXcZHHUfyVk+uxKd5cYgdDl2ekaSZeoxrOSr+6FIzbFErtHkmUTeKDyFsMQeQ2sllqWqCDLFCZZsyEcbqkjdCU/G8DJEOFcqTyDi2cGT98BVIDw2w2vLV4V+vydgGhJRtWP9+7HQIFcijyk/uu7x9J69i4ihlGlIZHd1Ni8G7Qfjb8vJQeRFT4PsWDyojRfd2pE/YRry4A+9/Zoiflt10CUGzRPIWQf9iUHzdJ7ooGeEaMIN+a9jJAw+witDcNEJ0hNdUqV8CggfMMpnl7JYICxxKAszynKStAimLN1JGw7SNom4uaNvSQkbacL2n2BoQTBqoRsQ0Y+16Idx9CNE+sEn/bhWDJnznyFzOHDI/A3NAGlA3stefgAAAABJRU5ErkJggg==
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/CEImage/1/0
+  idShort: CEImage
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The LocationOfSample specifies the location for the sample collection.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: LocationOfSample
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/LocationOfSample/1/0
+  idShort: LocationOfSample
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: DirectionOfSample refers to the orientation or specific alignment of
+          a sample taken from a steel product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DirectionOfSample
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/DirectionOfSample/1/0
+  idShort: DirectionOfSample
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The TestTemperature refers to the specific temperature at which a test
+          or experiment is conducted.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TestTemperature
+      shortName:
+      - language: en
+        text: degree Celsius
+      unit: "\xB0C"
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA033
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TestTemperature/1/0
+  idShort: TestTemperature
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The SMC TensileTest refers to a mechanical test commonly performed to
+          assess the strength and ductility of a steel product, in which the steel
+          product is subjected to a controlled pulling force until breakage.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TensileTest
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TensileTest/1/0
+  idShort: TensileTest
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The SampleShape refers to the physical form or geometry of a steel product
+          used for testing, analysis, or experimentation.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SampleShape
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/SampleShape/1/0
+  idShort: SampleShape
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The YieldOrProofStrengthMean refers to the average yield of proof strength
+          of a steel product, which describes the stress at which a steel product
+          begins to deform plastically.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: YieldOrProofStrengthMean
+      shortName:
+      - language: en
+        text: megapascal
+      unit: MPa
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA215
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/YieldOrProofStrengthMean/1/0
+  idShort: YieldOrProofStrengthMean
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The TensileStrengthMean refers to the average value of the tensile strength
+          of a steel product, which describes the stress a material can withstand
+          while being stretched or pulled before breaking.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TensileStrengthMean
+      shortName:
+      - language: en
+        text: megapascal
+      unit: MPa
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA215
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TensileStrengthMean/1/0
+  idShort: TensileStrengthMean
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The ElongationAfterFractureMean refers to the average percentage of
+          elongation or strain a steel product undergoes until the point of fracture
+          during a tensile test.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ElongationAfterFractureMean
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ElongationAfterFractureMean/1/0
+  idShort: ElongationAfterFractureMean
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: YieldOrProofStrengthIndividualValues refers to the specific measured
+          values of yield strength or proof strength obtained from individual tests
+          conducted on a steel product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: YieldOrProofStrengthIndividualValues
+      shortName:
+      - language: en
+        text: megapascal
+      unit: MPa
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA215
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/YieldOrProofStrengthInidivualValues/1/0
+  idShort: YieldOrProofStrengthIndividualValues
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: TensileStrengthIndividualValues refers to the specific measured values
+          of tensile strength obtained from individual tests conducted on a steel
+          product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TensileStrengthIndividualValues
+      shortName:
+      - language: en
+        text: megapascal
+      unit: MPa
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA215
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TensileStrengthIndividualValues/1/0
+  idShort: TensileStrengthIndividualValues
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: ElongationAfterFractureIndividualValues refers to the specific measured
+          values of elongation or strain observed in individual samples until the
+          point of breakage during a tensile test.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ElongationAfterFractureIndividualValues
+      shortName:
+      - language: en
+        text: percent
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA000
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ElongationAfterFractureIndividualValues/1/0
+  idShort: ElongationAfterFractureIndividualValues
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The SMC HardnessTest describes a type of mechanical test performed to
+          evaluate the resistance of a steel product to indentation or penetration
+          by another object.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: HardnessTest
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/HardnessTest/1/0
+  idShort: HardnessTest
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The HardnessTestingMethod refers to the specific technique or procedure
+          used to assess the hardness of a steel product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: HardnessTestingMethod
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/HardnessTestingMethod/1/0
+  idShort: HardnessTestingMethod
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: HardnessMean refers to the average hardness value obtained from multiple
+          measurements or tests conducted.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: HardnessMean
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/HardnessMean/1/0
+  idShort: HardnessMean
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: HardnessIndividualValues refer to the specific measured hardness values
+          obtained from individual tests conducted.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: HardnessIndividualValues
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/HardnessIndividualValues/1/0
+  idShort: HardnessIndividualValues
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The SMC NotchImpactTest describes a mechanical test used to assess the
+          toughness and impact resistance of a steel product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NotchImpactTest
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactTest/1/0
+  idShort: NotchImpactTest
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Describes the specific notch impact test specimen type.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SampleType
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/SampleType/1/0
+  idShort: SampleType
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: SampleWidth refers to the width dimension of a sample.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SampleWidth
+      shortName:
+      - language: en
+        text: millimetre
+      unit: mm
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA862
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/SampleWidth/1/0
+  idShort: SampleWidth
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: NotchImpactStrengthMean refers to the average value of the notch impact
+          strength obtained from multiple tests conducted on samples using a notch
+          impact test. This value is the total energy required per unit cross-sectional
+          area.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NotchImpactStrengthMean
+      unit: "J/cm\xB2"
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAB188
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactStrengthMean/1/0
+  idShort: NotchImpactStrengthMean
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: NotchImpactStrengthIndividualValues refer to the specific measured values
+          of notch impact strength obtained from individual tests conducted on samples
+          using a notch impact test. This value is the total energy required per unit
+          cross-sectional area.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NotchImpactStrengthIndividualValues
+      unit: "J/cm\xB2"
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAB188
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactStrengthIndividualValues/1/0
+  idShort: NotchImpactStrengthIndividualValues
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The properties of NotchImpactWorkIndividualValues refer to the specific
+          measured values of notch impact work obtained from individual tests conducted
+          on samples using a notch impact test. This value is the total energy required.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NotchImpactWorkIndividualValues
+      shortName:
+      - language: en
+        text: joule
+      unit: J
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA172
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactWorkIndividualValues/1/0
+  idShort: NotchImpactWorkIndividualValues
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The property NotchImpactWorkMean refers to the average value of the
+          notch impact work obtained from multiple tests conducted on samples using
+          a notch impact test. This value is the total energy required.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NotchImpactWorkMean
+      shortName:
+      - language: en
+        text: joule
+      unit: J
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA172
+        type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactWorkMean/1/0
+  idShort: NotchImpactWorkMean
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The SteelmakingProcess refers to the metallurgic process, e.g. the basic
+          oxygen process or the electric furnace process.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SteelmakingProcess
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/SteelmakingProcess/1/0
+  idShort: SteelmakingProcess
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Manufacturer is the producer of the product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Manufacturer/1/0
+  idShort: Manufacturer
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Customer is the purchaser of the product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Customer
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Customer/1/0
+  idShort: Customer
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Purchaser is the buyer of the product who has placed the order and who
+          receives the invoice.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Purchaser
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Purchaser/1/0
+  idShort: Purchaser
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Consignee is the receiver of the product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Consignee
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Consignee/1/0
+  idShort: Consignee
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: ConsigneeOfCertificate is the receiver of the inspection documents.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConsigneeOfCertificate
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ConsigneeOfCertificate/1/0
+  idShort: ConsigneeOfCertificate
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: "Describes the role of the customer listed in the \u201CCustomer\u201D\
+          \ SMC. Allowed Values are \"Purchaser\", \"Consignee\" and \"ConsigneeOfCertificate\"\
+          ."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CustomerRole
+      valueList:
+        valueReferencePairs:
+        - value: Purchaser
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Purchaser/1/0
+            type: ExternalReference
+        - value: Consignee
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Consignee/1/0
+            type: ExternalReference
+        - value: ConsigneeOfCertificate
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ConsigneeOfCertificate/1/0
+            type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/CustomerRole/1/0
+  idShort: CustomerRole
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: OrderData contains relevant information of the order.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: OrderData
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/OrderData/1/0
+  idShort: OrderData
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: ManufacturerOrderNumber is the identifier of the order determined by
+          the manufacturer who receives the order.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ManufacturerOrderNumber
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ManufacturerOrderNumber/1/0
+  idShort: ManufacturerOrderNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Validation contains data of the confirmation of compliance of the product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Validation
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Validation/1/0
+  idShort: Validation
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: ProductData contains relevant information of the ordered product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ProductData
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ProductData/1/0
+  idShort: ProductData
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: PurchaserArticleNumber ist the identifier of the product determined
+          by the customer.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PurchaserArticleNumber
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/PurchaserArticleNumber/1/0
+  idShort: PurchaserArticleNumber
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: AdditionalProductRequirements contain additional information about the
+          product, which are not included in the ProductDescription property.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AdditionalProductRequirements
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/AdditionalProductRequirements/1/0
+  idShort: AdditionalProductRequirements
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: MaterialAdditionalInformation contain additional information about the
+          material, which are in addition to the material short name code symbols.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaterialAdditionalInformation
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MaterialAdditionalInformation/1/0
+  idShort: MaterialAdditionalInformation
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: Refers to the ordered amount of pieces of the product.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NumberOfPieces
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NumberOfPieces/1/0
+  idShort: NumberOfPieces
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: The TypeOfInspectionDocument property specifies according to EN 10204,
+          whether the products meet the requirements on the basis of specific or unspecific
+          tests.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfInspectionDocument
+      valueList:
+        valueReferencePairs:
+        - value: '2.1'
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TypeOfInspectionDocument/2.1/1/0
+            type: ExternalReference
+        - value: '2.2'
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TypeOfInspectionDocument/2.2/1/0
+            type: ExternalReference
+        - value: '3.1'
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TypeOfInspectionDocument/3.1/1/0
+            type: ExternalReference
+        - value: '3.2'
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TypeOfInspectionDocument/3.2/1/0
+            type: ExternalReference
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TypeOfInspectionDocument/1/0
+  idShort: TypeOfInspectionDocument
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  displayName:
+  - language: en
+    text: '2.1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: 'The TypeOfInspectionDocument type 2.1 is specified in EN 10204 as "Declaration
+          of compliance with the order". '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfInspectionDocument/2.1
+      shortName:
+      - language: en
+        text: '2.1'
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TypeOfInspectionDocument/2.1/1/0
+  idShort: TypeOfInspectionDocument_2_1
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  displayName:
+  - language: en
+    text: '2.2'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: 'The TypeOfInspectionDocument type 2.2 is specified in EN 10204 as "Test
+          report". '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfInspectionDocument/2.2
+      shortName:
+      - language: en
+        text: '2.2'
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TypeOfInspectionDocument/2.2/1/0
+  idShort: TypeOfInspectionDocument_2_2
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  displayName:
+  - language: en
+    text: '3.1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: The TypeOfInspectionDocument type 3.1 is specified in EN 10204 as "Inspection
+          certificate 3.1".
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfInspectionDocument/3.1
+      shortName:
+      - language: en
+        text: '3.1'
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TypeOfInspectionDocument/3.1/1/0
+  idShort: TypeOfInspectionDocument_3_1
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  displayName:
+  - language: en
+    text: '3.2'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: The TypeOfInspectionDocument type 3.2 is specified in EN 10204 as "Inspection
+          certificate 3.2".
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfInspectionDocument/3.2
+      shortName:
+      - language: en
+        text: '3.2'
+  id: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TypeOfInspectionDocument/3.2/1/0
+  idShort: TypeOfInspectionDocument_3_2
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta/02032-1-0
+    version: '1'
+  displayName:
+  - language: de
+    text: "Pr\xFCfbescheinigung f\xFCr Stahlprodukte"
+  - language: en
+    text: Inspection Documents for Steel Products
+  id: https://admin-shell.io/idta/SubmodelTemplate/InspectionDocumentsOfSteelProducts/1/0
+  idShort: InspectionDocumentsOfSteelProducts
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: https://admin-shell.io/idta/SubmodelTemplate/InspectionDocumentsOfSteelProducts/1/0
+    type: ExternalReference
+  submodelElements:
+  - displayName:
+    - language: de
+      text: Hersteller
+    - language: en
+      text: Manufacturer
+    idShort: Manufacturer
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Manufacturer/1/0
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: de
+        text: Firmenname
+      - language: en
+        text: Company Name
+      idShort: CompanyName
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO677#003
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: "Stra\xDFe"
+      - language: en
+        text: Street
+      idShort: Street
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABL858#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Postleitzahl
+      - language: en
+        text: ZIP Code
+      idShort: ZIPCode
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABL861#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Stadt
+      - language: en
+        text: City
+      idShort: City
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABL860#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: "L\xE4ndercode"
+      - language: en
+        text: National Code
+      idShort: NationalCode
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABL863#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Mailadresse
+      - language: en
+        text: Mail Address
+      idShort: MailAddress__00__
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABA042#003
+        type: ExternalReference
+      valueType: xs:string
+  - displayName:
+    - language: de
+      text: Kunde
+    - language: en
+      text: Customer
+    idShort: Customer__00__
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: OneToMany
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Customer/1/0
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: de
+        text: Firmenname
+      - language: en
+        text: Company Name
+      idShort: CompanyName
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO677#003
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Kundenrolle
+      - language: en
+        text: Customer Role
+      idShort: CustomerRole
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/AllowedValue/1/0
+          type: ExternalReference
+        type: SMT/AllowedValue1
+        value: Purchaser
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Purchaser/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/AllowedValue/1/0
+          type: ExternalReference
+        type: SMT/AllowedValue2
+        value: Consignee
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Consignee/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/AllowedValue/1/0
+          type: ExternalReference
+        type: SMT/AllowedValue3
+        value: ConsigneeOfCertificate
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ConsigneeOfCertificate/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/CustomerRole/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: "Stra\xDFe"
+      - language: en
+        text: Street
+      idShort: Street
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: OneToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABL858#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Postleitzahl
+      - language: en
+        text: ZIP Code
+      idShort: ZIPCode
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABL861#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Stadt
+      - language: en
+        text: City
+      idShort: City
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABL860#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: "L\xE4ndercode"
+      - language: en
+        text: National Code
+      idShort: NationalCode
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABL863#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Mailadresse
+      - language: en
+        text: Mail Address
+      idShort: MailAddress__00__
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#07-ABA042#003
+        type: ExternalReference
+      valueType: xs:string
+  - displayName:
+    - language: de
+      text: Auftragsdaten
+    - language: en
+      text: Order Data
+    idShort: OrderData
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/OrderData/1/0
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: de
+        text: "Art der Pr\xFCfbescheinigung (DIN EN 10204)"
+      - language: en
+        text: Type Of Inspection Document (EN 10204)
+      idShort: TypeOfInspectionDocument
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/KindOfInspectionDocument/1/0
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAZ530#003
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Auftragsdatum
+      - language: en
+        text: Order Date
+      idShort: OrderDate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/OrderDate/1/0
+        type: ExternalReference
+      valueType: xs:date
+    - displayName:
+      - language: de
+        text: Werkauftragsnummer
+      - language: en
+        text: Manufacturer Order Number
+      idShort: ManufacturerOrderNumber
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ManufacturerOrderNumber/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Kundenbestellnummer
+      - language: en
+        text: Purchaser Order Number
+      idShort: PurchaserOrderNumber
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABF517#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Lieferscheinnummer
+      - language: en
+        text: Delivery Note Number
+      idShort: DeliveryNoteNumber
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/DeliveryNoteNumber/1/0
+        type: ExternalReference
+      valueType: xs:string
+  - displayName:
+    - language: de
+      text: Produktdaten
+    - language: en
+      text: Product Data
+    idShort: ProductData
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ProductData/1/0
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: de
+        text: Produktnummer des Herstellers
+      - language: en
+        text: Manufacturer Product Number
+      idShort: ManufacturerProductNumber
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO689#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Artikelnummer des Kunden
+      - language: en
+        text: Purchaser Article Number
+      idShort: PurchaserArticleNumber
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/PurchaserArticleNumber/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Erzeugnisbeschreibung
+      - language: en
+        text: Product Description
+      idShort: ProductDescription
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAU734#002
+        type: ExternalReference
+    - displayName:
+      - language: de
+        text: "Zus\xE4tzliche Produktanforderungen"
+      - language: en
+        text: Additional Product Requirements
+      idShort: AdditionalProductRequirements
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/AdditionalProductRequirements/1/0
+        type: ExternalReference
+    - displayName:
+      - language: de
+        text: Chargennummer
+      - language: en
+        text: Batch Number
+      idShort: BatchNumber
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAQ196#002
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Werkstoffnummer
+      - language: en
+        text: Material Number
+      idShort: MaterialNumber
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAZ538#003
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Materialkurzname
+      - language: en
+        text: Material Short Name
+      idShort: MaterialShortName
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAZ536#003
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: "Zus\xE4tzliche Informationen zum Material"
+      - language: en
+        text: Material Additional Information
+      idShort: MaterialAdditionalInformation
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MaterialAdditionalInformation/1/0
+        type: ExternalReference
+    - displayName:
+      - language: de
+        text: "St\xFCckzahl"
+      - language: en
+        text: Number of Pieces
+      idShort: NumberOfPieces
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NumberOfPieces/1/0
+        type: ExternalReference
+      valueType: xs:positiveInteger
+    - displayName:
+      - language: de
+        text: Theoretische Masse
+      - language: en
+        text: Theoretical Mass
+      idShort: TheoreticalMass
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TheoreticalMass/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Ist-Masse
+      - language: en
+        text: Actual Mass
+      idShort: ActualMass
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAZ533#002
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Halbzeugspezifikation
+      - language: en
+        text: Specification of semi-finished Product
+      idShort: SemiFinishedProductSpecification
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#01-AGO030#002
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: de
+          text: Rohr
+        - language: en
+          text: Tube
+        idShort: Tube
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/EitherOr
+          value: SemiFinishedProductSpecification
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#01-AGU746#002
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: de
+            text: "Wandst\xE4rke"
+          - language: en
+            text: Wall Thickness
+          idShort: WallThickness
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAG269#006
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: "Au\xDFendurchmesser"
+          - language: en
+            text: Outer Diameter
+          idShort: OuterDiameter
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABG720#002
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: "L\xE4nge"
+          - language: en
+            text: Length
+          idShort: Length
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA018#008
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Normreferenz
+          - language: en
+            text: Standard Reference
+          idShort: StandardReference
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAZ523#004
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: de
+          text: Rechteckrohr
+        - language: en
+          text: Rectangular Tube
+        idShort: RectangularTube
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/EitherOr
+          value: SemiFinishedProductSpecification
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#01-AGV504#005
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: de
+            text: "Wandst\xE4rke"
+          - language: en
+            text: Wall Thickness
+          idShort: WallThickness
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAG269#006
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: "H\xF6he"
+          - language: en
+            text: Height
+          idShort: Height
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA020#011
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Breite
+          - language: en
+            text: Width
+          idShort: Width
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAF016#007
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: "L\xE4nge"
+          - language: en
+            text: Length
+          idShort: Length
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA018#008
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Normreferenz
+          - language: en
+            text: Standard Reference
+          idShort: StandardReference
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAZ523#004
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: de
+          text: Rundstahl
+        - language: en
+          text: Round Bar
+        idShort: RoundBar
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/EitherOr
+          value: SemiFinishedProductSpecification
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#01-AGV490#005
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: de
+            text: "Au\xDFendurchmesser"
+          - language: en
+            text: Outer Diameter
+          idShort: OuterDiameter
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABG720#002
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: "L\xE4nge"
+          - language: en
+            text: Length
+          idShort: Length
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA018#008
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Normreferenz
+          - language: en
+            text: Standard Reference
+          idShort: StandardReference
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAZ523#004
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: de
+          text: Sechskantstahl
+        - language: en
+          text: Hexagonal Bar
+        idShort: HexagonalBar
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/EitherOr
+          value: SemiFinishedProductSpecification
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#01-AGV493#005
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: de
+            text: "Schl\xFCsselweite"
+          - language: en
+            text: Width Across Flats
+          idShort: WidthAcrossFlats
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAA103#008
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: "L\xE4nge"
+          - language: en
+            text: Length
+          idShort: Length
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA018#008
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Normreferenz
+          - language: en
+            text: Standard Reference
+          idShort: StandardReference
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAZ523#004
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: de
+          text: Rechteckstab
+        - language: en
+          text: RectangularBar
+        idShort: RectangularBar
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/EitherOr
+          value: SemiFinishedProductSpecification
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#01-AGV492#005
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: de
+            text: "H\xF6he"
+          - language: en
+            text: Height
+          idShort: Height
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA020#011
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Breite
+          - language: en
+            text: Width
+          idShort: Width
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAF016#007
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: "L\xE4nge"
+          - language: en
+            text: Length
+          idShort: Length
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA018#008
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Normreferenz
+          - language: en
+            text: Standard Reference
+          idShort: StandardReference
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAZ523#004
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: de
+          text: Metallblech
+        - language: en
+          text: Sheet Metal
+        idShort: SheetMetal
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/EitherOr
+          value: SemiFinishedProductSpecification
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#01-AGU743#002
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: de
+            text: Dicke
+          - language: en
+            text: Thickness
+          idShort: Thickness
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAV127#003
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Breite
+          - language: en
+            text: Width
+          idShort: Width
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAF016#007
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: "L\xE4nge"
+          - language: en
+            text: Length
+          idShort: Length
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA018#008
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Normreferenz
+          - language: en
+            text: Standard Reference
+          idShort: StandardReference
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAZ523#004
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: de
+          text: Profil
+        - language: en
+          text: Profile
+        idShort: Profile
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/EitherOr
+          value: SemiFinishedProductSpecification
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#01-AGU744#002
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: de
+            text: Profilbezeichnung
+          - language: en
+            text: Profile Specification
+          idShort: ProfileSpecification
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAZ528#005
+            type: ExternalReference
+          valueType: xs:string
+        - displayName:
+          - language: de
+            text: "H\xF6he"
+          - language: en
+            text: Height
+          idShort: Height
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA020#011
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Breite
+          - language: en
+            text: Width
+          idShort: Width
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAF016#007
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: "L\xE4nge"
+          - language: en
+            text: Length
+          idShort: Length
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAA018#008
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: de
+            text: Normreferenz
+          - language: en
+            text: Standard Reference
+          idShort: StandardReference
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAZ523#004
+            type: ExternalReference
+          valueType: xs:string
+    - contentType: application/pdf
+      displayName:
+      - language: de
+        text: Zeichnung
+      - language: en
+        text: Drawing
+      idShort: Drawing__00__
+      modelType: Blob
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAQ318#002
+        type: ExternalReference
+  - displayName:
+    - language: de
+      text: "Mechanische Pr\xFCfungen"
+    - language: en
+      text: Mechanical Tests
+    idShort: MechanicalTests
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#01-AKG420#020
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: de
+        text: Zugversuch
+      - language: en
+        text: Tensile Test
+      idShort: TensileTest__00__
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TensileTest/1/0
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: de
+          text: Streck- oder Dehngrenze Mittelwert
+        - language: en
+          text: Yield or Proof Strength Mean
+        idShort: YieldOrProofStrengthMean
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/YieldOrProofStrengthMean/1/0
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: de
+          text: Zugfestigkeit Mittelwert
+        - language: en
+          text: Tensile Strength Mean
+        idShort: TensileStrengthMean
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TensileStrengthMean/1/0
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: de
+          text: Bruchdehnung Mittelwert
+        - language: en
+          text: Elongation after Fracture Mean
+        idShort: ElongationAfterFractureMean
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ElongationAfterFractureMean/1/0
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: de
+          text: Streck- oder Dehngrenze Einzelwerte
+        - language: en
+          text: Yield or Proof Strength Individual Values
+        idShort: YieldOrProofStrengthIndividualValues
+        modelType: SubmodelElementList
+        orderRelevant: false
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/YieldOrProofStrengthInidivualValues/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/YieldOrProofStrengthInidivualValues/1/0
+          type: ExternalReference
+        typeValueListElement: Property
+        valueTypeListElement: xs:float
+      - displayName:
+        - language: de
+          text: Zugfestigkeit Einzelwerte
+        - language: en
+          text: Tensile Strength Individual Values
+        idShort: TensileStrengthIndividualValues
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TensileStrengthIndividualValues/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TensileStrengthIndividualValues/1/0
+          type: ExternalReference
+        typeValueListElement: Property
+        valueTypeListElement: xs:float
+      - displayName:
+        - language: de
+          text: Bruchdehnung Einzelwerte
+        - language: en
+          text: Elongation after Fracture Individual Values
+        idShort: ElongationAfterFractureIndividualValues
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ElongationAfterFractureIndividualValues/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/ElongationAfterFractureIndividualValues/1/0
+          type: ExternalReference
+        typeValueListElement: Property
+        valueTypeListElement: xs:float
+      - displayName:
+        - language: de
+          text: "Pr\xFCftemperatur"
+        - language: en
+          text: Test Temperature
+        idShort: TestTemperature
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TestTemperature/1/0
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: de
+          text: Probenform
+        - language: en
+          text: Shape of the Test Piece
+        idShort: SampleShape
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/SampleShape/1/0
+          type: ExternalReference
+      - displayName:
+        - language: de
+          text: Lage des Probenabschnittes
+        - language: en
+          text: Location of the Sample
+        idShort: LocationOfSample__00__
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/LocationOfSample/1/0
+          type: ExternalReference
+      - displayName:
+        - language: de
+          text: Probenrichtung
+        - language: en
+          text: Direction of the Sample
+        idShort: DirectionOfSample__00__
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/DirectionOfSample/1/0
+          type: ExternalReference
+    - displayName:
+      - language: de
+        text: "H\xE4rtepr\xFCfung"
+      - language: en
+        text: Hardness Test
+      idShort: HardnessTest__00__
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/HardnessTest/1/0
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: de
+          text: "H\xE4rtepr\xFCfverfahren"
+        - language: en
+          text: Hardness Testing Method
+        idShort: HardnessTestingMethod
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/HardnessTestingMethod/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: de
+          text: "H\xE4rte Mittelwert"
+        - language: en
+          text: Hardness Mean
+        idShort: HardnessMean
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/HardnessMean/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: de
+          text: "H\xE4rte Einzelwerte"
+        - language: en
+          text: Hardness Individual Values
+        idShort: HardnessIndividualValues
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/HardnessIndividualValues/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/HardnessIndividualValues/1/0
+          type: ExternalReference
+        typeValueListElement: Property
+        valueTypeListElement: xs:string
+      - displayName:
+        - language: de
+          text: "Pr\xFCftemperatur"
+        - language: en
+          text: Test Temperature
+        idShort: TestTemperature
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TestTemperature/1/0
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: de
+          text: Lage des Probenabschnittes
+        - language: en
+          text: Location of the Sample
+        idShort: LocationOfSample__00__
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/LocationOfSample/1/0
+          type: ExternalReference
+      - displayName:
+        - language: de
+          text: Probenrichtung
+        - language: en
+          text: Direction of the Sample
+        idShort: DirectionOfSample__00__
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/DirectionOfSample/1/0
+          type: ExternalReference
+    - displayName:
+      - language: de
+        text: Kerbschlagbiegeversuch
+      - language: en
+        text: Notch Impact Test
+      idShort: NotchImpactTest__00__
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactTest/1/0
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: de
+          text: "Kerbschlagz\xE4higkeit Mittelwert"
+        - language: en
+          text: Notch Impact Strength Mean
+        idShort: NotchImpactStrengthMean
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactStrengthMean/1/0
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: de
+          text: "Kerbschlagz\xE4higkeit Einzelwerte"
+        - language: en
+          text: Notch Impact Strength Individual Values
+        idShort: NotchImpactStrengthIndividualValues
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactStrengthIndividualValues/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactStrengthIndividualValues/1/0
+          type: ExternalReference
+        typeValueListElement: Property
+        valueTypeListElement: xs:float
+      - displayName:
+        - language: en
+          text: Notch Impact Work Mean
+        - language: de
+          text: Kerbschlagbiegearbeit Mittelwert
+        idShort: NotchImpactWorkMean
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactWorkMean/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: de
+          text: Kerbschlagbiegearbeit Einzelwerte
+        - language: en
+          text: Notch Impact Work Individual Values
+        idShort: NotchImpactWorkIndividualValues
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactWorkIndividualValues/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/NotchImpactWorkIndividualValues/1/0
+          type: ExternalReference
+        typeValueListElement: Property
+        valueTypeListElement: xs:float
+      - displayName:
+        - language: de
+          text: Probenform
+        - language: en
+          text: Type of Test Piece
+        idShort: SampleType
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/SampleType/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: de
+          text: Probenbreite
+        - language: en
+          text: Width of Test Piece
+        idShort: SampleWidth
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/SampleWidth/1/0
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: de
+          text: "Pr\xFCftemperatur"
+        - language: en
+          text: Test Temperature
+        idShort: TestTemperature
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/TestTemperature/1/0
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: de
+          text: Lage des Probenabschnittes
+        - language: en
+          text: Location of the Sample
+        idShort: LocationOfSample__00__
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/LocationOfSample/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: de
+          text: Probenrichtung
+        - language: en
+          text: Direction of the Test Piece
+        idShort: DirectionOfSample__00__
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/DirectionOfSample/1/0
+          type: ExternalReference
+        valueType: xs:string
+  - displayName:
+    - language: de
+      text: Chemische Analyse
+    - language: en
+      text: Chemical Analysis
+    idShort: ChemicalAnalysis
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#01-AKG373#020
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: de
+        text: Masseanteil Al
+      - language: en
+        text: Mass Fraction Al
+      idShort: MassFraction_Al
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Al/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Be
+      - language: en
+        text: Mass Fraction Be
+      idShort: MassFraction_Be
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Be/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil C
+      - language: en
+        text: Mass Fraction C
+      idShort: MassFraction_C
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_C/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Cr
+      - language: en
+        text: Mass Fraction Cr
+      idShort: MassFraction_Cr
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Cr/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Cu
+      - language: en
+        text: Mass Fraction Cu
+      idShort: MassFraction_Cu
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Cu/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Mn
+      - language: en
+        text: Mass Fraction Mn
+      idShort: MassFraction_Mn
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Mn/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Mo
+      - language: en
+        text: Mass Fraction Mo
+      idShort: MassFraction_Mo
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Mo/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil N
+      - language: en
+        text: Mass Fraction N
+      idShort: MassFraction_N
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_N/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Nb
+      - language: en
+        text: Mass Fraction Nb
+      idShort: MassFraction_Nb
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Nb/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Ni
+      - language: en
+        text: Mass Fraction Ni
+      idShort: MassFraction_Ni
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Ni/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil P
+      - language: en
+        text: Mass Fraction P
+      idShort: MassFraction_P
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_P/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Pb
+      - language: en
+        text: Mass Fraction Pb
+      idShort: MassFraction_Pb
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Pb/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil S
+      - language: en
+        text: Mass Fraction S
+      idShort: MassFraction_S
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_S/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Si
+      - language: en
+        text: Mass Fraction Si
+      idShort: MassFraction_Si
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Si/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Ta
+      - language: en
+        text: Mass Fraction Ta
+      idShort: MassFraction_Ta
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Ta/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil Ti
+      - language: en
+        text: Mass Fraction Ti
+      idShort: MassFraction_Ti
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_Ti/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil V
+      - language: en
+        text: Mass Fraction V
+      idShort: MassFraction_V
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_V/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Masseanteil W
+      - language: en
+        text: Mass Fraction W
+      idShort: MassFraction_W
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/MassFraction_W/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - displayName:
+      - language: de
+        text: Stahlherstellungsverfahren
+      - language: en
+        text: Steelmaking Process
+      idShort: SteelmakingProcess
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/SteelmakingProcess/1/0
+        type: ExternalReference
+  - displayName:
+    - language: de
+      text: "Best\xE4tigung"
+    - language: en
+      text: Validation
+    idShort: Validation
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/Validation/1/0
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: de
+        text: "Konformit\xE4tserkl\xE4rung"
+      - language: en
+        text: Statement of Compliance
+      idShort: StatementOfCompliance
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/StatementOfCompliance/1/0
+        type: ExternalReference
+      valueType: xs:boolean
+    - displayName:
+      - language: de
+        text: Ausstelldatum
+      - language: en
+        text: Date of Issue
+      idShort: DateOfIssue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/DateOfIssue/1/0
+        type: ExternalReference
+      valueType: xs:date
+    - displayName:
+      - language: de
+        text: Aussteller der Bescheinigung
+      - language: en
+        text: Originator of the document
+      idShort: OriginatorOfDocument
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/InspectionDocumentsOfSteelProducts/OriginatorOfDocument/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: 'Note: see also [IRDI] 0112/2///61987#ABH515#003 Certificate or approval
+          Note: CE marking is declared as mandatory according to the Blue Guide of
+          the EU-Commission '
+      displayName:
+      - language: de
+        text: CE-Zeichen
+      - language: en
+        text: CE Marking
+      idShort: CEMarking
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#01-AHD206#001
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: 'Note: see also [IRDI] 0173-1#02-BAB392#015 certificate/approval valueId
+            with ECLASS enumeration IRDI is preferable, e.g. [IRDI] 0173-1#07-DAA603#004
+            for CE. If no IRDI available, string value can also be accepted. Note:
+            CE marking is declared as mandatory according to Blue Guide of the EU-Commission '
+        idShort: MarkingName
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/2/0/Nameplate/Markings/Marking/MarkingName
+          type: ExternalReference
+        value: CE
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#07-DAA603#005
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: 'Note: Approval identifier, reference to the certificate number, to
+            be entered without spaces '
+        idShort: DesignationOfCertificateOrApproval
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///61987#ABH783#001
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: 'Note: format by lexical representation: CCYY-MM-DD Note: to be specified
+            to the day '
+        idShort: IssueDate
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/2/0/Nameplate/Markings/Marking/IssueDate
+          type: ExternalReference
+        valueType: xs:string
+      - contentType: image/png
+        idShort: MarkingFile
+        modelType: File
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/2/0/Nameplate/Markings/Marking/MarkingFile
+          type: ExternalReference
+      - description:
+        - language: en
+          text: 'Note: see also [IRDI] 0173-1#02-AAM954#002 details of other certificate '
+        idShort: MarkingAdditionalText__00__
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/2/0/Nameplate/Markings/Marking/MarkingAdditionalText
+          type: ExternalReference
+        valueType: xs:string

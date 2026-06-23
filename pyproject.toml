@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aas-smt-codegen"
+version = "0.1.0"
+description = "Code generator for Asset Administration Shell (AAS) SMTs"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+authors = [
+    { name = "Björn Otto", email = "bjoern.otto@ovgu.de" }
+]
+
+keywords = [
+    "aas",
+    "asset-administration-shell",
+    "smt",
+    "smt-lib",
+    "code-generation"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+   "PyYAML >= 6.0.0",
+   "Jinja2 >= 3.1.6",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+aas-smt-codegen = "aas_smt_codegen.main:main"
+
+[tool.setuptools]
+packages = ["aas_smt_codegen"]
+
+[tool.setuptools.dynamic]
+version = {attr = "aas_smt_codegen.__version__"}
+

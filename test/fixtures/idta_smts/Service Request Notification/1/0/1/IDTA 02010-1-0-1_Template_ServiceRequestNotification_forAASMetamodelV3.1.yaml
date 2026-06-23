@@ -1,0 +1,1833 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/ServiceRequestNotification/1/0
+  id: https://admin-shell.io/idta/aas/ServiceRequestNotification/1/0
+  idShort: ServiceRequestNotificationAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/ServiceRequestNotification/1/0
+    type: ModelReference
+conceptDescriptions:
+- administration:
+    revision: '0'
+    version: '7'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "The SMC \u201CContactInformation\u201D contains information on how\
+          \ to contact the manufacturer or an authorised service provider, e.g. when\
+          \ a maintenance service is required"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Kontaktinformationen
+      - language: en
+        text: Contact information
+  id: 0173-1#02-AAQ837#007/0173-1#01-ADR448#007
+  idShort: ContactInformation
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 'https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation '
+    type: ExternalReference
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: function of a contact person in a process
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RoleOfContactPerson
+  id: 0173-1#02-AAO204#003
+  idShort: RoleOfContactPerson
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: code of a country
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NationalCode
+  id: 0173-1#02-AAO134#002
+  idShort: NationalCode
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Available language
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Language
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Language
+  idShort: Language
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-AAO895#003
+    type: ExternalReference
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: town or city
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CityTown
+  id: 0173-1#02-AAO132#002
+  idShort: CityTown
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: name of the company
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Company
+  id: 0173-1#02-AAW001#001
+  idShort: Company
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: administrative section within an organisation where a business partner
+          is located
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Department
+  id: 0173-1#02-AAO127#003
+  idShort: Department
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Phone number including type
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Phone
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Phone
+  idShort: Phone
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: complete telephone number to be called to reach a business partner
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TelephoneNumber
+  id: 0173-1#02-AAO136#002
+  idShort: TelephoneNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of a telephone according to its location or usage
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfTelephone
+  id: 0173-1#02-AAO137#003
+  idShort: TypeOfTelephone
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Specification of the available time window
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AvailableTime
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/AvailableTime/
+  idShort: AvailableTime
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Fax number including type
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Fax
+  id: 0173-1#02-AAQ834#005
+  idShort: Fax
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: complete telephone number to be called to reach a business partner's
+          fax machine
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FaxNumber
+  id: 0173-1#02-AAO195#002
+  idShort: FaxNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of the fax according its location or usage
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfFaxNumber
+  id: 0173-1#02-AAO196#003
+  idShort: TypeOfFaxNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: E-mail address and encryption method
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Email
+  id: 0173-1#02-AAQ836#005
+  idShort: Email
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: electronic mail address of a business partner
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: EmailAddress
+  id: 0173-1#02-AAO198#002
+  idShort: EmailAddress
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: public part of an unsymmetrical key pair to sign or encrypt text or
+          messages
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PublicKey
+  id: 0173-1#02-AAO200#002
+  idShort: PublicKey
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of an e-mail address according to its location or usage
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfEmailAddress
+  id: 0173-1#02-AAO199#003
+  idShort: TypeOfEmailAddress
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of a public key according to its encryption process
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfPublicKey
+  id: 0173-1#02-AAO201#002
+  idShort: TypeOfPublicKey
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ContactInformation/IPCommunication IP-based communication channels,
+          e.g. chat or video call
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: IPCommunication0_00
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/
+  idShort: IPCommunication0_00
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: web site address where information about the product or contact is given
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AddressOfAdditionalLink
+  id: 0173-1#02-AAQ326#002
+  idShort: AddressOfAdditionalLink
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of an IP-based communication channel
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfCommunication
+  id: https://admin-shell.io/zvei/nameplate/1/0/ ContactInformations/ContactInformation/IPCommunication/TypeOfCommunication
+  idShort: TypeOfCommunication
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: street name and house number
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Street
+  id: 0173-1#02-AAO128#002
+  idShort: Street
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ZIP code of address
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Zipcode
+  id: 0173-1#02-AAO129#002
+  idShort: Zipcode
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: P.O. box number
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: POBox
+  id: 0173-1#02-AAO130#002
+  idShort: POBox
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ZIP code of P.O. box address
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ZipCodeOfPOBox
+  id: 0173-1#02-AAO131#002
+  idShort: ZipCodeOfPOBox
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: federal state a part of a state
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: StateCounty
+  id: 0173-1#02-AAO133#002
+  idShort: StateCounty
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: surname of a contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NameOfContact
+  id: 0173-1#02-AAO205#002
+  idShort: NameOfContact
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: first name of a contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FirstName
+  id: 0173-1#02-AAO206#002
+  idShort: FirstName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: middle names of contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MiddleNames
+  id: 0173-1#02-AAO207#002
+  idShort: MiddleNames
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: common, formal, religious, or other title preceding a contact person's
+          name
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Title
+  id: 0173-1#02-AAO208#003
+  idShort: Title
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: academic title preceding a contact person's name
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AcademicTitle
+  id: 0173-1#02-AAO209#003
+  idShort: AcademicTitle
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: additional information of the contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FurtherDetailsOfContact
+  id: 0173-1#02-AAO210#002
+  idShort: FurtherDetailsOfContact
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection of information with which notifications are recorded and
+          managed in the service and customer service area
+      - language: de
+        text: Sammlung von Informationen mit denen im Service- und Kundendienstbereich
+          Meldungen erfasst und verwaltet werden
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Servicebedarfsmeldung
+      - language: en
+        text: Service request notification
+  id: 0173-1#02-ABI788#001/0173-1#01-AHX444#001
+  idShort: ServiceRequestNotification
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Sammlung von einer oder mehreren nat\xFCrlichen Personen oder einem\
+          \ Asset, welches die Meldung erstellt oder bekannt macht"
+      - language: en
+        text: Collection of one or more natural persons or assets that creates or
+          publicizes the message
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Gemeldet von
+      - language: en
+        text: Reported by
+  id: 0173-1#02-ABI792#00/0173-1#01-AHX448#001
+  idShort: ReportedBy
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: de
+        text: Nummer, die von einer Stelle der Meldung zugewiesen wird, um sie im
+          weiteren Prozessablauf eindeutig zu identifizieren und zu referenzieren
+      - language: en
+        text: Number assigned by an entity to the notification in order to uniquely
+          identify and reference it in the further process flow
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: ID der Bedarfsmeldung
+      - language: en
+        text: ID of request notification
+  id: 0173-1#02-ABI772#001
+  idShort: ServiceRequestNotificationId
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '2'
+  category: PARAMETER
+  displayName:
+  - language: de
+    text: Status der Meldung
+  - language: en
+    text: Status of notification
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: de
+        text: Aktueller Bearbeitungszustand der Meldung innerhalb des Arbeitsablaufs
+      - language: en
+        text: Current processing status of the notification within the workflow
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Status der Meldung
+      - language: en
+        text: Status of notification
+      valueList:
+        valueReferencePairs:
+        - value: in progress
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABZ567#002
+            type: ExternalReference
+        - value: sent
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA040#001
+            type: ExternalReference
+        - value: stopped
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABZ568#002
+            type: ExternalReference
+        - value: received
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA039#001
+            type: ExternalReference
+        - value: completed
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABZ565#002
+            type: ExternalReference
+  id: 0173-1#02-ABH938#002
+  idShort: Status
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: de
+        text: Bewertung des Vorrangs der Meldung, welcher sich aufgrund der Dringlichkeit
+          oder Wichtigkeit ergibt
+      - language: en
+        text: Rating of the primacy of the message, which results from the urgency
+          or importance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: "Priorit\xE4t der Meldung"
+      - language: en
+        text: Priority of notification
+      valueList:
+        valueReferencePairs:
+        - value: Low
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA025#001
+            type: ExternalReference
+        - value: Medium
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA026#001
+            type: ExternalReference
+        - value: Very high
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA028#001
+            type: ExternalReference
+        - value: High
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA027#001
+            type: ExternalReference
+  id: 0173-1#02-ABI773#001
+  idShort: Priority
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Das von der Meldungsaktivit\xE4t betroffene Objekt"
+      - language: en
+        text: The object affected by the notification activity
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Betroffenes Asset
+      - language: en
+        text: Related Asset
+  id: 0173-1#02-ABI774#001
+  idShort: RelatedAsset
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: de
+        text: Textuelle Kurzbeschreibung des Sachverhalts
+      - language: en
+        text: Brief textual description of the subject matter
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Kurztext zur Servicebedarfsmeldung
+      - language: en
+        text: Short text of service request notification
+  id: 0173-1#02-ABI762#001
+  idShort: ShortText
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: de
+        text: Vordefinierte Klassifizierung einer angefragten Service-Dienstleistung
+      - language: en
+        text: Predefined classification of a requested service
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Typ des notwendigen Service
+      - language: en
+        text: Type of requested service
+      valueList:
+        valueReferencePairs:
+        - value: Application technology services
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA035#001
+            type: ExternalReference
+        - value: Wear part
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA038#001
+            type: ExternalReference
+        - value: Software/Firmware and Parameter Update
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA031#001
+            type: ExternalReference
+        - value: Spare parts
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABU493#002
+            type: ExternalReference
+        - value: Inner Inspection
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-AAY785#002
+            type: ExternalReference
+        - value: Repair
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABU493#002
+            type: ExternalReference
+        - value: Accessoires delivery
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-AAR847#002
+            type: ExternalReference
+        - value: Retrofit measures (also conversion or modernization)
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA033#001
+            type: ExternalReference
+        - value: 'Service Hotline Support '
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA036#001
+            type: ExternalReference
+        - value: Preventive Maintenance
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA029#001
+            type: ExternalReference
+        - value: Maintenance
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-AAR832#002
+            type: ExternalReference
+        - value: 24 hours emergency parts service or delivery
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA034#001
+            type: ExternalReference
+        - value: Other support
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA037#001
+            type: ExternalReference
+        - value: Other Services
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA032#001
+            type: ExternalReference
+        - value: Overhauling
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ACA030#001
+            type: ExternalReference
+  id: 0173-1#02-ABI763#001
+  idShort: ServiceType
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Sammlung von ausf\xFChrlich Informationen mit denen der vorliegende\
+          \ Sachverhalt im Service- und Kundendienstbereich beschrieben wird"
+      - language: en
+        text: Collection of in-depth information describing the situation concerned
+          in the service and customer support area
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Detailinformationen zum Servicebedarf
+      - language: en
+        text: Detailed information of service
+  id: 0173-1#02-ABI789#001/0173-1#01-AHX445#001
+  idShort: DetailedInformation
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Sammlung von einer oder mehreren nat\xFCrlichen Personen die sich in\
+          \ der gleichen oder nahen Lokalit\xE4t zu dem Assets befinden"
+      - language: en
+        text: Collection of one or more natural persons located in the same or close
+          locality to the asset
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Ansprechpartner vor Ort
+      - language: en
+        text: Onsite contact
+  id: 0173-1#02-ABI793#001/0173-1#01-AHX449#001
+  idShort: OnsiteContact
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: de
+        text: "Ein alphanumerischer Schl\xFCssel, der einen Kunden identifiziert"
+      - language: en
+        text: An alphanumeric key that identifies a customer
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Kundennummer
+      - language: en
+        text: Customer number
+  id: 0173-1#02-ABI769#001
+  idShort: CustomerNumber
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: Asset, welches die Meldung erstellt oder bekannt macht
+      - language: en
+        text: Assets that creates or makes known the notification
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Sendendes System
+      - language: en
+        text: Sender system
+  id: 0173-1#02-ABI770#001
+  idShort: SenderSystem
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: de
+        text: "Textuelle ausf\xFChrliche Beschreibung des Sachverhalts"
+      - language: en
+        text: Textual detailed description of the subject matter
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Langtext zur Servicebedarfsmeldung
+      - language: en
+        text: Long text of service request notification
+  id: 0173-1#02-ABI764#001
+  idShort: LongText
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: de
+        text: Zeitpunkt, zu dem die betrachtete Situation eingetreten oder entstanden
+          ist
+      - language: en
+        text: Point in time at which the regarded situation happened or started
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: "Beginn der St\xF6rung"
+      - language: en
+        text: Start of fault
+  id: 0173-1#02-ABI765#001
+  idShort: StartOfFault
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: de
+        text: "technischer Schl\xFCssel des Herstellers zur St\xF6rungsbeschreibung"
+      - language: en
+        text: technical key of the manufacturer for malfunction description
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Fehlercode
+      - language: en
+        text: Error code
+  id: 0173-1#02-ABI766#001
+  idShort: ErrorCode
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Sammlung von Dateianh\xE4ngen, welche die Meldung erg\xE4nzen und Zusatzinformatioen\
+          \ zur effizienten Bearbeitung der Meldung darstellen"
+      - language: en
+        text: Collection of file attachments that complement the notification and
+          present additional information for processing the notification
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: "Angeh\xE4ngte Dateien"
+      - language: en
+        text: Attached media
+  id: 0173-1#02-ABI790#001/0173-1#01-AHX446#001
+  idShort: AttachedMedia
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: de
+        text: "Ein alphanumerischer Schl\xFCssel, der einen Gesch\xE4ftspartner identifiziert"
+      - language: en
+        text: An alphanumeric key that identifies a business partner
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Partnernummer
+      - language: en
+        text: Partner number
+  id: 0173-1#02-ABI771#001
+  idShort: PartnerNumber
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Datei, die als Beilage an die Meldung gef\xFCgt ist"
+      - language: en
+        text: File attached to the notification
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Anhang
+      - language: en
+        text: Media
+  id: 0173-1#02-ABI791#001/0173-1#01-AHX447#001
+  idShort: Media
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Computerressource zur Aufzeichnung von Daten in einem Computerspeicherger\xE4\
+          t, die in erster Linie durch ihren Dateinamen identifiziert wird"
+      - language: en
+        text: computer resource for recording data in a computer storage device, primarily
+          identified by its file name
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Digitale Datei
+      - language: en
+        text: Digital File
+  id: 0173-1#02-ABK126#001
+  idShort: AttachedMediaFile
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: de
+        text: "Erl\xE4uterungen die sich auf die Angeh\xE4ngte Datei beziehen und\
+          \ sich auf deren Verwendung oder Ursprung beziehen"
+      - language: en
+        text: Explanations that refer to the attached file and relate to its use or
+          origin
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Anmerkung zur Datei
+      - language: en
+        text: Comment to File
+  id: 0173-1#02-ABI768#001
+  idShort: Comment
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '4'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: 'Number of contacts '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Anzahl der Kontakte
+      - language: en
+        text: 'Number of contacts '
+  id: 0173-1#02-AAO203#004
+  idShort: NumberOfContacts
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  category: PARAMETER
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: Number of Media
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: "Anzahl der Anh\xE4nge"
+      - language: en
+        text: Number of Media
+  id: 0173-1#02-ABI767#001
+  idShort: NumberOfMedia
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: This submodel aims to standardize the description of a service request notification
+      that can be used to create a service request notification for industrial assets
+      or the asset creates it by itself.
+  id: https://admin-shell.io/idta/SubmodelTemplate/ServiceRequestNotification/1/0
+  idShort: ServiceRequestNotification
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: 0173-1#01-AHX443#001
+    type: ModelReference
+  submodelElements:
+  - category: PARAMETER
+    displayName:
+    - language: de
+      text: Anzahl Servicebedarfsmeldungen
+    - language: en
+      text: 'Number Service Request Notification  '
+    idShort: NumberOfServiceRequestNotifications
+    modelType: Property
+    qualifiers:
+    - kind: ConceptQualifier
+      type: Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI761#001
+      type: ExternalReference
+    valueType: xs:integer
+  - displayName:
+    - language: de
+      text: Servicebedarfsmeldung
+    - language: en
+      text: Service request notification
+    idShort: ServiceRequestNotification
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      type: Cardinality
+      value: ZeroToMany
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI788#001/0173-1#01-AHX444#001
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: de
+        text: Gemeldet von
+      - language: en
+        text: Reported by
+      idShort: ReportedBy
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI792#00/0173-1#01-AHX448#001
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        displayName:
+        - language: de
+          text: Kundennummer
+        - language: en
+          text: Customer number
+        idShort: CustomerNumber
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI769#001
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: de
+          text: Sendendes System
+        - language: en
+          text: Sender system
+        entityType: CoManagedEntity
+        idShort: SenderSystem
+        modelType: Entity
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI770#001
+          type: ExternalReference
+      - category: PARAMETER
+        displayName:
+        - language: de
+          text: Anzahl der Kontakte
+        - language: en
+          text: Number of contacts
+        idShort: NumberOfContacs
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO203#004
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: "The SMC \u201CContactInformation\u201D contains information on how\
+            \ to contact the manufacturer or an authorised service provider, e.g.\
+            \ when a maintenance service is required"
+        displayName:
+        - language: de
+          text: Kontaktinformationen
+        - language: en
+          text: Contact information
+        idShort: ContactInformation
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ837#007/0173-1#01-ADR448#007
+          type: ExternalReference
+    - category: PARAMETER
+      displayName:
+      - language: de
+        text: ID der Bedarfsmeldung
+      - language: en
+        text: ID of Service Request Notification
+      idShort: ServiceRequestNotificationId
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI772#001
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      idShort: Status
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABH938#002
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      displayName:
+      - language: de
+        text: "Priorit\xE4t der Meldung"
+      - language: en
+        text: Priority of notification
+      idShort: Priority
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      - kind: ConceptQualifier
+        type: DefaultValue
+        value: Medium
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI773#001
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      displayName:
+      - language: de
+        text: Betroffenes Asset
+      - language: en
+        text: Related Asset
+      entityType: CoManagedEntity
+      idShort: RelatedAsset
+      modelType: Entity
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI774#001
+        type: ExternalReference
+    - category: PARAMETER
+      displayName:
+      - language: de
+        text: Kurztext zur Servicebedarfsmeldung
+      - language: en
+        text: Short text of Service Request
+      idShort: ShortText
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI762#001
+        type: ExternalReference
+      value:
+      - language: en
+        text: Brief textual description of the subject matter
+    - category: PARAMETER
+      displayName:
+      - language: de
+        text: Typ des notwendigen Service
+      - language: en
+        text: Type of requested service
+      idShort: ServiceType
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI763#001
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: de
+        text: Detailinformationen zum Servicebedarf
+      - language: en
+        text: Detailed information of service need
+      idShort: DetailedInformation
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI789#001/0173-1#01-AHX445#001
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        displayName:
+        - language: de
+          text: Langtext zur Servicebedarfsmeldung
+        - language: en
+          text: 'Long text of Service Request '
+        idShort: LongText
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI764#001
+          type: ExternalReference
+      - category: PARAMETER
+        displayName:
+        - language: de
+          text: "Beginn der St\xF6rung"
+        - language: en
+          text: Start of fault
+        idShort: StartOfFault
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI765#001
+          type: ExternalReference
+        valueType: xs:dateTime
+      - category: PARAMETER
+        displayName:
+        - language: de
+          text: Fehlercode
+        - language: en
+          text: Error code
+        idShort: ErrorCode
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI766#001
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: de
+          text: "Angeh\xE4ngte Dateien"
+        - language: en
+          text: Attached media
+        idShort: AttachedMedia
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI790#001/0173-1#01-AHX446#001
+          type: ExternalReference
+        value:
+        - category: PARAMETER
+          displayName:
+          - language: de
+            text: "Anzahl der Anh\xE4nge"
+          - language: en
+            text: Number of Media
+          idShort: NumberOfMedias
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI767#001
+            type: ExternalReference
+          valueType: xs:integer
+        - displayName:
+          - language: de
+            text: Anhang
+          - language: en
+            text: Media
+          idShort: Media
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI791#001/0173-1#01-AHX447#001
+            type: ExternalReference
+          value:
+          - contentType: image/jpeg
+            displayName:
+            - language: de
+              text: Digitale Datei
+            - language: en
+              text: Digital File
+            idShort: DigitalFile
+            modelType: File
+            qualifiers:
+            - kind: ConceptQualifier
+              type: Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK126#001
+              type: ExternalReference
+          - category: PARAMETER
+            displayName:
+            - language: de
+              text: Anmerkdung zur Datei
+            - language: en
+              text: Comment to File
+            idShort: Comment
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - kind: ConceptQualifier
+              type: Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI768#001
+              type: ExternalReference
+            value:
+            - language: en
+              text: Explanations that refer to the attached file and relate to its
+                use or origin
+    - displayName:
+      - language: de
+        text: Ansprechpartner vor Ort
+      - language: en
+        text: Onsite contact
+      idShort: OnsiteContact
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI793#001/0173-1#01-AHX449#001
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        displayName:
+        - language: de
+          text: Partnernummer
+        - language: en
+          text: Partner number
+        idShort: PartnerNumber
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI771#001
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: de
+          text: Anzahl der Kontakte
+        - language: en
+          text: 'Number of contacts '
+        idShort: NumberOfContacts
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO203#004
+          type: ExternalReference
+        valueType: xs:integer
+      - description:
+        - language: en
+          text: "The SMC \u201CContactInformation\u201D contains information on how\
+            \ to contact the manufacturer or an authorised service provider, e.g.\
+            \ when a maintenance service is required"
+        displayName:
+        - language: de
+          text: Kontaktinformationen
+        - language: en
+          text: Contact information
+        idShort: ContactInformation
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ837#007/0173-1#01-ADR448#007
+          type: ExternalReference

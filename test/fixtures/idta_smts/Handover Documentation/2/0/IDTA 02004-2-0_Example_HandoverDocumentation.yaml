@@ -1,0 +1,4041 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/HandoverDocumentation/2/0
+  id: https://admin-shell.io/idta/aas/HandoverDocumentation/2/0
+  idShort: HandoverDocumentationAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/HandoverDocumentation/2/0
+    type: ModelReference
+conceptDescriptions:
+- displayName:
+  - language: en
+    text: document domain identificator
+  - language: de
+    text: Document Domain Identifikator
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of the domain in which the given DocumentId is unique.
+          The domain ID can e.g., be the name or acronym of the providing organisation
+      - language: de
+        text: "Identifikation der Dom\xE4ne, in der die angegebene DocumentId eindeutig\
+          \ ist. Die Domain-ID kann z. B. der Name oder das Akronym der bereitstellenden\
+          \ Organisation sein\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document domain id
+      - language: de
+        text: Dokument Domain Identifikator
+      shortName:
+      - language: en
+        text: DocDomainId
+      - language: de
+        text: DokDomainId
+  id: 0173-1#02-ABH994#003
+  idShort: DocumentDomainId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: alphanumeric character sequence uniquely identifying a document
+      - language: de
+        text: "alphanumerische Zeichenfolge, die ein Dokument eindeutig identifiziert\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document identifyer
+      - language: de
+        text: Dokumentennummer
+      shortName:
+      - language: en
+        text: DocNumber
+      - language: de
+        text: DokNummer
+  id: 0173-1#02-AAO099#004
+  idShort: DocumentIdentifier
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document is primary
+  - language: de
+    text: "Dokument ist prim\xE4r"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: BOOLEAN
+      definition:
+      - language: en
+        text: "Flag indicating that a DocumentId within a collection of at least two\
+          \ DocumentId`s is the \u2018primary\u2019 identifier for the document. This\
+          \ is the preferred ID of the document (commonly from the point of view of\
+          \ the owner of the asset)"
+      - language: de
+        text: "Flag, das angibt, dass eine DocumentId innerhalb einer Sammlung von\
+          \ mindestens zwei DocumentIds die \u201Eprim\xE4re\u201C Kennung f\xFCr\
+          \ das Dokument ist. Dies ist die bevorzugte ID des Dokuments (\xFCblicherweise\
+          \ aus Sicht des Eigent\xFCmers des Assets)\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document is primary
+      - language: de
+        text: "Dokument ist prim\xE4r"
+      shortName:
+      - language: en
+        text: DocPrimary
+      - language: de
+        text: "DokPrim\xE4r"
+  id: 0173-1#02-ABH995#003
+  idShort: DocumentIsPrimary
+  isCaseOf:
+  - keys:
+    - type: ConceptDescription
+      value: 0173-1#02-ABH995#004
+    type: ModelReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Class identificator
+  - language: de
+    text: Klassenidentifikator
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Unique ID of the document class within a classficationsystem
+      - language: de
+        text: Eindeutige ID der Dokumentenklasse innerhalb eines Klassifikationsystems
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Class identifyer
+      - language: de
+        text: Klassenidentifikator
+      shortName:
+      - language: en
+        text: ClassId
+      - language: de
+        text: KlassenId
+      valueList:
+        valueReferencePairs: []
+  id: 0173-1#02-ABH996#003
+  idShort: ClassId
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Class Name
+  - language: de
+    text: Klassenname
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of the class in the classification system
+      - language: de
+        text: Name der Klasse im Klassifikationssystem
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Class name
+      - language: de
+        text: Klassenname
+      shortName:
+      - language: en
+        text: ClassName
+      - language: de
+        text: KlassName
+  id: 0173-1#02-ABJ219#002
+  idShort: ClassName
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Classification system
+  - language: de
+    text: Klassifizierungssystem
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of the classification system
+      - language: de
+        text: "Identifikation des Klassifikationssystems\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Classification system
+      - language: de
+        text: Klassifizierungssystem
+      shortName:
+      - language: en
+        text: ClassSystem
+      - language: de
+        text: KlassSystem
+  id: 0173-1#02-ABH997#003
+  idShort: ClassificationSystem
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Language
+  - language: de
+    text: Sprache
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Language style of the document
+      - language: de
+        text: "Sprachstil des Dokuments\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Language of document
+      - language: de
+        text: Sprache des Dokuments
+      shortName:
+      - language: en
+        text: DocLang
+      - language: de
+        text: DokSprache
+      value: ''
+      valueList:
+        valueReferencePairs:
+        - value: en
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: ' 0173-1#07-AAS045#003'
+            type: ExternalReference
+  id: 0173-1#02-AAN468#008
+  idShort: Language
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document version
+  - language: de
+    text: Dokumentenversion
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Design that partly deviates from the previous
+      - language: de
+        text: "Ausf\xFChrung, die in einigen Punkten von der vorhergehenden abweicht"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document version
+      - language: de
+        text: Dokumentenversion
+      shortName:
+      - language: en
+        text: DocVersion
+      - language: de
+        text: DokVersion
+  id: 0173-1#02-AAP003#005
+  idShort: Version
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document title
+  - language: de
+    text: Dokumententitel
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Name of the document
+      - language: de
+        text: "Name des Dokuments\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document name
+      - language: de
+        text: Dokumentenname
+      shortName:
+      - language: en
+        text: DocName
+      - language: de
+        text: DokName
+  id: 0173-1#02-ABG940#003
+  idShort: Title
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Subtitle
+  - language: de
+    text: Untertitel
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: List of language-dependent subtitles of the document
+      - language: de
+        text: "Liste der sprachabh\xE4ngigen Untertitel des Dokuments"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Subtitle
+      - language: de
+        text: Untertitel
+      shortName:
+      - language: en
+        text: Subtitle
+      - language: de
+        text: Untertitel
+  id: 0173-1#02-ABH998#003
+  idShort: Subtitle
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document description
+  - language: de
+    text: Dokumentenbeschreibung
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Plain text characterizing the content of the document
+      - language: de
+        text: Klartext, der den Inhalt des Dokuments kennzeichnet
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document description
+      - language: de
+        text: Dokumentenbeschreibung
+      shortName:
+      - language: en
+        text: DocDescr
+      - language: de
+        text: DokBeschreib
+  id: 0173-1#02-AAN466#004
+  idShort: Description
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Keywords
+  - language: de
+    text: Stichworte
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: List of language-dependent keywords of the document
+      - language: de
+        text: "Liste der sprachabh\xE4ngigen Schl\xFCsselw\xF6rter des Dokuments\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Keywords
+      - language: de
+        text: Stichworte
+      shortName:
+      - language: en
+        text: Keywords
+      - language: de
+        text: Stichworte
+  id: 0173-1#02-ABH999#003
+  idShort: KeyWords
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document status set date
+  - language: de
+    text: Datum der Einstellung des Dokumentenstatus
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: DATE
+      definition:
+      - language: en
+        text: Date when the document status was set
+      - language: de
+        text: Datum, an dem der Dokumentenstatus gesetzt wurde
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document status set date
+      - language: de
+        text: Datum der Einstellung des Dokumentenstatus
+      shortName:
+      - language: en
+        text: SetDate
+      - language: de
+        text: SetDatum
+  id: 0173-1#02-ABI000#003
+  idShort: StatusSetDate
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document status
+  - language: de
+    text: Dokumentstatus
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Each document version represents a point in time in the document life
+          cycle. This status value refers to the milestones in the document life cycle.
+          The following two values should be used for the application of this guideline:
+          InReview (under review), Released (released)'
+      - language: de
+        text: "Jede Dokumentversion repr\xE4sentiert einen Zeitpunkt im Dokumentlebenszyklus.\
+          \ Dieser Statuswert bezieht sich auf die Meilensteine \u200B\u200Bim Dokumentenlebenszyklus.\
+          \ F\xFCr die Anwendung dieser Richtlinie sollten die folgenden zwei Werte\
+          \ verwendet werden: InReview (in \xDCberpr\xFCfung), Released (freigegeben)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document status
+      - language: de
+        text: Dokumentstatus
+      shortName:
+      - language: en
+        text: DocStatus
+      - language: de
+        text: DokStatus
+  id: 0173-1#02-ABI001#003
+  idShort: StatusValue
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Organization short name
+  - language: de
+    text: Kurzname der Organisation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Organiziation name of the author of the document
+      - language: de
+        text: Name der Organisation des Autors des Dokuments
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Organization short name
+      - language: de
+        text: Kurzname der Organisation
+      shortName:
+      - language: en
+        text: OrgaShortname
+      - language: de
+        text: OrgaKurzname
+  id: 0173-1#02-ABI002#003
+  idShort: OrganizationShortName
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Organization official name
+  - language: de
+    text: Offizieller Name der Organisation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Official name of the organization of the author of the document
+      - language: de
+        text: Offizieller Name der Organisation des Autors des Dokuments
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Organization official name
+      - language: de
+        text: Offizieller Name der Organisation
+      shortName:
+      - language: en
+        text: OfficialName
+      - language: de
+        text: OffiziellerName
+  id: 0173-1#02-ABI004#003
+  idShort: OrganizationOfficialName
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Reference to other documents
+  - language: de
+    text: Referenz zu anderen Dokumenten
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Forms a generic refers to-relationship to another document or document
+          version. They have a loose relationship
+      - language: de
+        text: "Bildet eine generische RefersTo-Beziehung zu einem anderen Dokument\
+          \ oder einer anderen Dokumentversion. Sie haben ein lockeres Verh\xE4ltnis"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Reference to other documents
+      - language: de
+        text: Verweis auf andere Dokumente
+      shortName:
+      - language: en
+        text: Reference
+      - language: de
+        text: Verweis
+  id: 0173-1#02-ABK288#002
+  idShort: RefersToEntities
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Based on other documents
+  - language: de
+    text: Basiert auf anderen Dokumenten
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Forms a based on-relationship to another document or document version.
+          Typically states, that the content of the document bases on another document
+          (e.g. specification requirements). Both have a strong relationship
+      - language: de
+        text: Bildet eine BasedOn-Beziehung zu einem anderen Dokument oder einer anderen
+          Dokumentversion. Gibt typischerweise an, dass der Inhalt des Dokuments auf
+          einem anderen Dokument basiert (z. B. Spezifikationsanforderungen). Beide
+          haben eine starke Beziehung
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Based on other documents
+      - language: de
+        text: Basierend auf anderen Dokumenten
+      shortName:
+      - language: en
+        text: BasedOn
+      - language: en
+        text: BasiertAuf
+  id: 0173-1#02-ABK289#002
+  idShort: BasedOn
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Translation of other documents
+  - language: de
+    text: "\xDCbersetzung von anderen Elementen"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Forms a translation of-relationship to another document or document
+          version. Both have a strong relationship
+      - language: de
+        text: Bildet eine TranslationOf-Beziehung zu einem anderen Dokument oder einer
+          anderen Dokumentversion. Beide haben eine starke Beziehung
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Translation of other document
+      - language: de
+        text: "\xDCbersetzung eines anderen Dokuments"
+      shortName:
+      - language: en
+        text: DocTranslate
+      - language: de
+        text: "Dok\xDCbersetzung"
+  id: 0173-1#02-ABK290#002
+  idShort: TranslationOfEntities
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: type of the additional document which is oriented towards the mime type
+          used in the Internet
+      - language: de
+        text: "Typ des Zusatzdokuments, der sich an den im Internet verwendeten Mime-Typen\
+          \ orientiert\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Mimetype
+      - language: de
+        text: Mimetyp
+      shortName:
+      - language: en
+        text: Mimetype
+      - language: de
+        text: Mimetyp
+  id: '0173-1#02-AAO214#002 '
+  idShort: MimeType
+  isCaseOf:
+  - keys:
+    - type: ConceptDescription
+      value: '0173-1#02-AAO214#002 '
+    type: ModelReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Preview file
+  - language: de
+    text: Vorschaudatei
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Provides a preview image of the Document Version, e.g. first page, in
+          a commonly used image format and low resolution
+      - language: de
+        text: "Liefert ein Vorschaubild der DocumentVersion, z.B. erste Seite, in\
+          \ einem g\xE4ngigen Bildformat und niedriger Aufl\xF6sung"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Preview file
+      - language: de
+        text: Vorschaudatei
+      shortName:
+      - language: en
+        text: PreviewFile
+      - language: de
+        text: Vorschaudatei
+  id: 0173-1#02-ABK127#002
+  idShort: PreviewFile
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: English
+  - language: de
+    text: English
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: English
+      - language: de
+        text: Englisch
+      shortName:
+      - language: en
+        text: en
+      - language: de
+        text: en
+  id: 0173-1#07-AAS045#003
+  idShort: en
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: German
+  - language: de
+    text: Deutsch
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: German
+      - language: de
+        text: Deutsch
+      shortName:
+      - language: en
+        text: de
+      - language: de
+        text: de
+  id: 0173-1#07-AAS055#003
+  idShort: de
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: French
+  - language: de
+    text: "Franz\xF6sisch"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: French
+      - language: de
+        text: "Franz\xF6sisch"
+      shortName:
+      - language: en
+        text: fr
+      - language: de
+        text: fr
+  id: 0173-1#07-AAS051#003
+  idShort: fr
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: language-neutral
+  - language: de
+    text: sprachneutral
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: language-neutral
+      - language: de
+        text: sprachneutral
+      shortName:
+      - language: en
+        text: neutral
+      - language: de
+        text: neutral
+  id: ' 0173-1#07-ABJ620#003'
+  idShort: LanguageNeutral
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Documents (handover documentation)
+  - language: de
+    text: "Dokuments (\xDCbergabedokumentation)"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information for a document identity
+      - language: de
+        text: "Informationen f\xFCr eine Dokumententit\xE4t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Documents (handover documentation)
+      - language: de
+        text: "Dokumente (\xDCbergabedokumentation)"
+      shortName:
+      - language: en
+        text: Documents
+      - language: de
+        text: Dokumente
+  id: 0173-1#02-ABI500#003
+  idShort: Documents
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document version
+  - language: de
+    text: Document version
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about a document version entity
+      - language: de
+        text: "Information f\xFCr eine Dokumentenversdions-Entit\xE4t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document version
+      - language: de
+        text: Document version
+      shortName:
+      - language: en
+        text: DocuVersion
+      - language: de
+        text: DokuVersion
+      unit: ''
+  id: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+  idShort: DocumentVersion
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document
+  - language: de
+    text: Dokument
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Each SubmodelElementCollection describes a document by standard, which
+          is associated to the particular Asset Administration Shell
+      - language: de
+        text: "Jede SubmodelElementCollection beschreibt ein Dokument (siehe IEC 82045-1\
+          \ und IEC 8245-2), das der jeweiligen Asset Administration Shell zugeordnet\
+          \ ist\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document (handover documentation)
+      - language: de
+        text: "Dokument (\xDCbergabedokumentation)"
+      shortName:
+      - language: en
+        text: Document
+      - language: de
+        text: Dokument
+  id: 0173-1#02-ABI500#003/0173-1#01-AHF579#003
+  idShort: Document
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document identifyers
+  - language: de
+    text: ''
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Set of document identifiers for the document. One ID in this collection
+          should be used as a preferred ID
+      - language: de
+        text: "Satz von Dokument-IDs f\xFCr das Dokument. Eine ID in dieser Sammlung\
+          \ sollte als bevorzugte ID verwendet werden\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document identifiers
+      - language: de
+        text: Dokumentidentifikatoren
+      shortName:
+      - language: en
+        text: DocumentIds
+      - language: de
+        text: DokumentIds
+  id: 0173-1#02-ABI501#003
+  idShort: DocumentIds
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document identificator
+  - language: de
+    text: Dokumentidentifikator
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about a document identification entity
+      - language: de
+        text: "Information f\xFCr eine Dokumentenidentifikations-Entit\xE4t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document identificator
+      - language: de
+        text: Dokumentidentifikator
+      shortName:
+      - language: en
+        text: DocuId
+      - language: de
+        text: DokuId
+  id: 0173-1#02-ABI501#003/0173-1#01-AHF580#003
+  idShort: DocumentId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Set of information for describing the classification of the Document
+          according to ClassificationSystems
+      - language: de
+        text: "Satz von Informationen zur Beschreibung der Klassifizierung des Dokuments\
+          \ gem\xE4\xDF Klassifizierungssystemen\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document classifications
+      - language: de
+        text: Dokumentenklassifizierungen
+      shortName:
+      - language: en
+        text: DocuClasses
+      - language: de
+        text: DokuKlassen
+  id: 0173-1#02-ABI502#003
+  idShort: DocumentClassifications
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document classification
+  - language: de
+    text: Dokumentklassifikation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about a document classification entity
+      - language: de
+        text: "Information f\xFCr eine Dokumentenklassifikations-Entit\xE4t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document classification
+      - language: de
+        text: Dokumentklassifikation
+      shortName:
+      - language: en
+        text: DocuClass
+      - language: de
+        text: DokuKlass
+  id: 0173-1#02-ABI502#003/0173-1#01-AHF581#003
+  idShort: DocumentClassification
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information elements of individual Document Version entities
+      - language: de
+        text: "Informationselemente einzelner VDI 2770 DocumentVersion Entit\xE4ten\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document versions
+      - language: de
+        text: Dokumentenversionen
+      shortName:
+      - language: en
+        text: DocuVersions
+      - language: de
+        text: DokuVersions
+  id: 0173-1#02-ABI503#003
+  idShort: DocumentVersions
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Path of the document
+      - language: de
+        text: Pfad des Dokuments
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document path
+      - language: de
+        text: Dokumentenpfad
+      shortName:
+      - language: en
+        text: Document path
+      - language: de
+        text: Dokumentenpfad
+  id: 0173-1#02-ABI005#001
+  idShort: DocumentPath
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Digital files
+  - language: de
+    text: Digitale Dateien
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: MIME-Type, file name and file contents given by the file SubmodelElement
+      - language: de
+        text: MIME-Typ, Dateiname und Dateiinhalt, die von der Datei SubmodelElement
+          vorgegeben werden
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Digital files
+      - language: de
+        text: Digitale Dateien
+      shortName:
+      - language: en
+        text: DigitalFiles
+      - language: de
+        text: DigitaleDateien
+      valueList:
+        valueReferencePairs:
+        - value: File
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: ''
+            type: ExternalReference
+  id: 0173-1#02-ABK126#002
+  idShort: DigitalFiles
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta-02004-2-0
+    version: '2'
+  description:
+  - language: en
+    text: The Submodel defines a set meta data for the handover of documentation from
+      the manufacturer to the operator for industrial equipment
+  id: https://admin-shell.io/idta/SubmodelTemplate/HandoverDocumentation/2/0
+  idShort: HandoverDocumentation
+  kind: Instance
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: 0173-1#01-AHF578#003
+    type: ModelReference
+  submodelElements:
+  - displayName:
+    - language: en
+      text: Documents (handover documentation)
+    - language: de
+      text: "Dokuments (\xDCbergabedokumentation)"
+    idShort: Documents
+    modelType: SubmodelElementList
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI500#003
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI500#003/0173-1#01-AHF579#003
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/0173-1-02-ABI500-003
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: This SMC defines one handover document that is described by different
+          elements
+      idShort: Datasheet
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI500#003/0173-1#01-AHF579#003
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI500#003~0/0173-1#01-AHF579#003
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABI500-003/0173-1-01-AHF579-003
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: Document identifyers
+        - language: de
+          text: Dokumentidentifikatoren
+        idShort: DocumentIds
+        modelType: SubmodelElementList
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI501#003
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI501#003/0173-1#01-AHF580#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI501-003
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - displayName:
+          - language: en
+            text: Document identificator
+          - language: de
+            text: Dokumentidentifikator
+          idShort: DocumentId
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI501#003/0173-1#01-AHF580#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI501#003~0/0173-1#01-AHF580#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI501-003/0173-1-01-AHF580-003
+            type: ExternalReference
+          value:
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Identification of the domain in which the given DocumentId is
+                unique. The domain ID can e.g., be the name or acronym of the providing
+                organisation
+            displayName:
+            - language: en
+              text: document domain identificator
+            - language: de
+              text: Document Domain Identifikator
+            idShort: DocumentDomainId
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH994#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH994-003
+              type: ExternalReference
+            value: https://www.aasexample.com/aas/
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Identification number of the Document within a given domain, e.g.
+                the providing organisation.
+            displayName:
+            - language: en
+              text: Document Identifyer
+            - language: de
+              text: Dokumentennummer
+            idShort: DocumentIdentifier
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO099#004
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAO099-004
+              type: ExternalReference
+            value: 123-ABC-456
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: "Flag indicating that a DocumentId within a collection of at least\
+                \ two DocumentId`s is the \u2018primary\u2019 identifier for the document.\
+                \ This is the preferred ID of the document (commonly from the point\
+                \ of view of the owner of the asset)"
+            displayName:
+            - language: en
+              text: Document is primary
+            - language: de
+              text: "Dokument ist prim\xE4r"
+            idShort: DocumentIsPrimary
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH995#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH995-003
+              type: ExternalReference
+            value: 'true'
+            valueType: xs:boolean
+      - displayName:
+        - language: en
+          text: Document classifications
+        - language: de
+          text: Dokumentklassifikationen
+        idShort: DocumentClassifications
+        modelType: SubmodelElementList
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI502#003
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI502#003/0173-1#01-AHF581#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI502-003
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - displayName:
+          - language: en
+            text: Document classification
+          - language: de
+            text: Dokumentklassifikation
+          idShort: DocumentClassification
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI502#003/0173-1#01-AHF581#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI502#003~0/0173-1#01-AHF581#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI502-003/0173-1-01-AHF581-003
+            type: ExternalReference
+          value:
+          - category: PARAMETER
+            description:
+            - language: en
+              text: "Unique ID of the document class within a classficationsystem.\
+                \ Constraint: If ClassificationSystem is set to \u201CVDI2770:2018\u201D\
+                , the given IDs of VDI2770:2018 shall be used"
+            displayName:
+            - language: en
+              text: Class identificator
+            - language: de
+              text: Klassenidentifikator
+            idShort: ClassId
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH996#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH996-003
+              type: ExternalReference
+            value: 02-01
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: "List of language-dependent names of the selected ClassID. Constraint:\
+                \ If ClassificationSystem is set to \u201CVDI2770:2018\u201D then\
+                \ the given names of VDI2770:2018 need be used. Constraint: languages\
+                \ shall match at least the language specifications of the included\
+                \ DocumentVersions (below)."
+            displayName:
+            - language: en
+              text: Class Name
+            - language: en
+              text: Klassenname
+            idShort: ClassName
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABJ219#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABJ219-002
+              type: ExternalReference
+            value:
+            - language: en
+              text: Technical specification
+            - language: de
+              text: Technische Spezifikation
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Identification of the classification system. For classifications
+                according VDI 2270 always set to "VDI2770:2018". Further classification
+                systems are commonly used, such as "IEC61355-1:2008".
+            displayName:
+            - language: en
+              text: Classification system
+            - language: de
+              text: Klassifizierungssystem
+            idShort: ClassificationSystem
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH997#003
+              type: ExternalReference
+            value: VDI2770:2020
+            valueType: xs:string
+      - displayName:
+        - language: en
+          text: Document versions
+        - language: de
+          text: Dokumentenversionen
+        idShort: DocumentVersions
+        modelType: SubmodelElementList
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI503#003
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI503-003
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - displayName:
+          - language: en
+            text: Document version
+          - language: de
+            text: Document version
+          idShort: DocumentVersion_en
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003~0/0173-1#01-AHF582#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI503-003/0173-1-01-AHF582-003
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: Language style of the document
+            displayName:
+            - language: en
+              text: Language
+            - language: de
+              text: Sprache
+            idShort: Languages
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN468#008
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN468-008
+              type: ExternalReference
+            typeValueListElement: Property
+            value:
+            - displayName:
+              - language: en
+                text: en (English)
+              - language: de
+                text: en (Englisch)
+              idShort: Language
+              modelType: Property
+              value: en
+              valueId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#07-AAS045#003
+                type: ExternalReference
+              valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Design that partly deviates from the previous
+            displayName:
+            - language: en
+              text: Document version
+            - language: de
+              text: Dokumentenversion
+            idShort: Version
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAP003#005
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAP003-005
+              type: ExternalReference
+            value: '1.0'
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Denotes the focus of the document and has a referential or communicative
+                function, which is to refer to the content, subject matter or theme
+                of the document
+            displayName:
+            - language: en
+              text: Document title
+            - language: de
+              text: Dokumententitel
+            idShort: Title
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG940#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABG940-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: Datasheet 123-ABC-456 (en)
+            - language: de
+              text: Datenblatt 123-ABC-456 (en)
+          - category: PARAMETER
+            description:
+            - language: en
+              text: List of language-dependent subtitles of the Document
+            displayName:
+            - language: en
+              text: Subtitle
+            - language: de
+              text: Untertitel
+            idShort: Subtitle
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH998#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH998-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: Product data sheet in English
+            - language: de
+              text: Produktdatenblatt in Englisch
+          - category: PARAMETER
+            description:
+            - language: en
+              text: text note
+            displayName:
+            - language: en
+              text: Document description
+            - language: de
+              text: Dokumentenbeschreibung
+            idShort: Description
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN466#004
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN466-004
+              type: ExternalReference
+            value:
+            - language: en
+              text: Technical Datasheet
+            - language: de
+              text: Technisches Datenblatt
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'List of language-dependent keywords of the Document. Note: Mutiple
+                keywords are given as comma separated list for each language. Constraint:
+                For each language-depended KeyWord a Title and Summary shall exist
+                for the given language. Note: This can be intentionally a blank.'
+            displayName:
+            - language: en
+              text: Keywords
+            - language: de
+              text: Stichworte
+            idShort: KeyWords
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH999#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH999-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: 1pager datasheet
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Date when the document status was set. Format is YYYY-MM-DD.
+            displayName:
+            - language: en
+              text: Document status set date
+            - language: de
+              text: Datum der Einstellung des Dokumentenstatus
+            idShort: StatusSetDate
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI000#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI000-003
+              type: ExternalReference
+            value: '2025-02-01'
+            valueType: xs:date
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'Each document version represents a point in time in the document
+                life cycle. This status value refers to the milestones in the document
+                life cycle. The following two values should be used for the application
+                of this guideline: InReview (under review), Released (released)'
+            displayName:
+            - language: en
+              text: Document status
+            - language: de
+              text: Dokumentstatus
+            idShort: StatusValue
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI001#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI001-003
+              type: ExternalReference
+            value: released
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Organiziation short name of the author of the document
+            displayName:
+            - language: en
+              text: Organization short name
+            - language: de
+              text: Kurzname der Organisation
+            idShort: OrganizationShortName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI002-003
+              type: ExternalReference
+            value: AAS Example AG
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Official name of the organization of author of the document
+            displayName:
+            - language: en
+              text: Organization official name
+            - language: de
+              text: Offizieller Name der Organisation
+            idShort: OrganizationOfficialName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI004#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI004-003
+              type: ExternalReference
+            value: AAS Example
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Forms a generic refers to-relationship to another document or
+                document version. They have a loose relationship
+            displayName:
+            - language: en
+              text: Reference to other documents
+            - language: de
+              text: Referenz zu anderen Dokumenten
+            idShort: RefersToEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK288#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK288-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a generic refers to-relationship to another document or
+                  document version. They have a loose relationship
+              idShort: RefersTo
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a based on-relationship to another document or document
+                version. Typically states, that the content of the document bases
+                on another document (e.g. specification requirements). Both have a
+                strong relationship
+            displayName:
+            - language: en
+              text: Based on other documents
+            - language: de
+              text: Basiert auf anderen Dokumenten
+            idShort: BasedOnReferences
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK289#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK289-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a based on-relationship to another document or document
+                  version. Typically states, that the content of the document bases
+                  on another document (e.g. specification requirements). Both have
+                  a strong relationship
+              idShort: BasedOn
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a translation of-relationship to another document or document
+                version. Both have a strong relationship
+            displayName:
+            - language: en
+              text: Translation of other documents
+            - language: de
+              text: "\xDCbersetzung von anderen Elementen"
+            idShort: TranslationOfEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK290#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK290-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a translation of-relationship to another document or document
+                  version. Both have a strong relationship
+              displayName:
+              - language: en
+                text: Translation of
+              - language: de
+                text: "\xDCbersetzung von"
+              idShort: TranslationOf
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: MIME-Type, file name and file contents given by the file SubmodelElement
+            displayName:
+            - language: en
+              text: Digital files
+            - language: de
+              text: Digitale Dateien
+            idShort: DigitalFiles
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK126#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK126-002
+              type: ExternalReference
+            typeValueListElement: File
+            value:
+            - contentType: application/pdf
+              description:
+              - language: en
+                text: 'Note: each DigitalFile represents the same content or Document
+                  version, but can be provided in different technical formats (PDF,
+                  PDFA, html, etc.) or by a link.'
+              displayName:
+              - language: en
+                text: Name of the specific digital file@en
+              - language: de
+                text: Name der spezifischen digitalen Datei@de
+              idShort: DigitalFile
+              modelType: File
+              value: /aasx/files/datasheet_en.pdf
+          - category: PARAMETER
+            contentType: image/jpeg
+            description:
+            - language: en
+              text: 'Provides a preview image of the DocumentVersion, e.g. first page,
+                in a commonly used image format and low resolution. Note: low resolution
+                e.g. < 512 x 512 pixels. Constraint: the MIME type needs to match
+                the file type. Allowed file types are JPG, PNG, BMP.'
+            displayName:
+            - language: en
+              text: Preview file
+            - language: de
+              text: Vorschaudatei
+            idShort: PreviewFile
+            modelType: File
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK127#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK127-002
+              type: ExternalReference
+            value: /aasx/files/datasheet_preview_en.jpg
+        - displayName:
+          - language: en
+            text: Document version
+          - language: de
+            text: Document version
+          idShort: DocumentVersion_de
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003~0/0173-1#01-AHF582#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI503-003/0173-1-01-AHF582-003
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: Language style of the document
+            displayName:
+            - language: en
+              text: Language
+            - language: de
+              text: Sprache
+            idShort: Languages
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN468#008
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN468-008
+              type: ExternalReference
+            typeValueListElement: Property
+            value:
+            - displayName:
+              - language: en
+                text: en (English)
+              - language: de
+                text: en (Englisch)
+              idShort: Language
+              modelType: Property
+              value: de
+              valueId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#07-AAS055#003
+                type: ExternalReference
+              valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Design that partly deviates from the previous
+            displayName:
+            - language: en
+              text: Document version
+            - language: de
+              text: Dokumentenversion
+            idShort: Version
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAP003#005
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAP003-005
+              type: ExternalReference
+            value: '1.0'
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Denotes the focus of the document and has a referential or communicative
+                function, which is to refer to the content, subject matter or theme
+                of the document
+            displayName:
+            - language: en
+              text: Document title
+            - language: de
+              text: Dokumententitel
+            idShort: Title
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG940#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABG940-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: Datasheet 123-ABC-456 (de)
+            - language: de
+              text: Datenblatt 123-ABC-456 (de)
+          - category: PARAMETER
+            description:
+            - language: en
+              text: List of language-dependent subtitles of the Document
+            displayName:
+            - language: en
+              text: Subtitle
+            - language: de
+              text: Untertitel
+            idShort: Subtitle
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH998#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH998-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: Product data sheet in German
+            - language: de
+              text: Produktdatenblatt in Deutsch
+          - category: PARAMETER
+            description:
+            - language: en
+              text: text note
+            displayName:
+            - language: en
+              text: Document description
+            - language: de
+              text: Dokumentenbeschreibung
+            idShort: Description
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN466#004
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN466-004
+              type: ExternalReference
+            value:
+            - language: en
+              text: Technical Datasheet
+            - language: de
+              text: Technisches Datenblatt
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'List of language-dependent keywords of the Document. Note: Mutiple
+                keywords are given as comma separated list for each language. Constraint:
+                For each language-depended KeyWord a Title and Summary shall exist
+                for the given language. Note: This can be intentionally a blank.'
+            displayName:
+            - language: en
+              text: Keywords
+            - language: de
+              text: Stichworte
+            idShort: KeyWords
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH999#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH999-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: 1pager datasheet
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Date when the document status was set. Format is YYYY-MM-DD.
+            displayName:
+            - language: en
+              text: Document status set date
+            - language: de
+              text: Datum der Einstellung des Dokumentenstatus
+            idShort: StatusSetDate
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI000#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI000-003
+              type: ExternalReference
+            value: '2025-02-01'
+            valueType: xs:date
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'Each document version represents a point in time in the document
+                life cycle. This status value refers to the milestones in the document
+                life cycle. The following two values should be used for the application
+                of this guideline: InReview (under review), Released (released)'
+            displayName:
+            - language: en
+              text: Document status
+            - language: de
+              text: Dokumentstatus
+            idShort: StatusValue
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI001#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI001-003
+              type: ExternalReference
+            value: released
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Organiziation short name of the author of the document
+            displayName:
+            - language: en
+              text: Organization short name
+            - language: de
+              text: Kurzname der Organisation
+            idShort: OrganizationShortName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI002-003
+              type: ExternalReference
+            value: AAS Example AG
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Official name of the organization of author of the document
+            displayName:
+            - language: en
+              text: Organization official name
+            - language: de
+              text: Offizieller Name der Organisation
+            idShort: OrganizationOfficialName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI004#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI004-003
+              type: ExternalReference
+            value: AAS Example
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Forms a generic refers to-relationship to another document or
+                document version. They have a loose relationship
+            displayName:
+            - language: en
+              text: Reference to other documents
+            - language: de
+              text: Referenz zu anderen Dokumenten
+            idShort: RefersToEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK288#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK288-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a generic refers to-relationship to another document or
+                  document version. They have a loose relationship
+              idShort: RefersTo
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a based on-relationship to another document or document
+                version. Typically states, that the content of the document bases
+                on another document (e.g. specification requirements). Both have a
+                strong relationship
+            displayName:
+            - language: en
+              text: Based on other documents
+            - language: de
+              text: Basiert auf anderen Dokumenten
+            idShort: BasedOnReferences
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK289#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK289-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a based on-relationship to another document or document
+                  version. Typically states, that the content of the document bases
+                  on another document (e.g. specification requirements). Both have
+                  a strong relationship
+              idShort: BasedOn
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a translation of-relationship to another document or document
+                version. Both have a strong relationship
+            displayName:
+            - language: en
+              text: Translation of other documents
+            - language: de
+              text: "\xDCbersetzung von anderen Elementen"
+            idShort: TranslationOfEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK290#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK290-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a translation of-relationship to another document or document
+                  version. Both have a strong relationship
+              displayName:
+              - language: en
+                text: Translation of
+              - language: de
+                text: "\xDCbersetzung von"
+              idShort: TranslationOf
+              modelType: ReferenceElement
+              value:
+                keys:
+                - type: Submodel
+                  value: https://admin-shell.io/idta/SubmodelTemplate/HandoverDocumentation/2/0
+                - type: SubmodelElementList
+                  value: Documents
+                - type: SubmodelElementCollection
+                  value: '0'
+                type: ModelReference
+          - description:
+            - language: en
+              text: MIME-Type, file name and file contents given by the file SubmodelElement
+            displayName:
+            - language: en
+              text: Digital files
+            - language: de
+              text: Digitale Dateien
+            idShort: DigitalFiles
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK126#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK126-002
+              type: ExternalReference
+            typeValueListElement: File
+            value:
+            - contentType: application/pdf
+              description:
+              - language: en
+                text: 'Note: each DigitalFile represents the same content or Document
+                  version, but can be provided in different technical formats (PDF,
+                  PDFA, html, etc.) or by a link.'
+              displayName:
+              - language: en
+                text: Name of the specific digital file@en
+              - language: de
+                text: Name der spezifischen digitalen Datei@de
+              idShort: DigitalFile
+              modelType: File
+              value: /aasx/files/datasheet_de.pdf
+          - category: PARAMETER
+            contentType: image/jpeg
+            description:
+            - language: en
+              text: 'Provides a preview image of the DocumentVersion, e.g. first page,
+                in a commonly used image format and low resolution. Note: low resolution
+                e.g. < 512 x 512 pixels. Constraint: the MIME type needs to match
+                the file type. Allowed file types are JPG, PNG, BMP.'
+            displayName:
+            - language: en
+              text: Preview file
+            - language: de
+              text: Vorschaudatei
+            idShort: PreviewFile
+            modelType: File
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK127#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK127-002
+              type: ExternalReference
+            value: /aasx/files/datasheet_preview_de.jpg
+        - displayName:
+          - language: en
+            text: Document version
+          - language: de
+            text: Document version
+          idShort: DocumentVersion_en_de_fr
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003~0/0173-1#01-AHF582#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI503-003/0173-1-01-AHF582-003
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: Language style of the document
+            displayName:
+            - language: en
+              text: Language
+            - language: de
+              text: Sprache
+            idShort: Languages
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN468#008
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN468-008
+              type: ExternalReference
+            typeValueListElement: Property
+            value:
+            - displayName:
+              - language: en
+                text: en (English)
+              - language: de
+                text: en (Englisch)
+              idShort: Language
+              modelType: Property
+              supplementalSemanticIds:
+              - keys:
+                - type: GlobalReference
+                  value: https://api.eclass-cdp.com/0173-1-07-AAS045-003
+                type: ExternalReference
+              value: en
+              valueId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#07-AAS045#003
+                type: ExternalReference
+              valueType: xs:string
+            - displayName:
+              - language: en
+                text: de (German)
+              - language: de
+                text: de (Deutsch)
+              idShort: Language
+              modelType: Property
+              supplementalSemanticIds:
+              - keys:
+                - type: GlobalReference
+                  value: https://api.eclass-cdp.com/0173-1-07-AAS055-003
+                type: ExternalReference
+              value: de
+              valueId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#07-AAS055#003
+                type: ExternalReference
+              valueType: xs:string
+            - displayName:
+              - language: en
+                text: fr (French)
+              - language: de
+                text: "fr (Franz\xF6sisch)"
+              idShort: Language
+              modelType: Property
+              supplementalSemanticIds:
+              - keys:
+                - type: GlobalReference
+                  value: https://api.eclass-cdp.com/0173-1-07-AAS051-003
+                type: ExternalReference
+              value: fr
+              valueId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#07-AAS051#003
+                type: ExternalReference
+              valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Design that partly deviates from the previous
+            displayName:
+            - language: en
+              text: Document version
+            - language: de
+              text: Dokumentenversion
+            idShort: Version
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAP003#005
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAP003-005
+              type: ExternalReference
+            value: '1.0'
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Denotes the focus of the document and has a referential or communicative
+                function, which is to refer to the content, subject matter or theme
+                of the document
+            displayName:
+            - language: en
+              text: Document title
+            - language: de
+              text: Dokumententitel
+            idShort: Title
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG940#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABG940-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: Datasheet 123-ABC-456 (en, de, fr)
+            - language: de
+              text: Datenblatt 123-ABC-456 (en, de, fr)
+          - category: PARAMETER
+            description:
+            - language: en
+              text: List of language-dependent subtitles of the Document
+            displayName:
+            - language: en
+              text: Subtitle
+            - language: de
+              text: Untertitel
+            idShort: Subtitle
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH998#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH998-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: Product data sheet in English, German and French
+            - language: de
+              text: "Produktdatenblatt in Englisch, Deutsch und Franz\xF6sisch"
+          - category: PARAMETER
+            description:
+            - language: en
+              text: text note
+            displayName:
+            - language: en
+              text: Document description
+            - language: de
+              text: Dokumentenbeschreibung
+            idShort: Description
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN466#004
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN466-004
+              type: ExternalReference
+            value:
+            - language: en
+              text: Technical Datasheet
+            - language: de
+              text: Technisches Datenblatt
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'List of language-dependent keywords of the Document. Note: Mutiple
+                keywords are given as comma separated list for each language. Constraint:
+                For each language-depended KeyWord a Title and Summary shall exist
+                for the given language. Note: This can be intentionally a blank.'
+            displayName:
+            - language: en
+              text: Keywords
+            - language: de
+              text: Stichworte
+            idShort: KeyWords
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH999#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH999-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: 1pager datasheet
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Date when the document status was set. Format is YYYY-MM-DD.
+            displayName:
+            - language: en
+              text: Document status set date
+            - language: de
+              text: Datum der Einstellung des Dokumentenstatus
+            idShort: StatusSetDate
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI000#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI000-003
+              type: ExternalReference
+            value: '2025-02-01'
+            valueType: xs:date
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'Each document version represents a point in time in the document
+                life cycle. This status value refers to the milestones in the document
+                life cycle. The following two values should be used for the application
+                of this guideline: InReview (under review), Released (released)'
+            displayName:
+            - language: en
+              text: Document status
+            - language: de
+              text: Dokumentstatus
+            idShort: StatusValue
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI001#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI001-003
+              type: ExternalReference
+            value: released
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Organiziation short name of the author of the document
+            displayName:
+            - language: en
+              text: Organization short name
+            - language: de
+              text: Kurzname der Organisation
+            idShort: OrganizationShortName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI002-003
+              type: ExternalReference
+            value: AAS Example AG
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Official name of the organization of author of the document
+            displayName:
+            - language: en
+              text: Organization official name
+            - language: de
+              text: Offizieller Name der Organisation
+            idShort: OrganizationOfficialName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI004#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI004-003
+              type: ExternalReference
+            value: AAS Example
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Forms a generic refers to-relationship to another document or
+                document version. They have a loose relationship
+            displayName:
+            - language: en
+              text: Reference to other documents
+            - language: de
+              text: Referenz zu anderen Dokumenten
+            idShort: RefersToEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK288#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK288-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a generic refers to-relationship to another document or
+                  document version. They have a loose relationship
+              idShort: RefersTo
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a based on-relationship to another document or document
+                version. Typically states, that the content of the document bases
+                on another document (e.g. specification requirements). Both have a
+                strong relationship
+            displayName:
+            - language: en
+              text: Based on other documents
+            - language: de
+              text: Basiert auf anderen Dokumenten
+            idShort: BasedOnReferences
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK289#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK289-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a based on-relationship to another document or document
+                  version. Typically states, that the content of the document bases
+                  on another document (e.g. specification requirements). Both have
+                  a strong relationship
+              idShort: BasedOn
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a translation of-relationship to another document or document
+                version. Both have a strong relationship
+            displayName:
+            - language: en
+              text: Translation of other documents
+            - language: de
+              text: "\xDCbersetzung von anderen Elementen"
+            idShort: TranslationOfEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK290#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK290-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a translation of-relationship to another document or document
+                  version. Both have a strong relationship
+              displayName:
+              - language: en
+                text: Translation of
+              - language: de
+                text: "\xDCbersetzung von"
+              idShort: TranslationOf
+              modelType: ReferenceElement
+              value:
+                keys:
+                - type: Submodel
+                  value: https://admin-shell.io/idta/SubmodelTemplate/HandoverDocumentation/2/0
+                - type: SubmodelElementList
+                  value: Documents
+                - type: SubmodelElementCollection
+                  value: '0'
+                type: ModelReference
+          - description:
+            - language: en
+              text: MIME-Type, file name and file contents given by the file SubmodelElement
+            displayName:
+            - language: en
+              text: Digital files
+            - language: de
+              text: Digitale Dateien
+            idShort: DigitalFiles
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK126#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK126-002
+              type: ExternalReference
+            typeValueListElement: File
+            value:
+            - contentType: application/pdf
+              description:
+              - language: en
+                text: 'Note: each DigitalFile represents the same content or Document
+                  version, but can be provided in different technical formats (PDF,
+                  PDFA, html, etc.) or by a link.'
+              displayName:
+              - language: en
+                text: Name of the specific digital file@en
+              - language: de
+                text: Name der spezifischen digitalen Datei@de
+              idShort: DigitalFile
+              modelType: File
+              value: /aasx/files/datasheet_en_de_fr.pdf
+          - category: PARAMETER
+            contentType: image/jpeg
+            description:
+            - language: en
+              text: 'Provides a preview image of the DocumentVersion, e.g. first page,
+                in a commonly used image format and low resolution. Note: low resolution
+                e.g. < 512 x 512 pixels. Constraint: the MIME type needs to match
+                the file type. Allowed file types are JPG, PNG, BMP.'
+            displayName:
+            - language: en
+              text: Preview file
+            - language: de
+              text: Vorschaudatei
+            idShort: PreviewFile
+            modelType: File
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK127#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK127-002
+              type: ExternalReference
+            value: /aasx/files/datasheet_preview_en_de_fr.jpg
+    - description:
+      - language: en
+        text: This SMC defines one handover document that is described by different
+          elements
+      idShort: CADmodel
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI500#003/0173-1#01-AHF579#003
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI500#003~0/0173-1#01-AHF579#003
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABI500-003/0173-1-01-AHF579-003
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: Document identifyers
+        - language: de
+          text: Dokumentidentifikatoren
+        idShort: DocumentIds
+        modelType: SubmodelElementList
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI501#003
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI501#003/0173-1#01-AHF580#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI501-003
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - displayName:
+          - language: en
+            text: Document identificator
+          - language: de
+            text: Dokumentidentifikator
+          idShort: DocumentId
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI501#003/0173-1#01-AHF580#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI501#003~0/0173-1#01-AHF580#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI501-003/0173-1-01-AHF580-003
+            type: ExternalReference
+          value:
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Identification of the domain in which the given DocumentId is
+                unique. The domain ID can e.g., be the name or acronym of the providing
+                organisation
+            displayName:
+            - language: en
+              text: document domain identificator
+            - language: de
+              text: Document Domain Identifikator
+            idShort: DocumentDomainId
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH994#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH994-003
+              type: ExternalReference
+            value: https://www.aasexample.com/aas/
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Identification number of the Document within a given domain, e.g.
+                the providing organisation.
+            displayName:
+            - language: en
+              text: Document Identifyer
+            - language: de
+              text: Dokumentennummer
+            idShort: DocumentIdentifier
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO099#004
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAO099-004
+              type: ExternalReference
+            value: 123-ABC-789
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: "Flag indicating that a DocumentId within a collection of at least\
+                \ two DocumentId`s is the \u2018primary\u2019 identifier for the document.\
+                \ This is the preferred ID of the document (commonly from the point\
+                \ of view of the owner of the asset)"
+            displayName:
+            - language: en
+              text: Document is primary
+            - language: de
+              text: "Dokument ist prim\xE4r"
+            idShort: DocumentIsPrimary
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH995#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH995-003
+              type: ExternalReference
+            value: 'true'
+            valueType: xs:boolean
+      - displayName:
+        - language: en
+          text: Document classifications
+        - language: de
+          text: Dokumentklassifikationen
+        idShort: DocumentClassifications
+        modelType: SubmodelElementList
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI502#003
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI502#003/0173-1#01-AHF581#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI502-003
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - displayName:
+          - language: en
+            text: Document classification
+          - language: de
+            text: Dokumentklassifikation
+          idShort: DocumentClassification
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI502#003/0173-1#01-AHF581#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI502#003~0/0173-1#01-AHF581#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI502-003/0173-1-01-AHF581-003
+            type: ExternalReference
+          value:
+          - category: PARAMETER
+            description:
+            - language: en
+              text: "Unique ID of the document class within a classficationsystem.\
+                \ Constraint: If ClassificationSystem is set to \u201CVDI2770:2018\u201D\
+                , the given IDs of VDI2770:2018 shall be used"
+            displayName:
+            - language: en
+              text: Class identificator
+            - language: de
+              text: Klassenidentifikator
+            idShort: ClassId
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH996#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH996-003
+              type: ExternalReference
+            value: 02-02
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: "List of language-dependent names of the selected ClassID. Constraint:\
+                \ If ClassificationSystem is set to \u201CVDI2770:2018\u201D then\
+                \ the given names of VDI2770:2018 need be used. Constraint: languages\
+                \ shall match at least the language specifications of the included\
+                \ DocumentVersions (below)."
+            displayName:
+            - language: en
+              text: Class Name
+            - language: en
+              text: Klassenname
+            idShort: ClassName
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABJ219#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABJ219-002
+              type: ExternalReference
+            value:
+            - language: en
+              text: Drawings, plans
+            - language: de
+              text: "Zeichnungen, Pl\xE4ne"
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Identification of the classification system. For classifications
+                according VDI 2270 always set to "VDI2770:2018". Further classification
+                systems are commonly used, such as "IEC61355-1:2008".
+            displayName:
+            - language: en
+              text: Classification system
+            - language: de
+              text: Klassifizierungssystem
+            idShort: ClassificationSystem
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH997#003
+              type: ExternalReference
+            value: VDI2770:2020
+            valueType: xs:string
+      - displayName:
+        - language: en
+          text: Document versions
+        - language: de
+          text: Dokumentenversionen
+        idShort: DocumentVersions
+        modelType: SubmodelElementList
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI503#003
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI503-003
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - displayName:
+          - language: en
+            text: Document version
+          - language: de
+            text: Document version
+          idShort: DocumentVersion_file
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003~0/0173-1#01-AHF582#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI503-003/0173-1-01-AHF582-003
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: Language style of the document
+            displayName:
+            - language: en
+              text: Language
+            - language: de
+              text: Sprache
+            idShort: Languages
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN468#008
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN468-008
+              type: ExternalReference
+            typeValueListElement: Property
+            value:
+            - displayName:
+              - language: en
+                text: language-neutral
+              - language: de
+                text: sprachneutral
+              idShort: Language
+              modelType: Property
+              value: language-neutral
+              valueId:
+                keys:
+                - type: GlobalReference
+                  value: ' 0173-1#07-ABJ620#003'
+                type: ExternalReference
+              valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Design that partly deviates from the previous
+            displayName:
+            - language: en
+              text: Document version
+            - language: de
+              text: Dokumentenversion
+            idShort: Version
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAP003#005
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAP003-005
+              type: ExternalReference
+            value: '1.0'
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Denotes the focus of the document and has a referential or communicative
+                function, which is to refer to the content, subject matter or theme
+                of the document
+            displayName:
+            - language: en
+              text: Document title
+            - language: de
+              text: Dokumententitel
+            idShort: Title
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG940#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABG940-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: CAD model (STEP)
+            - language: de
+              text: CAD model (STEP)
+          - category: PARAMETER
+            description:
+            - language: en
+              text: List of language-dependent subtitles of the Document
+            displayName:
+            - language: en
+              text: Subtitle
+            - language: de
+              text: Untertitel
+            idShort: Subtitle
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH998#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH998-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: CAD model language neutral
+            - language: de
+              text: CAD Modell sprachneutral
+          - category: PARAMETER
+            description:
+            - language: en
+              text: text note
+            displayName:
+            - language: en
+              text: Document description
+            - language: de
+              text: Dokumentenbeschreibung
+            idShort: Description
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN466#004
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN466-004
+              type: ExternalReference
+            value:
+            - language: en
+              text: CAD Model
+            - language: de
+              text: CAD Modell
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'List of language-dependent keywords of the Document. Note: Mutiple
+                keywords are given as comma separated list for each language. Constraint:
+                For each language-depended KeyWord a Title and Summary shall exist
+                for the given language. Note: This can be intentionally a blank.'
+            displayName:
+            - language: en
+              text: Keywords
+            - language: de
+              text: Stichworte
+            idShort: KeyWords
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH999#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH999-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: CAD Model
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Date when the document status was set. Format is YYYY-MM-DD.
+            displayName:
+            - language: en
+              text: Document status set date
+            - language: de
+              text: Datum der Einstellung des Dokumentenstatus
+            idShort: StatusSetDate
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI000#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI000-003
+              type: ExternalReference
+            value: '2025-02-01'
+            valueType: xs:date
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'Each document version represents a point in time in the document
+                life cycle. This status value refers to the milestones in the document
+                life cycle. The following two values should be used for the application
+                of this guideline: InReview (under review), Released (released)'
+            displayName:
+            - language: en
+              text: Document status
+            - language: de
+              text: Dokumentstatus
+            idShort: StatusValue
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI001#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI001-003
+              type: ExternalReference
+            value: released
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Organiziation short name of the author of the document
+            displayName:
+            - language: en
+              text: Organization short name
+            - language: de
+              text: Kurzname der Organisation
+            idShort: OrganizationShortName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI002-003
+              type: ExternalReference
+            value: AAS Example AG
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Official name of the organization of author of the document
+            displayName:
+            - language: en
+              text: Organization official name
+            - language: de
+              text: Offizieller Name der Organisation
+            idShort: OrganizationOfficialName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI004#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI004-003
+              type: ExternalReference
+            value: AAS Example
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Forms a generic refers to-relationship to another document or
+                document version. They have a loose relationship
+            displayName:
+            - language: en
+              text: Reference to other documents
+            - language: de
+              text: Referenz zu anderen Dokumenten
+            idShort: RefersToEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK288#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK288-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a generic refers to-relationship to another document or
+                  document version. They have a loose relationship
+              idShort: RefersTo
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a based on-relationship to another document or document
+                version. Typically states, that the content of the document bases
+                on another document (e.g. specification requirements). Both have a
+                strong relationship
+            displayName:
+            - language: en
+              text: Based on other documents
+            - language: de
+              text: Basiert auf anderen Dokumenten
+            idShort: BasedOnReferences
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK289#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK289-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a based on-relationship to another document or document
+                  version. Typically states, that the content of the document bases
+                  on another document (e.g. specification requirements). Both have
+                  a strong relationship
+              idShort: BasedOn
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a translation of-relationship to another document or document
+                version. Both have a strong relationship
+            displayName:
+            - language: en
+              text: Translation of other documents
+            - language: de
+              text: "\xDCbersetzung von anderen Elementen"
+            idShort: TranslationOfEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK290#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK290-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a translation of-relationship to another document or document
+                  version. Both have a strong relationship
+              displayName:
+              - language: en
+                text: Translation of
+              - language: de
+                text: "\xDCbersetzung von"
+              idShort: TranslationOf
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: MIME-Type, file name and file contents given by the file SubmodelElement
+            displayName:
+            - language: en
+              text: Digital files
+            - language: de
+              text: Digitale Dateien
+            idShort: DigitalFiles
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK126#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK126-002
+              type: ExternalReference
+            typeValueListElement: File
+            value:
+            - contentType: application/step
+              description:
+              - language: en
+                text: 'Note: each DigitalFile represents the same content or Document
+                  version, but can be provided in different technical formats (PDF,
+                  PDFA, html, etc.) or by a link.'
+              displayName:
+              - language: en
+                text: Name of the specific digital file@en
+              - language: de
+                text: Name der spezifischen digitalen Datei@de
+              idShort: DigitalFile
+              modelType: File
+              value: /aasx/files/3dmodel.step
+          - category: PARAMETER
+            contentType: text/plain
+            description:
+            - language: en
+              text: 'Provides a preview image of the DocumentVersion, e.g. first page,
+                in a commonly used image format and low resolution. Note: low resolution
+                e.g. < 512 x 512 pixels. Constraint: the MIME type needs to match
+                the file type. Allowed file types are JPG, PNG, BMP.'
+            displayName:
+            - language: en
+              text: Preview file
+            - language: de
+              text: Vorschaudatei
+            idShort: PreviewFile
+            modelType: File
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK127#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK127-002
+              type: ExternalReference
+            value: ''
+        - displayName:
+          - language: en
+            text: Document version
+          - language: de
+            text: Document version
+          idShort: DocumentVersion_URL
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003~0/0173-1#01-AHF582#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI503-003/0173-1-01-AHF582-003
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: Language style of the document
+            displayName:
+            - language: en
+              text: Language
+            - language: de
+              text: Sprache
+            idShort: Languages
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN468#008
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN468-008
+              type: ExternalReference
+            typeValueListElement: Property
+            value:
+            - displayName:
+              - language: en
+                text: language-neutral
+              - language: de
+                text: sprachneutral
+              idShort: Language
+              modelType: Property
+              value: language-neutral
+              valueId:
+                keys:
+                - type: GlobalReference
+                  value: ' 0173-1#07-ABJ620#003'
+                type: ExternalReference
+              valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Design that partly deviates from the previous
+            displayName:
+            - language: en
+              text: Document version
+            - language: de
+              text: Dokumentenversion
+            idShort: Version
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAP003#005
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAP003-005
+              type: ExternalReference
+            value: '1.0'
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Denotes the focus of the document and has a referential or communicative
+                function, which is to refer to the content, subject matter or theme
+                of the document
+            displayName:
+            - language: en
+              text: Document title
+            - language: de
+              text: Dokumententitel
+            idShort: Title
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG940#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABG940-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: CAD model (STEP)
+            - language: de
+              text: CAD model (STEP)
+          - category: PARAMETER
+            description:
+            - language: en
+              text: List of language-dependent subtitles of the Document
+            displayName:
+            - language: en
+              text: Subtitle
+            - language: de
+              text: Untertitel
+            idShort: Subtitle
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH998#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH998-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: CAD model language neutral
+            - language: de
+              text: CAD Modell sprachneutral
+          - category: PARAMETER
+            description:
+            - language: en
+              text: text note
+            displayName:
+            - language: en
+              text: Document description
+            - language: de
+              text: Dokumentenbeschreibung
+            idShort: Description
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN466#004
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN466-004
+              type: ExternalReference
+            value:
+            - language: en
+              text: CAD Model
+            - language: de
+              text: CAD Modell
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'List of language-dependent keywords of the Document. Note: Mutiple
+                keywords are given as comma separated list for each language. Constraint:
+                For each language-depended KeyWord a Title and Summary shall exist
+                for the given language. Note: This can be intentionally a blank.'
+            displayName:
+            - language: en
+              text: Keywords
+            - language: de
+              text: Stichworte
+            idShort: KeyWords
+            modelType: MultiLanguageProperty
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH999#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH999-003
+              type: ExternalReference
+            value:
+            - language: en
+              text: CAD Model
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Date when the document status was set. Format is YYYY-MM-DD.
+            displayName:
+            - language: en
+              text: Document status set date
+            - language: de
+              text: Datum der Einstellung des Dokumentenstatus
+            idShort: StatusSetDate
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI000#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI000-003
+              type: ExternalReference
+            value: '2025-02-01'
+            valueType: xs:date
+          - category: PARAMETER
+            description:
+            - language: en
+              text: 'Each document version represents a point in time in the document
+                life cycle. This status value refers to the milestones in the document
+                life cycle. The following two values should be used for the application
+                of this guideline: InReview (under review), Released (released)'
+            displayName:
+            - language: en
+              text: Document status
+            - language: de
+              text: Dokumentstatus
+            idShort: StatusValue
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI001#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI001-003
+              type: ExternalReference
+            value: released
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Organiziation short name of the author of the document
+            displayName:
+            - language: en
+              text: Organization short name
+            - language: de
+              text: Kurzname der Organisation
+            idShort: OrganizationShortName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI002-003
+              type: ExternalReference
+            value: AAS Example AG
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Official name of the organization of author of the document
+            displayName:
+            - language: en
+              text: Organization official name
+            - language: de
+              text: Offizieller Name der Organisation
+            idShort: OrganizationOfficialName
+            modelType: Property
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI004#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABI004-003
+              type: ExternalReference
+            value: AAS Example
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Forms a generic refers to-relationship to another document or
+                document version. They have a loose relationship
+            displayName:
+            - language: en
+              text: Reference to other documents
+            - language: de
+              text: Referenz zu anderen Dokumenten
+            idShort: RefersToEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK288#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK288-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a generic refers to-relationship to another document or
+                  document version. They have a loose relationship
+              idShort: RefersTo
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a based on-relationship to another document or document
+                version. Typically states, that the content of the document bases
+                on another document (e.g. specification requirements). Both have a
+                strong relationship
+            displayName:
+            - language: en
+              text: Based on other documents
+            - language: de
+              text: Basiert auf anderen Dokumenten
+            idShort: BasedOnReferences
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK289#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK289-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a based on-relationship to another document or document
+                  version. Typically states, that the content of the document bases
+                  on another document (e.g. specification requirements). Both have
+                  a strong relationship
+              idShort: BasedOn
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: Forms a translation of-relationship to another document or document
+                version. Both have a strong relationship
+            displayName:
+            - language: en
+              text: Translation of other documents
+            - language: de
+              text: "\xDCbersetzung von anderen Elementen"
+            idShort: TranslationOfEntities
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK290#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK290-002
+              type: ExternalReference
+            typeValueListElement: ReferenceElement
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Forms a translation of-relationship to another document or document
+                  version. Both have a strong relationship
+              displayName:
+              - language: en
+                text: Translation of
+              - language: de
+                text: "\xDCbersetzung von"
+              idShort: TranslationOf
+              modelType: ReferenceElement
+          - description:
+            - language: en
+              text: MIME-Type, file name and file contents given by the file SubmodelElement
+            displayName:
+            - language: en
+              text: Digital files
+            - language: de
+              text: Digitale Dateien
+            idShort: DigitalFiles
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK126#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK126-002
+              type: ExternalReference
+            typeValueListElement: File
+            value:
+            - contentType: application/step
+              description:
+              - language: en
+                text: 'Note: each DigitalFile represents the same content or Document
+                  version, but can be provided in different technical formats (PDF,
+                  PDFA, html, etc.) or by a link.'
+              displayName:
+              - language: en
+                text: Name of the specific digital file@en
+              - language: de
+                text: Name der spezifischen digitalen Datei@de
+              idShort: DigitalFile
+              modelType: File
+              value: https://files.aasexample.com/path/cadmodel.step
+          - category: PARAMETER
+            contentType: text/plain
+            description:
+            - language: en
+              text: 'Provides a preview image of the DocumentVersion, e.g. first page,
+                in a commonly used image format and low resolution. Note: low resolution
+                e.g. < 512 x 512 pixels. Constraint: the MIME type needs to match
+                the file type. Allowed file types are JPG, PNG, BMP.'
+            displayName:
+            - language: en
+              text: Preview file
+            - language: de
+              text: Vorschaudatei
+            idShort: PreviewFile
+            modelType: File
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK127#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK127-002
+              type: ExternalReference
+            value: ''
+  - idShort: Entites
+    modelType: SubmodelElementList
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/vdi/2770/1/0/EntityForDocumentation
+      type: ExternalReference
+    typeValueListElement: Entity
+    value:
+    - category: PARAMETER
+      description:
+      - language: en
+        text: 'States, that the described Entity is an important entity for documentation
+          of the superordinate Asset of the Asset Administration Shell. Note: typically,
+          such Entities are well-identified sub-parts of the Asset, such as supplier
+          parts delivered to the manufacturer of the Asset.'
+      entityType: CoManagedEntity
+      idShort: Entity
+      modelType: Entity
+  supplementalSemanticIds:
+  - keys:
+    - type: GlobalReference
+      value: https://api.eclass-cdp.com/0173-1-01-AHF578-003
+    type: ExternalReference

@@ -1,0 +1,1877 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: NotApplicable
+    defaultThumbnail:
+      contentType: image/jpeg
+      path: /aasx/files/IDTA-02048_Submodel_PredictiveMaintenance_Title.jpg
+    globalAssetId: https://admin-shell.io/idta/asset/PredictiveMaintenance/1/0
+  id: https://admin-shell.io/idta/aas/PredictiveMaintenance/1/0
+  idShort: PredictiveMaintenanceAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/PredictiveMaintenance/1/0
+    type: ModelReference
+conceptDescriptions:
+- description:
+  - language: en
+    text: Information about remaining useful life (RUL) prediction in the context
+      of predictive maintenance
+  - language: de
+    text: "Informationen \xFCber die Prognose der nutzbaren Restlebensdauer (RUL)\
+      \ im Kontext der vorausschauenden Wartung"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Information about remaining useful life (RUL) prediction in the context
+          of predictive maintenance
+      - language: de
+        text: "Informationen \xFCber die Prognose der nutzbaren Restlebensdauer (RUL)\
+          \ im Kontext der vorausschauenden Wartung"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Remaining useful life prediction
+      - language: de
+        text: Prognose der Restlebensdauer
+  id: https://admin-shell.io/idta/PredictiveMaintenance/RemainingUsefulLifePrediction/1/0
+  idShort: RemainingUsefulLifePrediction
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Remaining useful life time, bades on Lifetime model of OPC Foundation (https://reference.opcfoundation.org/DI/v104/docs/10)
+  - language: de
+    text: Verbleibende Betriebszeit in Anlehnung an Lifetime model der OPC Foundation
+      (https://reference.opcfoundation.org/DI/v104/docs/10)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Remaining useful life time, bades on Lifetime model of OPC Foundation
+          (https://reference.opcfoundation.org/DI/v104/docs/10)
+      - language: de
+        text: Verbleibende Betriebszeit in Anlehnung an Lifetime model der OPC Foundation
+          (https://reference.opcfoundation.org/DI/v104/docs/10)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Remaining useful lifetime
+      - language: de
+        text: Vergleibende Lebensdauer
+  id: https://admin-shell.io/idta/PredictiveMaintenanceRemainingUsefulLifetime/1/0
+  idShort: RemainingUsefulLifetime
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Type of wear-relevant duration, e.g. time, cycles, distance, etc.
+  - language: de
+    text: "Art der verschlei\xDFrelevanten Dauer, z.B. Zeit, Zyklen, Wegstrecke, etc."
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Type of wear-relevant duration, e.g. time, cycles, distance, etc.
+      - language: de
+        text: "Art der verschlei\xDFrelevanten Dauer, z.B. Zeit, Zyklen, Wegstrecke,\
+          \ etc."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Type of duration
+      - language: de
+        text: Art der Dauer
+  id: https://admin-shell.io/idta/PredictiveMaintenance/IndicationType/1/0
+  idShort: IndicationType
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Value of duration in the wear relevant unit, e.g. time, operation cycles,
+      distance, etc.
+  - language: de
+    text: "Zahlenwert der Dauer in der verschlei\xDFrelevanten Einheit, z.B. Zeit,\
+      \ Zyklen, Wegstrecke, etc."
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Value of duration in the wear relevant unit, e.g. time, operation cycles,
+          distance, etc.
+      - language: de
+        text: "Zahlenwert der Dauer in der verschlei\xDFrelevanten Einheit, z.B. Zeit,\
+          \ Zyklen, Wegstrecke, etc."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Duration value
+      - language: de
+        text: Zahlenwert Dauer
+  id: https://admin-shell.io/idta/PredictiveMaintenance/DurationValue/1/0
+  idShort: DurationValue
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Wear relevant physical unit, e.g. time, operation cycles, distance, etc.
+  - language: de
+    text: "Verschlei\xDFrelevante physikalische Einheit, z.B. Zeit, Zyklen, Wegstrecke,\
+      \ etc."
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Wear relevant physical unit, e.g. time, operation cycles, distance,
+          etc.
+      - language: de
+        text: "Verschlei\xDFrelevante physikalische Einheit, z.B. Zeit, Zyklen, Wegstrecke,\
+          \ etc."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Unit of the duration
+      - language: de
+        text: Einheit der Dauer
+  id: https://admin-shell.io/idta/PredictiveMaintenance/EngineeringUnit/1/0
+  idShort: EngineeringUnit
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Starting value from which the duration is measured in the wear-relevant
+      unit, e.g. time, cycles, distance, etc.
+  - language: de
+    text: "Startwert, von dem ab die Dauer gemessen wird in der verschlei\xDFrelevanten\
+      \ Einheit, z.B. Zeit, Zyklen, Wegstrecke, etc."
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Starting value from which the duration is measured in the wear-relevant
+          unit, e.g. time, cycles, distance, etc.
+      - language: de
+        text: "Startwert, von dem ab die Dauer gemessen wird in der verschlei\xDF\
+          relevanten Einheit, z.B. Zeit, Zyklen, Wegstrecke, etc."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Start value of duration
+      - language: de
+        text: Startwert der Dauer
+  id: https://admin-shell.io/idta/PredictiveMaintenance/StartValue/1/0
+  idShort: StartValue
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Start date and time from which the duration is measured
+  - language: de
+    text: Startdatum und -zeit, von der ab die Dauer gemessen wird
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: en
+        text: Start date and time from which the duration is measured
+      - language: de
+        text: Startdatum und -zeit, von der ab die Dauer gemessen wird
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Start datetime of the duration
+      - language: de
+        text: Startzeitpunkt der Dauer
+  id: https://admin-shell.io/idta/PredictiveMaintenance/StartDateTime/1/0
+  idShort: StartDateTime
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Description of the wear duration information
+  - language: de
+    text: "Beschreibung der Angabe zur verschlei\xDFrelevanten Dauer"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Description of the wear duration information
+      - language: de
+        text: "Beschreibung der Angabe zur verschlei\xDFrelevanten Dauer"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Description of the duration
+      - language: de
+        text: Beschreibung der Dauer
+  id: https://admin-shell.io/idta/PredictiveMaintenance/Description/1/0
+  idShort: Description
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: mark attributed to an instant by means of a specified timescale, expressed
+      as a date and a time
+  - language: de
+    text: "Markierung, zugeordnet zu einem Moment mittles einer spezifischen Zeitskala,\
+      \ ausgedr\xFCckt als Datum und Uhrzeit"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: en
+        text: mark attributed to an instant by means of a specified timescale, expressed
+          as a date and a time
+      - language: de
+        text: "Markierung, zugeordnet zu einem Moment mittles einer spezifischen Zeitskala,\
+          \ ausgedr\xFCckt als Datum und Uhrzeit"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: time stamp (date and time)
+      - language: de
+        text: Zeitstempel (Datum und Uhrzeit)
+  id: https://admin-shell.io/idta/PredictiveMaintenance/RemainingUsfulLifeDateTime/1/0
+  idShort: RemainingUsfulLifeDateTime
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: confidence interval, measured in the unit of the predicted value
+  - language: de
+    text: Konfidenzintervall in der Einheit des prognositizierten Wertes
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: confidence interval, measured in the unit of the predicted value
+      - language: de
+        text: Konfidenzintervall in der Einheit des prognositizierten Wertes
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Confidence interval
+      - language: de
+        text: Konfidenzintervall
+  id: https://admin-shell.io/idta/PredictiveMaintenance/ConfidenceInterval/1/0
+  idShort: ConfidenceInterval
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: List of boundary conditions for which remaining useful life has been predicted
+  - language: de
+    text: Liste der Randbedingungen unter denen die nutzbare Restlebensdauer prognostiziert
+      wurde
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: List of boundary conditions for which remaining useful life has been
+          predicted
+      - language: de
+        text: Liste der Randbedingungen unter denen die nutzbare Restlebensdauer prognostiziert
+          wurde
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: List of boundary conditions of remaining useful life prediction
+      - language: de
+        text: "Liste der Randbedingungen f\xFCr die Prognose der nutzbaren Restlebensdauer"
+  id: https://admin-shell.io/idta/PredictiveMaintenance/ListRULBoundaryConditions/1/0
+  idShort: ListRULBoundaryConditions
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Boundary condition for which remaining useful life has been predicted
+  - language: de
+    text: Randbedingung unter der die nutzbare Restlebensdauer prognositiziert wurde
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Boundary condition for which remaining useful life has been predicted
+      - language: de
+        text: Randbedingung unter der die nutzbare Restlebensdauer prognositiziert
+          wurde
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Boundary condition for remaining useful life prediction
+      - language: de
+        text: "Randbedingung f\xFCr die Prognose der nutzbaren Restlebensdauer"
+  id: https://admin-shell.io/idta/PredictiveMaintenance/RULCondition/1/0
+  idShort: RULCondition
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Name of the indicator (process value, KPI, material property, asset property)
+      describing a boundary condition for which RUL prediction is valid.
+  - language: de
+    text: "Bezeichnung des Indikators (Prozesswert, KPI, Materialeigenschaft, Anlageneigenschaft),\
+      \ der eine Randbedingung beschreibt, f\xFCr die die RUL-Vorhersage g\xFCltig\
+      \ ist."
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of the indicator (process value, KPI, material property, asset
+          property) describing a boundary condition for which RUL prediction is valid.
+      - language: de
+        text: "Bezeichnung des Indikators (Prozesswert, KPI, Materialeigenschaft,\
+          \ Anlageneigenschaft), der eine Randbedingung beschreibt, f\xFCr die die\
+          \ RUL-Vorhersage g\xFCltig ist."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Indicator name
+      - language: de
+        text: Bezeichnung des Indikators
+  id: https://admin-shell.io/idta/PredictiveMaintenance/RULCondition/1/0
+  idShort: ConditionName
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: If this boundary condition is used in the model for RUL prediction true,
+      else false
+  - language: de
+    text: "Wenn diese Randbedingung im Modell f\xFCr die RUL Prognose verwendet true\
+      \ sonst false"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: BOOLEAN
+      definition:
+      - language: en
+        text: If this boundary condition is used in the model for RUL prediction true,
+          else false
+      - language: de
+        text: "Wenn diese Randbedingung im Modell f\xFCr die RUL Prognose verwendet\
+          \ true sonst false"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Condition is used in RUL model
+      - language: de
+        text: Bedingung wird im RUL Modell verwendet
+  id: https://admin-shell.io/idta/PredictiveMaintenance/IsBoundaryConditionUsedInModel/1/0
+  idShort: IsBoundaryConditionUsedInModel
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Value range of the indicator (process value, KPI, material property, asset
+      property) describing a boundary condition for which RUL prediction is valid.
+  - language: de
+    text: "Wertebereich des Indikators (Prozesswert, KPI, Materialeigenschaft, Anlageneigenschaft),\
+      \ der eine Randbedingung beschreibt, f\xFCr die die RUL-Vorhersage g\xFCltig\
+      \ ist."
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Value range of the indicator (process value, KPI, material property,
+          asset property) describing a boundary condition for which RUL prediction
+          is valid.
+      - language: de
+        text: "Wertebereich des Indikators (Prozesswert, KPI, Materialeigenschaft,\
+          \ Anlageneigenschaft), der eine Randbedingung beschreibt, f\xFCr die die\
+          \ RUL-Vorhersage g\xFCltig ist."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Indicator value range
+      - language: de
+        text: Wertebereich des Indikators
+  id: https://admin-shell.io/idta/PredictiveMaintenance/BoundaryValueRange/1/0
+  idShort: BoundaryValueRange
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Engineering Unit of the boundary condition indicator
+  - language: de
+    text: Physikalische Einheit des Indikators, der die Randbedingung beschreibt
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Engineering Unit of the boundary condition indicator
+      - language: de
+        text: Physikalische Einheit des Indikators, der die Randbedingung beschreibt
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Unit of the indicator
+      - language: de
+        text: Einheit des Indikators
+  id: https://admin-shell.io/idta/PredictiveMaintenance/BoundaryEngineeringUnit/1/0
+  idShort: BoundaryEngineeringUnit
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Drift information of AI model
+  - language: de
+    text: Drift Information of AI Model
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Drift information of AI model
+      - language: de
+        text: Drift Information of AI Model
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Drift information
+      - language: de
+        text: Drift Information
+  id: https://admin-shell.io/idta/PredictiveMaintenance/DriftInfoAIModel/1/0
+  idShort: DriftInfoAIModel
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Mean value of the distribution of indicator values
+  - language: de
+    text: Mttelwert der Verteilung des Indikators
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Mean value of the distribution of indicator values
+      - language: de
+        text: Mttelwert der Verteilung des Indikators
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Mean value
+      - language: de
+        text: Mittelwert
+  id: https://admin-shell.io/idta/PredictiveMaintenance/MeanValue/1/0
+  idShort: MeanValue
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Standard deviation of the distribution of indicator values
+  - language: de
+    text: Standardabweichung der Verteilung des Indikators
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Standard deviation of the distribution of indicator values
+      - language: de
+        text: Standardabweichung der Verteilung des Indikators
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Standard deviation
+      - language: de
+        text: Standardabweichung
+      valueList:
+        valueReferencePairs:
+        - value: physical
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/ids/cd/0808-6473-3703-2442
+            type: ExternalReference
+        - value: data-driven
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/ids/cd/5835-9278-4211-4979
+            type: ExternalReference
+        - value: hybrid
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/ids/cd/1360-6718-1254-6889
+            type: ExternalReference
+  id: https://admin-shell.io/idta/PredictiveMaintenance/Standarddeviation/1/0
+  idShort: Standarddeviation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Skewness of the distribution of indicator values
+  - language: de
+    text: Schiefe der Verteilung des Indikators
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Skewness of the distribution of indicator values
+      - language: de
+        text: Schiefe der Verteilung des Indikators
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Skewness
+      - language: de
+        text: Schiefe
+  id: https://admin-shell.io/idta/PredictiveMaintenance/Skewness/1/0
+  idShort: Skewness
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Description of the boundary of a RUL prediction condition
+  - language: de
+    text: Beschreibung einer RUL Vorhersage-Randbedingung
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Description of the boundary of a RUL prediction condition
+      - language: de
+        text: Beschreibung einer RUL Vorhersage-Randbedingung
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Description of the boundary of a RUL prediction condition
+      - language: de
+        text: Beschreibung einer RUL Vorhersage-Randbedingung
+  id: https://admin-shell.io/idta/PredictiveMaintenance/BoundaryDescription/1/0
+  idShort: BoundaryDescription
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about the model for RUL prediction relevant in the context of
+      predictive maintenance
+  - language: de
+    text: "Informationen \xFCber das Modell zur Prognose der RUL im Kontext der vorausschauenden\
+      \ Wartung"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Information about the model for RUL prediction relevant in the context
+          of predictive maintenance
+      - language: de
+        text: "Informationen \xFCber das Modell zur Prognose der RUL im Kontext der\
+          \ vorausschauenden Wartung"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Prediction model information
+      - language: de
+        text: Informationen zum Prognosemodell
+  id: https://admin-shell.io/idta/PredictiveMaintenance/PredictionModelInformation/1/0
+  idShort: PredictionModelInformation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Model type as an enumerated value: physical based methods, data-driven
+      methods, hybrid methods'
+  - language: de
+    text: 'Modeltyp als enumerierter Wert: physical based methods, data-driven methods,
+      hybrid methods'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Model type as an enumerated value: physical based methods, data-driven
+          methods, hybrid methods'
+      - language: de
+        text: 'Modeltyp als enumerierter Wert: physical based methods, data-driven
+          methods, hybrid methods'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Model type
+      - language: de
+        text: Modelltyp
+  id: https://admin-shell.io/idta/PredictiveMaintenance/ModelType/1/0
+  idShort: ModelType
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: More detailed description of the model type used for RUL prediction (optional)
+  - language: de
+    text: "Detailliertere Beschreibung des Modelltyps, der f\xFCr die RUL Prognose\
+      \ verwendet wird (optional)"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: More detailed description of the model type used for RUL prediction
+          (optional)
+      - language: de
+        text: "Detailliertere Beschreibung des Modelltyps, der f\xFCr die RUL Prognose\
+          \ verwendet wird (optional)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Model description
+      - language: de
+        text: Modellbeschreibung
+  id: https://admin-shell.io/idta/PredictiveMaintenance/ModelDescription/1/0
+  idShort: ModelDescription
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Reference to AIModelNameplate
+  - language: de
+    text: Referenz auf AIModelNameplate
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Reference to AIModelNameplate
+      - language: de
+        text: Referenz auf AIModelNameplate
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Reference to AIModelNameplate
+      - language: de
+        text: Referenz auf AIModelNameplate
+  id: https://admin-shell.io/idta/PredictiveMaintenance/SMAIModelNamePlate/1/0
+  idShort: smAIModelNamePlate
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: List for defining pre-alerts which should be raised before remaining useful
+      life is exceeded
+  - language: de
+    text: "Liste, um Voralarme zu definieren, die vor Erreichen der Restlebensdauer\
+      \ ausgel\xF6st werden sollen"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: List for defining pre-alerts which should be raised before remaining
+          useful life is exceeded
+      - language: de
+        text: "Liste, um Voralarme zu definieren, die vor Erreichen der Restlebensdauer\
+          \ ausgel\xF6st werden sollen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Pre-alert list
+      - language: de
+        text: Voralarmliste
+  id: https://admin-shell.io/idta/PredictiveMaintenance/PreAlerts/1/0
+  idShort: ListPreAlerts
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Definition of a pre-alert which should be raised before remaining useful
+      life is exceeded
+  - language: de
+    text: "Definition eiens Voralarms, der vor Erreichen der Restlebensdauer ausgel\xF6\
+      st werden sollen"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Definition of a pre-alert which should be raised before remaining useful
+          life is exceeded
+      - language: de
+        text: "Definition eiens Voralarms, der vor Erreichen der Restlebensdauer ausgel\xF6\
+          st werden sollen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Pre-alert
+      - language: de
+        text: Voralarm
+  id: https://admin-shell.io/idta/PredictiveMaintenance/PreAlert/1/0
+  idShort: PreAlert
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Message to be displayed when alarm regarding predicted remaining useful
+      life is raised
+  - language: de
+    text: "Nachricht, die bei Ausl\xF6sen eines Alarms bez\xFCglich der vorhergesagten\
+      \ verbleibenden Restnutzungsdauer angezeigt wird"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Message to be displayed when alarm regarding predicted remaining useful
+          life is raised
+      - language: de
+        text: "Nachricht, die bei Ausl\xF6sen eines Alarms bez\xFCglich der vorhergesagten\
+          \ verbleibenden Restnutzungsdauer angezeigt wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Remaining usable life alert message
+      - language: de
+        text: "Alarmnachricht f\xFCr verbleibende Restnutzungsdauer"
+  id: https://admin-shell.io/idta/PredictiveMaintenance/PreAlertMessage/1/0
+  idShort: PreAlertMessage
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Pre-warning duration in wear relevant unit before remaining useful life
+      is exceeded
+  - language: de
+    text: "Vorwarndauer in verschlei\xDFrelevanter Einheit vor Eintritt der \xDCberschreitung\
+      \ verbleibenden Restnutzungsdauer"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Pre-warning duration in wear relevant unit before remaining useful life
+          is exceeded
+      - language: de
+        text: "Vorwarndauer in verschlei\xDFrelevanter Einheit vor Eintritt der \xDC\
+          berschreitung verbleibenden Restnutzungsdauer"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Pre-alert value
+      - language: de
+        text: Voralarmwert
+  id: https://admin-shell.io/idta/PredictiveMaintenance/PreAlertValue/1/0
+  idShort: PreAlertValue
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Alert information which should be triggered or displayed after exceeding
+      remaining useful life
+  - language: de
+    text: "Alarminformationen die ausgel\xF6st oder angezeigt werden sollen, wenn\
+      \ die Restlebensdauer \xFCberschritten wird"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Alert information which should be triggered or displayed after exceeding
+          remaining useful life
+      - language: de
+        text: "Alarminformationen die ausgel\xF6st oder angezeigt werden sollen, wenn\
+          \ die Restlebensdauer \xFCberschritten wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Alert after exceeding remaining useful life
+      - language: de
+        text: "Alarm bei \xFCberschreiten der Restlebensdauer"
+  id: https://admin-shell.io/idta/PredictiveMaintenance/AlertAfterExceedingRemainingUsableLife/1/0
+  idShort: AlertAfterExceedingRemainingUsableLife
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Message to be displayed when alarm regarding predicted remaining useful
+      life is raised
+  - language: de
+    text: "Nachricht, die bei Ausl\xF6sen eines Alarms bez\xFCglich der vorhergesagten\
+      \ verbleibenden Restnutzungsdauer angezeigt wird"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Message to be displayed when alarm regarding predicted remaining useful
+          life is raised
+      - language: de
+        text: "Nachricht, die bei Ausl\xF6sen eines Alarms bez\xFCglich der vorhergesagten\
+          \ verbleibenden Restnutzungsdauer angezeigt wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Remaining usable life alert message
+      - language: de
+        text: "Alarmnachricht f\xFCr verbleibende Restnutzungsdauer"
+  id: https://admin-shell.io/idta/PredictiveMaintenance/AlertMessage/1/0
+  idShort: AlertMessage
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Maintenance required
+  - language: de
+    text: Wartung erforderlich
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: BOOLEAN
+      definition:
+      - language: en
+        text: Maintenance required
+      - language: de
+        text: Wartung erforderlich
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Maintenance required
+      - language: de
+        text: Wartung erforderlich
+  id: https://admin-shell.io/idta/PredictiveMaintenance/MaintenanceRequired/1/0
+  idShort: MaintenanceRequired
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: model based on a physical formulas, according to DIN IEC 63270
+  - language: de
+    text: Modell, das auf physikalischen Formeln basiert, entsprechend to DIN IEC
+      63270
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: model based on a physical formulas, according to DIN IEC 63270
+      - language: de
+        text: Modell, das auf physikalischen Formeln basiert, entsprechend to DIN
+          IEC 63270
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Physikalisch basierte Methoden
+      - language: de
+        text: physical based methods
+      value: physical
+  id: https://admin-shell.io/idta/PredictiveMaintenance/ModelTypePhysical/1/0
+  idShort: ModelTypePhysical
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: model based on data, e.g. machine learning models,  according to DIN IEC
+      63270
+  - language: de
+    text: Modell, das auf datengetriebenen Prinzipien basiert, z.B. Modelle des maschinellen
+      Lernens, entsprechend to DIN IEC 63270
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: model based on data, e.g. machine learning models,  according to DIN
+          IEC 63270
+      - language: de
+        text: Modell, das auf datengetriebenen Prinzipien basiert, z.B. Modelle des
+          maschinellen Lernens, entsprechend to DIN IEC 63270
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Datengetriebene Methoden
+      - language: de
+        text: data-driven methods
+      value: data-driven
+  id: https://admin-shell.io/idta/PredictiveMaintenance/ModelTypeDataDriven/1/0
+  idShort: ModelTypeDataDriven
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: model based on hybrid methods, i.e. physical methods comined with data driven
+      methods, according to DIN IEC 63270
+  - language: de
+    text: Modell, das auf Hybrid-Methoden basiert, d.h. physikalische kombiniert mit
+      datengetriebenen Methoden, entsprechend to DIN IEC 63270
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: model based on hybrid methods, i.e. physical methods comined with data
+          driven methods, according to DIN IEC 63270
+      - language: de
+        text: Modell, das auf Hybrid-Methoden basiert, d.h. physikalische kombiniert
+          mit datengetriebenen Methoden, entsprechend to DIN IEC 63270
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Hybidmethoden
+      - language: de
+        text: hybrid methods
+      value: hybrid
+  id: https://admin-shell.io/idta/PredictiveMaintenance/ModelTypeHybrid/1/0
+  idShort: ModelTypeHybrid
+  modelType: ConceptDescription
+submodels:
+- description:
+  - language: en
+    text: The Submodel Predictive Maintenance is a collection of properties to provide
+      information for predictive maintenance use cases. It is intended to use this
+      submodel in sub-systems of production lines to describe predictive maintenance
+      relevant topics for the sub-system, as well as to use this submodel in predictive
+      maintenance software applications
+  - language: de
+    text: "Das Teilmodell Predictive Maintenance stellt Informationen f\xFCr Anwendungsf\xE4\
+      lle von Predictive Maintenance bereit. Dieses Teilmodell ist f\xFCr Sub-Systeme\
+      \ von Produktionslinien vorgesehen, um Predictive Maintenance relevante Informationen\
+      \ f\xFCr das Sub-System zu beschreiben sowie f\xFCr Software-Anwendungen f\xFC\
+      r vorausschauende Wartung"
+  id: https://admin-shell.io/idta/SubmodelTemplate/PredictiveMaintenance/1/0
+  idShort: PredictiveMaintenance
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/PredictiveMaintenance/1/0
+    type: ModelReference
+  submodelElements:
+  - description:
+    - language: en
+      text: Information about remaining useful life (RUL) prediction in the context
+        of predictive maintenance
+    - language: de
+      text: "Informationen \xFCber die Prognose der nutzbaren Restlebensdauer (RUL)\
+        \ im Kontext der vorausschauenden Wartung"
+    idShort: RemainingUsefulLifePrediction
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/PredictiveMaintenance/RemainingUsefulLifePrediction/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: Remaining useful life time, bades on Lifetime model of OPC Foundation
+          (https://reference.opcfoundation.org/DI/v104/docs/10)
+      - language: de
+        text: Verbleibende Betriebszeit in Anlehnung an Lifetime model der OPC Foundation
+          (https://reference.opcfoundation.org/DI/v104/docs/10)
+      entityType: CoManagedEntity
+      idShort: RemainingUsefulLifetime
+      modelType: Entity
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/PredictiveMaintenance/RemainingUsefulLifetime/1/0
+        type: ExternalReference
+      statements:
+      - description:
+        - language: en
+          text: Type of wear-relevant duration, e.g. time, cycles, distance, etc.
+        - language: de
+          text: "Art der verschlei\xDFrelevanten Dauer, z.B. Zeit, Zyklen, Wegstrecke,\
+            \ etc."
+        idShort: IndicationType
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/IndicationType/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Value of duration in the wear relevant unit, e.g. time, operation
+            cycles, distance, etc.
+        - language: de
+          text: "Zahlenwert der Dauer in der verschlei\xDFrelevanten Einheit, z.B.\
+            \ Zeit, Zyklen, Wegstrecke, etc."
+        idShort: DurationValue
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/DurationValue/1/0
+          type: ExternalReference
+        valueType: xs:double
+      - description:
+        - language: en
+          text: Wear relevant physical unit, e.g. time, operation cycles, distance,
+            etc.
+        - language: de
+          text: "Verschlei\xDFrelevante physikalische Einheit, z.B. Zeit, Zyklen,\
+            \ Wegstrecke, etc."
+        idShort: EngineeringUnit
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/EngineeringUnit/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Starting value from which the duration is measured in the wear-relevant
+            unit, e.g. time, cycles, distance, etc.
+        - language: de
+          text: "Startwert, von dem ab die Dauer gemessen wird in der verschlei\xDF\
+            relevanten Einheit, z.B. Zeit, Zyklen, Wegstrecke, etc."
+        idShort: StartValue
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/StartValue/1/0
+          type: ExternalReference
+        valueType: xs:double
+      - description:
+        - language: en
+          text: Start date and time from which the duration is measured
+        - language: de
+          text: Startdatum und -zeit, von der ab die Dauer gemessen wird
+        idShort: StartDateTime
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/StartDateTime/1/0
+          type: ExternalReference
+        valueType: xs:dateTime
+      - description:
+        - language: en
+          text: Description of the wear duration information
+        - language: de
+          text: "Beschreibung der Angabe zur verschlei\xDFrelevanten Dauer"
+        idShort: Description
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/Description/1/0
+          type: ExternalReference
+        valueType: xs:string
+    - description:
+      - language: en
+        text: mark attributed to an instant by means of a specified timescale, expressed
+          as a date and a time
+      - language: de
+        text: "Markierung, zugeordnet zu einem Moment mittles einer spezifischen Zeitskala,\
+          \ ausgedr\xFCckt als Datum und Uhrzeit"
+      idShort: RemainingUsfulLifeDateTime
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/PredictiveMaintenance/RemainingUsfulLifeDateTime/1/0
+        type: ExternalReference
+      valueType: xs:dateTime
+    - description:
+      - language: en
+        text: confidence interval, measured in the unit of the predicted value
+      - language: de
+        text: Konfidenzintervall in der Einheit des prognositizierten Wertes
+      idShort: ConfidenceInterval
+      modelType: Range
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/PredictiveMaintenance/ConfidenceInterval/1/0
+        type: ExternalReference
+      valueType: xs:double
+    - description:
+      - language: en
+        text: List of boundary conditions for which remaining useful life has been
+          predicted
+      - language: de
+        text: Liste der Randbedingungen unter denen die nutzbare Restlebensdauer prognostiziert
+          wurde
+      idShort: ListRULBoundaryConditions
+      modelType: SubmodelElementList
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/PredictiveMaintenance/ListRULBoundaryConditions/1/0
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - description:
+        - language: en
+          text: Boundary condition for which remaining useful life has been predicted
+        - language: de
+          text: Randbedingung unter der die nutzbare Restlebensdauer prognositiziert
+            wurde
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/RULCondition/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Name of the indicator (process value, KPI, material property, asset
+              property) describing a boundary condition for which RUL prediction is
+              valid.
+          - language: de
+            text: "Bezeichnung des Indikators (Prozesswert, KPI, Materialeigenschaft,\
+              \ Anlageneigenschaft), der eine Randbedingung beschreibt, f\xFCr die\
+              \ die RUL-Vorhersage g\xFCltig ist."
+          idShort: ConditionName
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/ConditionName/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - description:
+          - language: en
+            text: If this boundary condition is used in the model for RUL prediction
+              true, else false
+          - language: de
+            text: "Wenn diese Randbedingung im Modell f\xFCr die RUL Prognose verwendet\
+              \ true sonst false"
+          idShort: IsBoundaryConditionUsedInModel
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/IsBoundaryConditionUsedInModel/1/0
+            type: ExternalReference
+          valueType: xs:boolean
+        - description:
+          - language: en
+            text: Value range of the indicator (process value, KPI, material property,
+              asset property) describing a boundary condition for which RUL prediction
+              is valid.
+          - language: de
+            text: "Wertebereich des Indikators (Prozesswert, KPI, Materialeigenschaft,\
+              \ Anlageneigenschaft), der eine Randbedingung beschreibt, f\xFCr die\
+              \ die RUL-Vorhersage g\xFCltig ist."
+          idShort: BoundaryValueRange
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/BoundaryValueRange/1/0
+            type: ExternalReference
+          valueType: xs:double
+        - description:
+          - language: en
+            text: Engineering Unit of the boundary condition indicator
+          - language: de
+            text: Physikalische Einheit des Indikators, der die Randbedingung beschreibt
+          idShort: BoundaryEngineeringUnit
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/BoundaryEngineeringUnit/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - description:
+          - language: en
+            text: Drift information of AI model
+          - language: de
+            text: Drift Information of AI Model
+          idShort: DriftInfoAIModel
+          modelType: Range
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/DriftInfoAIModel/1/0
+            type: ExternalReference
+          valueType: xs:double
+        - description:
+          - language: en
+            text: Mean value of the distribution of indicator values
+          - language: de
+            text: Mttelwert der Verteilung des Indikators
+          idShort: MeanValue
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/MeanValue/1/0
+            type: ExternalReference
+          valueType: xs:double
+        - description:
+          - language: en
+            text: Standard deviation of the distribution of indicator values
+          - language: de
+            text: Standardabweichung der Verteilung des Indikators
+          idShort: Standarddeviation
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/Standarddeviation/1/0
+            type: ExternalReference
+          valueType: xs:double
+        - description:
+          - language: en
+            text: Skewness of the distribution of indicator values
+          - language: de
+            text: Schiefe der Verteilung des Indikators
+          idShort: Skewness
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/Skewness/1/0
+            type: ExternalReference
+          valueType: xs:double
+        - description:
+          - language: en
+            text: Description of the boundary of a RUL prediction condition
+          - language: de
+            text: Beschreibung einer RUL Vorhersage-Randbedingung
+          idShort: BoundaryDescription
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/BoundaryDescription/1/0
+            type: ExternalReference
+          valueType: xs:string
+    - description:
+      - language: en
+        text: Information about the model for RUL prediction relevant in the context
+          of predictive maintenance
+      - language: de
+        text: "Informationen \xFCber das Modell zur Prognose der RUL im Kontext der\
+          \ vorausschauenden Wartung"
+      idShort: PredictionModelInformation
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/PredictiveMaintenance/PredictionModelInformation/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: 'Model type as an enumerated value: physical based methods, data-driven
+            methods, hybrid methods'
+        - language: de
+          text: 'Modeltyp als enumerierter Wert: physical based methods, data-driven
+            methods, hybrid methods'
+        idShort: ModelType
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/ModelType/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: More detailed description of the model type used for RUL prediction
+            (optional)
+        - language: de
+          text: "Detailliertere Beschreibung des Modelltyps, der f\xFCr die RUL Prognose\
+            \ verwendet wird (optional)"
+        idShort: ModelDescription
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/ModelDescription/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Reference to AIModelNameplate
+        - language: de
+          text: Referenz auf AIModelNameplate
+        idShort: SMAIModelNamePlate
+        modelType: ReferenceElement
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/SMAIModelNamePlate/1/0
+          type: ExternalReference
+    - description:
+      - language: en
+        text: List for defining pre-alerts which should be raised before remaining
+          useful life is exceeded
+      - language: de
+        text: "Liste, um Voralarme zu definieren, die vor Erreichen der Restlebensdauer\
+          \ ausgel\xF6st werden sollen"
+      idShort: ListPreAlerts
+      modelType: SubmodelElementList
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/PredictiveMaintenance/ListPreAlerts/1/0
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - description:
+        - language: en
+          text: Definition of a pre-alert which should be raised before remaining
+            useful life is exceeded
+        - language: de
+          text: "Definition eiens Voralarms, der vor Erreichen der Restlebensdauer\
+            \ ausgel\xF6st werden sollen"
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/PreAlerts/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Message to be displayed when alarm regarding predicted remaining
+              useful life is raised
+          - language: de
+            text: "Nachricht, die bei Ausl\xF6sen eines Alarms bez\xFCglich der vorhergesagten\
+              \ verbleibenden Restnutzungsdauer angezeigt wird"
+          idShort: PreAlertMessage
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/PreAlertMessage/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - description:
+          - language: en
+            text: Pre-warning duration in wear relevant unit before remaining useful
+              life is exceeded
+          - language: de
+            text: "Vorwarndauer in verschlei\xDFrelevanter Einheit vor Eintritt der\
+              \ \xDCberschreitung verbleibenden Restnutzungsdauer"
+          idShort: PreAlertValue
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/PredictiveMaintenance/PreAlertValue/1/0
+            type: ExternalReference
+          valueType: xs:double
+    - description:
+      - language: en
+        text: Alert information which should be triggered or displayed after exceeding
+          remaining useful life
+      - language: de
+        text: "Alarminformationen die ausgel\xF6st oder angezeigt werden sollen, wenn\
+          \ die Restlebensdauer \xFCberschritten wird"
+      idShort: AlertAfterExceedingRemainingUsableLife
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/PredictiveMaintenance/AlertAfterExceedingRemainingUsableLife/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Message to be displayed when alarm regarding predicted remaining useful
+            life is raised
+        - language: de
+          text: "Nachricht, die bei Ausl\xF6sen eines Alarms bez\xFCglich der vorhergesagten\
+            \ verbleibenden Restnutzungsdauer angezeigt wird"
+        idShort: AlertMessage
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/AlertMessage/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Maintenance required
+        - language: de
+          text: Wartung erforderlich
+        idShort: MaintenanceRequired
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/PredictiveMaintenance/MaintenanceRequired/1/0
+          type: ExternalReference
+        valueType: xs:boolean

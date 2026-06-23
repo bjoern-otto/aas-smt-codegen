@@ -1,0 +1,30 @@
+  - idShort: {{ element.field.id_short }}
+    description:
+    - language: en
+      text: {{ element.field.description }}
+    semanticId:
+      type: ExternalReference
+      keys:
+      - type: GlobalReference
+        value: {{ element.field.semantic_id }}
+    supplementalSemanticIds:
+    {% for id in element.field.supplemental_semantic_ids -%}
+    - type: ExternalReference
+      keys:
+      - type: GlobalReference
+        value: {{ id }}
+    {% endfor -%}
+    qualifiers:
+    - semanticId:
+        type: ExternalReference
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+      kind: TemplateQualifier
+      type: SMT/Cardinality
+      valueType: xs:string
+      value: {{ element.get_cardinality().value }}
+    {{ to_attrs(element) | to_yaml | indent(4) }}
+    displayName:
+    - language: en
+      text: {{ element.field.display_name }}

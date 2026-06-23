@@ -1,0 +1,2151 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/SoftwareNameplate/1/0
+  description:
+  - language: en
+    text: My Test Software
+  - language: de
+    text: Meine Testsoftware
+  id: https://admin-shell.io/idta/aas/SoftwareNameplate/1/0
+  idShort: SoftwareNameplateAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/SoftwareNameplate/1/0
+    type: ModelReference
+conceptDescriptions:
+- description:
+  - language: en
+    text: 'This collection contains the type related information '
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'This collection contains the type related information '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SoftwareNameplate_Type
+      shortName:
+      - language: en
+        text: Type
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType
+  idShort: SoftwareNameplate_Type
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'This collection contains the type related information '
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'This collection contains the instance related information '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SoftwareNameplate_Instance
+      shortName:
+      - language: en
+        text: Instance
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance
+  idShort: SoftwareNameplate_Instance
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: unique global identification of the product using an universal resource
+          identifier (URI)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: URIOfTheProduct
+      shortName:
+      - language: en
+        text: ProductURI
+  id: 0173-1#02-AAY811#001
+  idShort: URIOfTheProduct
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: legally valid designation of the natural or judicial person which is
+          directly responsible for the design, production, packaging and labeling
+          of a product in respect to its being brought into circulation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ManufacturerName
+      shortName:
+      - language: en
+        text: ManufacturerName
+  id: 0173-1#02-AAO677#002
+  idShort: ManufacturerName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Short description of the product (short text) '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ManufacturerProductDesignation
+      shortName:
+      - language: en
+        text: Designation
+  id: 0173-1#02-AAW338#001
+  idShort: ManufacturerProductDesignation
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: EMPTY
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: A description of the software product, provided by the manufacturer
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ManufacturerProductDescription
+      shortName:
+      - language: en
+        text: Description
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/ManufacturerProductDescription
+  idShort: ManufacturerProductDescription
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 2nd level of a 3 level manufacturer specific product hierarchy
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ManufacturerProductFamily
+      shortName:
+      - language: en
+        text: ProductFamily
+  id: 0173-1#02-AAU731#001
+  idShort: ManufacturerProductFamily
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Characteristic to differentiate between different products of a product
+          family or special variants
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ManufacturerProductType
+      shortName:
+      - language: en
+        text: ProductType
+  id: 0173-1#02-AAO057#002
+  idShort: ManufacturerProductType
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: type of the software
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: type of the software
+      - language: de
+        text: Softwaretyp
+      shortName:
+      - language: en
+        text: SoftwareType
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/SoftwareType
+  idShort: SoftwareType
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The complete version information consisting of Major Version, Minor
+          Version, Revision and Build Number
+      - language: de
+        text: "Die vollst\xE4ndige Versionsnummer, bestehend aus Major Version, Minor\
+          \ Version, Revision und Build Number"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Version
+      - language: de
+        text: Version
+      shortName:
+      - language: en
+        text: Version
+      - language: de
+        text: Version
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/Version
+  idShort: Version
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: The name this particular version is given.
+  - language: de
+    text: Der Name dieser Version.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The name this particular version is given.
+      - language: de
+        text: Versionsname
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: version name
+      - language: de
+        text: Versionsname
+      shortName:
+      - language: en
+        text: VersionName
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/VersionName
+  idShort: VersionName
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: Version Information
+  - language: de
+    text: Versionsinformation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Provides a textual description of most relevant characteristics of the
+          version of the software
+      - language: de
+        text: Versionsinformation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Version Information
+      - language: de
+        text: Versionsinformation
+      shortName:
+      - language: en
+        text: VersionInfo
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/VersionInfo
+  idShort: VersionInfo
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The moment in time, when this particular build of software was released.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ReleaseDate
+      - language: de
+        text: ReleaseDate
+      shortName:
+      - language: en
+        text: ReleaseDate
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/ReleaseDate
+  idShort: ReleaseDate
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: contains information about this release
+  - language: de
+    text: "enth\xE4lt Informationen zum aktuellen Release"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: contains information about this release
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Release Notes
+      - language: de
+        text: Ausgabestandsinformationen
+      shortName:
+      - language: en
+        text: ReleaseNotes
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/ReleaseNotes
+  idShort: ReleaseNotes
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The moment in time, when this particular build of software was created.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: BuildDate
+      - language: de
+        text: BuildDate
+      shortName:
+      - language: en
+        text: BuildDate
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/BuildDate
+  idShort: BuildDate
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the resource, where the software is being provided by the
+          manufacturer.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: InstallationURI
+      - language: de
+        text: Installation-URI
+      shortName:
+      - language: en
+        text: installationURI
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/InstallationURI
+  idShort: InstallationURI
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: software file for installation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: InstallationFile
+      shortName:
+      - language: en
+        text: InstallationFile
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/InstallationFile
+  idShort: InstallationFile
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: indicates the type of installer software
+  - language: de
+    text: gibt den Typ der Installationssoftware an
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the type of installation package.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Installer Type
+      - language: de
+        text: Installationstyp
+      shortName:
+      - language: en
+        text: InstallerType
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/InstallerType
+  idShort: InstallerType
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: provides the checksum for the software available at InstallationURI
+      - language: de
+        text: "beinhaltet die Pr\xFCfsumme f\xFCr die Software, die \xFCber InstallationURI\
+          \ angegeben ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Installation Checksum
+      - language: de
+        text: "Pr\xFCfsumme der Installation"
+      shortName:
+      - language: en
+        text: Checksum
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/InstallationChecksum
+  idShort: InstallationChecksum
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: unique combination of numbers and letters used to identify the device
+          once it has been manufactured
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: serial number
+      - language: de
+        text: Seriennummer
+      shortName:
+      - language: en
+        text: SerialNumber
+  id: 0173-1#02-AAM556#002
+  idShort: SerialNumber
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The name of the software instance.
+      - language: de
+        text: Instanzname
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: instance name
+      - language: de
+        text: Instanzname
+      shortName:
+      - language: en
+        text: instancename
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstanceName
+  idShort: instanceName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The version information of the installed instance, consisting of Major
+          Version, Minor Version, Revision and Build Number
+      - language: de
+        text: "Die vollst\xE4ndige Versionsnummer der installierten Instanz, bestehend\
+          \ aus Major Version, Minor Version, Revision und Build Number"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: installed version
+      - language: de
+        text: installierte Version
+      shortName:
+      - language: en
+        text: Version
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledVersion
+  idShort: InstalledVersion
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Date of Installation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Installation Date
+      - language: de
+        text: Tag der Installation
+      shortName:
+      - language: en
+        text: InstallDate
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstallationDate
+  idShort: InstallationDate
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Indicates the path to the installed instance of the software.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the path to the installed instance of the software.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Installation Path
+      - language: de
+        text: Installationspfad
+      shortName:
+      - language: en
+        text: InstallPath
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstallationPath
+  idShort: InstallationPath
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the path to the installation files used in this instance of
+          the software.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Installation Source
+      - language: de
+        text: Installationsquelle
+      shortName:
+      - language: en
+        text: InsSource
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstallationSource
+  idShort: InstallationSource
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the processor architecture this instance is installed on.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: InstalledOnArchitecture
+      - language: de
+        text: Installiert auf Architektur
+      shortName:
+      - language: en
+        text: InsOnArch
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledOnArchitecture
+  idShort: InstalledOnArchitecture
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the operating system this instance is installed on.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: InstalledOnOS
+      - language: en
+        text: InstalledOnOS
+      shortName:
+      - language: en
+        text: InstalledOnOS
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledOnOS
+  idShort: InstalledOnOS
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Indicates the host system in case of a virtual environment.
+  - language: de
+    text: Gibt den Host an, falls es sich um eine virtuelle Umgebung handelt
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the host system in case of a virtual environment.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Installed on Host
+      - language: de
+        text: installiert auf Host
+      shortName:
+      - language: en
+        text: InsOnHost
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledOnHost
+  idShort: InstalledOnHost
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: Indicates which modules of a software have been installed.
+  - language: de
+    text: gibt an, welche Module der Software installiert wurden.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates which modules of a software have been installed.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: InstalledModules
+      shortName:
+      - language: en
+        text: InsModules
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledModules
+  idShort: InstalledModules
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: Name of module
+  - language: de
+    text: Name des Moduls
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The name of a particular module installed.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Installed Module
+      - language: de
+        text: Installiertes Modul
+      shortName:
+      - language: en
+        text: InsModule
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledModule
+  idShort: InstalledModule
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: collection of configuration path entries
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: collection of configuration path entries
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConfigurationPaths
+      shortName:
+      - language: en
+        text: ConfigPaths
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/ConfigurationPaths
+  idShort: ConfigurationPaths
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: Indicates the path to the configuration.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the path to the configuration.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConfigurationPath
+      shortName:
+      - language: en
+        text: Configpath
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/ConfigurationPath
+  idShort: ConfigurationPath
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the path to the configuration.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Configuration URI
+      - language: de
+        text: URI zur Konfiguration
+      shortName:
+      - language: en
+        text: ConfigURI
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/ConfigurationURI
+  idShort: ConfigurationURI
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the type of configuration (e.g. general configuration, user
+          configuration)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Type of Configuration
+      - language: de
+        text: Typ der Konfiguration
+      shortName:
+      - language: en
+        text: ConfigType
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/ConfigurationType
+  idShort: ConfigurationType
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Specifies an information used for inventory of the software.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Inventory Tag
+      - language: de
+        text: Inventarkennzeichen
+      shortName:
+      - language: en
+        text: InventoryTag
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InventoryTag
+  idShort: InventoryTag
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Service Level Agreement Information
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indicates the actual service level agreements.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SLA Information
+      - language: de
+        text: "Information f\xFCr SLA"
+      shortName:
+      - language: en
+        text: SLAInformation
+  id: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/SLAInformation
+  idShort: SLAInformation
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "The SMC \u201CContactInformation\u201D contains information on how\
+          \ to contact the manufacturer or an authorised service provider, e.g. when\
+          \ a maintenance service is required"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ContactInformation
+      shortName:
+      - language: en
+        text: ContactInfo
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation
+  idShort: ContactInformation
+  isCaseOf:
+  - keys:
+    - type: Submodel
+      value: 0173-1#02-AAQ837#005
+    type: ModelReference
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '15'
+    version: '0'
+  description:
+  - language: en
+    text: Contains the nameplate information attached to the software product
+  id: https://admin-shell.io/idta/SubmodelTemplate/SoftwareNameplate/1/0
+  idShort: SoftwareNameplate
+  kind: Template
+  modelType: Submodel
+  qualifiers:
+  - kind: ConceptQualifier
+    type: FormTitle
+    value: A template for a software nameplate submodel, v0.15
+    valueType: xs:string
+  - kind: ConceptQualifier
+    type: FormInfo
+    value: This form is based on Version 0.15
+    valueType: xs:string
+  - kind: ConceptQualifier
+    type: FormUrl
+    value: https://admin-shell.io/idta/SoftwareNameplate_15
+    valueType: xs:string
+  semanticId:
+    keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SoftwareNameplate/1/0
+    type: ModelReference
+  submodelElements:
+  - idShort: SoftwareNameplateType
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      type: Multiplicity
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: URIOfTheProduct
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAY811#001
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      idShort: ManufacturerName
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO677#002
+        type: ExternalReference
+    - category: PARAMETER
+      idShort: ManufacturerProductDesignation
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAW338#001
+        type: ExternalReference
+    - category: CONSTANT
+      idShort: ManufacturerProductDescription
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/ManufacturerProductDescription
+        type: ExternalReference
+    - category: PARAMETER
+      idShort: ManufacturerProductFamily
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAU731#001
+        type: ExternalReference
+    - idShort: ManufacturerProductType
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO057#002
+        type: ExternalReference
+    - category: CONSTANT
+      idShort: SoftwareType
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/SoftwareType
+        type: ExternalReference
+      value: PLC Runtime
+      valueType: xs:string
+    - category: PARAMETER
+      idShort: Version
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/Version
+        type: ExternalReference
+      value: 0.9.1.0
+      valueType: xs:string
+    - category: CONSTANT
+      description:
+      - language: de
+        text: Name der Version
+      - language: en
+        text: the name this particular version is given
+      idShort: VersionName
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/VersionName
+        type: ExternalReference
+      value:
+      - language: en
+        text: R2021 beta
+      - language: de
+        text: Stand 2021 beta
+    - category: CONSTANT
+      description:
+      - language: en
+        text: Provides a textual description of most relevant characteristics of the
+          version of the software
+      idShort: VersionInfo
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/VersionInfo
+        type: ExternalReference
+      value:
+      - language: en
+        text: Please do not install in productive environments!
+      - language: de
+        text: Bitte nicht im Produktivsystem installieren!
+      valueId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/ZVEI/AkItInAutomation/NameplateSoftware/ReleaseNotes/1/0//example.com/ids/cd/8500_7052_2012_2916
+        type: ExternalReference
+    - category: CONSTANT
+      idShort: ReleaseDate
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/ReleaseDate
+        type: ExternalReference
+      value: '2022-02-07'
+      valueType: xs:date
+    - category: CONSTANT
+      description:
+      - language: en
+        text: Provides a textual description of most relevant characteristics of the
+          version of the software
+      idShort: ReleaseNotes
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/ReleaseNotes
+        type: ExternalReference
+      value:
+      - language: en
+        text: This release requires special configuration.
+    - category: CONSTANT
+      description:
+      - language: en
+        text: EMPTY
+      - language: de
+        text: EMPTY
+      idShort: ReleaseInformation
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/ReleaseInformation
+        type: ExternalReference
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: BuildDate
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/BuildDate
+        type: ExternalReference
+      value: '2020-11-19'
+      valueType: xs:date
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Indicates the resource, where the software is being provided by the
+          manufacturer.
+      idShort: InstallationURI
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/InstallationURI
+        type: ExternalReference
+      value: https://tud.de/inf/pk/demo-sw/download/DemoFirmware_09.zip
+      valueType: xs:anyURI
+    - category: CONSTANT
+      description:
+      - language: en
+        text: EMPTY
+      - language: de
+        text: EMPTY
+      idShort: InstallationFile
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/InstallationFile
+        type: ExternalReference
+      valueType: xs:string
+    - category: CONSTANT
+      description:
+      - language: en
+        text: Indicates the type of installation package.
+      idShort: InstallerType
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/InstallerType
+        type: ExternalReference
+      value: '1'
+      valueType: xs:string
+    - category: CONSTANT
+      description:
+      - language: en
+        text: provides the checksum for the software available at InstallationURI
+      - language: de
+        text: "beinhaltet die Pr\xFCfsumme f\xFCr die Software, die \xFCber InstallationURI\
+          \ angegeben ist"
+      idShort: InstallationChecksum
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateType/InstallationChecksum
+        type: ExternalReference
+      value: '0x2783'
+      valueType: xs:string
+  - idShort: SoftwareNameplateInstance
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      type: Multiplicity
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: SerialNumber
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAM556#002
+        type: ExternalReference
+      value: '123456'
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: contains inventory information of the user
+      idShort: InventoryTag
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InventoryTag
+        type: ExternalReference
+      value: TU3-88D5
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: de
+        text: Der Name der konkreten Instanz
+      idShort: InstanceName
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstanceName
+        type: ExternalReference
+      value: My Software Instance
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: indicates the actual version of the instance
+      idShort: InstalledVersion
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledVersion
+        type: ExternalReference
+      value: 0.9.1.0
+      valueType: xs:string
+    - category: CONSTANT
+      description:
+      - language: en
+        text: containes the time of installation of this instance
+      idShort: InstallationDate
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstallationDate
+        type: ExternalReference
+      value: '2020-11-19'
+      valueType: xs:date
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Indicates the path to the installed instance of the software.
+      - language: de
+        text: gibt den Pfad an, an dem diese Instanz der Software installiert wurde.
+      idShort: InstallationPath
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstallationPath
+        type: ExternalReference
+      value: file:///C:/Windows/Program%20Files/Demo/Firmware
+      valueType: xs:anyURI
+    - category: PARAMETER
+      idShort: InstallationSource
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstallationSource
+        type: ExternalReference
+      value: https://tud.de/inf/pk/installation/firmware/src
+      valueType: xs:anyURI
+    - category: PARAMETER
+      idShort: InstalledOnArchitecture
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledOnArchitecture
+        type: ExternalReference
+      value: x64
+      valueType: xs:string
+    - category: PARAMETER
+      idShort: InstalledOnOS
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledOnOS
+        type: ExternalReference
+      value: Windows 10
+      valueType: xs:string
+    - category: PARAMETER
+      idShort: InstalledOnHost
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledOnHost
+        type: ExternalReference
+      value: "Feldger\xE4t"
+      valueType: xs:string
+    - idShort: InstalledModules
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledModules
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        idShort: InstalledModule
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/InstalledModule
+          type: ExternalReference
+        value: main
+        valueType: xs:string
+    - category: PARAMETER
+      idShort: ConfigurationPaths
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/ConfigurationPaths
+        type: ExternalReference
+      value:
+      - category: VARIABLE
+        idShort: ConfigurationPath
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/ConfigurationPath
+          type: ExternalReference
+        value:
+        - category: VARIABLE
+          idShort: ConfigurationURI
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/ConfigurationPath
+            type: ExternalReference
+          value: file:///C:/Users/mw30/Documents/ZVEI/AKITinAutomation/20210113
+          valueType: xs:anyURI
+        - category: VARIABLE
+          idShort: ConfigurationType
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/ConfigurationType
+            type: ExternalReference
+          value: '1'
+          valueType: xs:integer
+    - category: PARAMETER
+      idShort: SLAInformation
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/SoftwareNameplate/1/0/SoftwareNameplate/SoftwareNameplateInstance/SLAInformation
+        type: ExternalReference
+      value: Service level GOLD USER.
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: "The SMC \u201CContactInformation\u201D contains information on how\
+          \ to contact the manufacturer or an authorised service provider, e.g. when\
+          \ a maintenance service is required"
+      idShort: Contact
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: "enumeration: 0173-1#07-AAS927#001 (administrativ contact), 0173-1#07-AAS928#001\
+            \ (commercial contact), 0173-1#07-AAS929#001 (other contact), 0173-1#07-AAS930#001\
+            \ (hazardous goods contact), 0173-1#07-AAS931#001 (technical contact).\
+            \ Note: the above mentioned ECLASS enumeration should be declared as \u201C\
+            open\u201D for further addition. ECLASS enumeration IRDI is preferable.\
+            \ If no IRDI available, custom input as String may also be accepted."
+        idShort: RoleOfContactPerson
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO204#003
+          type: ExternalReference
+        value: 0173-1#07-AAS931#001
+        valueType: xs:string
+      - description:
+        - language: en
+          text: " Note: country codes defined accord. to ISO 3166-1. Recommendation:\
+            \ property declaration as MLP is required by its semantic definition.\
+            \ As the property value is language independent, users are recommended\
+            \ to provide maximal 1 string in any language of the user\u2019s choice."
+        idShort: NationalCode
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO134#002
+          type: ExternalReference
+        value:
+        - language: en
+          text: DE
+      - description:
+        - language: en
+          text: 'Note: language codes defined accord. to ISO 639-1. Note: as per ECLASS
+            definition, Expression and representation of thoughts, information, feelings,
+            ideas through characters.'
+        idShort: Language
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Language
+          type: ExternalReference
+        value: de
+        valueType: xs:string
+      - description:
+        - language: en
+          text: "Note: notation accord. to ISO 8601 Note: for time in UTC the zone\
+            \ designator \u201CZ\u201D is to be used"
+        idShort: TimeZone
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/TimeZone
+          type: ExternalReference
+        value: Z
+        valueType: xs:string
+      - idShort: CityTown
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO132#002
+          type: ExternalReference
+        value:
+        - language: de
+          text: Musterstadt
+      - idShort: Company
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAW001#001
+          type: ExternalReference
+        value:
+        - language: en
+          text: ABC Company
+      - idShort: Department
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO127#003
+          type: ExternalReference
+        value:
+        - language: de
+          text: Vertrieb
+      - idShort: Phone
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Phone
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: "Recommendation: property declaration as MLP is required by its\
+              \ semantic definition. As the property value is language independent,\
+              \ users are recommended to provide maximal 1 string in any language\
+              \ of the user\u2019s choice."
+          idShort: TelephoneNumber
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO136#002
+            type: ExternalReference
+          value:
+          - language: en
+            text: '+491234567890'
+        - description:
+          - language: en
+            text: ' enumeration: 0173-1#07-AAS754#001 (office), 0173-1#07-AAS755#001
+              (office mobile), 0173-1#07-AAS756#001 (secretary), 0173-1#07-AAS757#001
+              (substitute), 0173-1#07-AAS758#001 (home), 0173-1#07-AAS759#001 (private
+              mobile)'
+          idShort: TypeOfTelephone
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO137#003
+            type: ExternalReference
+          value: 0173-1#07-AAS754#001
+          valueType: xs:string
+        - idShort: AvailableTime
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/AvailableTime/
+            type: ExternalReference
+          value:
+          - language: de
+            text: "Montag \u2013 Freitag 08:00 bis 16:00"
+      - idShort: Fax
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ834#005
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: "Recommendation: property declaration as MLP is required by its\
+              \ semantic definition. As the property value is language independent,\
+              \ users are recommended to provide maximal 1 string in any language\
+              \ of the user\u2019s choice."
+          idShort: FaxNumber
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO195#002
+            type: ExternalReference
+          value:
+          - language: en
+            text: '+491234567890'
+        - description:
+          - language: en
+            text: 'enumeration: 0173-1#07-AAS754#001 (office), 0173-1#07-AAS756#001
+              (secretary), 0173-1#07-AAS758#001 (home)'
+          idShort: TypeOfFaxNumber
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO196#003
+            type: ExternalReference
+          value: ' 0173-1#07-AAS754#001'
+          valueType: xs:string
+      - idShort: Email
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ836#005
+          type: ExternalReference
+        value:
+        - idShort: EmailAddress
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO198#002
+            type: ExternalReference
+          value: email@muster-ag.de
+          valueType: xs:string
+        - description:
+          - language: en
+            text: "Recommendation: property declaration as MLP is required by its\
+              \ semantic definition. As the property value is language independent,\
+              \ users are recommended to provide maximal 1 string in any language\
+              \ of the user\u2019s choice."
+          idShort: PublicKey
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO200#002
+            type: ExternalReference
+        - description:
+          - language: en
+            text: 'enumeration: 0173-1#07-AAS754#001 (office), 0173-1#07-AAS756#001
+              (secretary), 0173-1#07-AAS757#001 (substitute), 0173-1#07-AAS758#001
+              (home)'
+          idShort: TypeOfEmailAddress
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO199#003
+            type: ExternalReference
+          value: 0173-1#07-AAS754#001
+          valueType: xs:string
+        - idShort: TypeOfPublicKey
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO201#002
+            type: ExternalReference
+      - idShort: IPCommunication__00__
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/
+          type: ExternalReference
+        value:
+        - idShort: AddressOfAdditionalLink
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAQ326#002
+            type: ExternalReference
+          valueType: xs:string
+        - idShort: TypeOfCommunication
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/zvei/nameplate/1/0/ ContactInformations/ContactInformation/IPCommunication/TypeOfCommunication
+            type: ExternalReference
+          value: Chat
+          valueType: xs:string
+        - idShort: AvailableTime
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/AvailableTime/
+            type: ExternalReference
+          value:
+          - language: de
+            text: "Montag \u2013 Freitag 08:00 bis 16:00"
+      - idShort: Street
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO128#002
+          type: ExternalReference
+        value:
+        - language: de
+          text: "Musterstra\xDFe 1"
+      - description:
+        - language: en
+          text: "Recommendation: property declaration as MLP is required by its semantic\
+            \ definition. As the property value is language independent, users are\
+            \ recommended to provide maximal 1 string in any language of the user\u2019\
+            s choice."
+        idShort: Zipcode
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO129#002
+          type: ExternalReference
+        value:
+        - language: de
+          text: '12345'
+      - idShort: POBox
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO130#002
+          type: ExternalReference
+        value:
+        - language: en
+          text: PF 1234
+      - description:
+        - language: en
+          text: "Recommendation: property declaration as MLP is required by its semantic\
+            \ definition. As the property value is language independent, users are\
+            \ recommended to provide maximal 1 string in any language of the user\u2019\
+            s choice."
+        idShort: ZipCodeOfPOBox
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO131#002
+          type: ExternalReference
+        value:
+        - language: en
+          text: '12345'
+      - idShort: StateCounty
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO133#002
+          type: ExternalReference
+        value:
+        - language: de
+          text: Muster-Bundesland
+      - idShort: NameOfContact
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO205#002
+          type: ExternalReference
+      - idShort: FirstName
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO206#002
+          type: ExternalReference
+      - idShort: MiddleNames
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO207#002
+          type: ExternalReference
+      - idShort: Title
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO208#003
+          type: ExternalReference
+      - idShort: AcademicTitle
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO209#003
+          type: ExternalReference
+      - idShort: FurtherDetailsOfContact
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO210#002
+          type: ExternalReference
+      - idShort: AddressOfAdditionalLink
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ326#002
+          type: ExternalReference
+        valueType: xs:string

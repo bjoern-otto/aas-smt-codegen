@@ -1,0 +1,2258 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Instance
+    globalAssetId: https://admin-shell.io/idta/asset/ProductionConditionForDBP/1/0
+    specificAssetIds:
+    - name: publisher
+      value: IDTA
+  description:
+  - language: en
+    text: defaultAdminShell
+  displayName:
+  - language: en
+    text: production condition for dbpaas
+  id: https://admin-shell.io/idta/aas/ProductionConditionForDBP/1/0
+  idShort: ProductionConditionForDBPAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#ProductCondition/submodel
+    type: ModelReference
+conceptDescriptions:
+- category: APPLICATION_CLASS
+  description:
+  - language: en
+    text: Covers all battery lifetime relevant properties.
+  displayName:
+  - language: en
+    text: product condition
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Covers all battery lifetime relevant properties.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: product condition
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#ProductCondition
+  idShort: ProductCondition
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: energy throughput value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Overall sum of the energy throughput over the battery lifetime (data
+          attribute should be reported as measured for further potential processing.
+          In addition, the normalisation by usable battery energy could add a further
+          useful value that ensures comparability among battery sizes).
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: energy throughput
+      unit: kilowattHour
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#energyThroughputValue
+  idShort: energyThroughputValue
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: last update
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Timestamp for dynamic data attributes show the last update time.
+
+
+          Defined time within a time range, measured from the start time of the time
+          range.'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: last update
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+  idShort: lastUpdate
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABG740#003
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: energy throughput
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'The data attribute should be reported as measured for further potential
+          processing. In addition, the normalisation by capacity may add a further
+          useful value that ensures comparability among battery sizes.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.6.7'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: energy throughput
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#energyThroughput
+  idShort: energyThroughput
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: capacity throughput value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Overall sum of the capacity throughput over the battery lifetime (data
+          attribute should be reported as measured for further potential processing.
+          In addition, the normalisation by capacity could add a further useful value
+          that ensures comparability among battery sizes).
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: capacity throughput
+      unit: ampereHour
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#capacityThroughputValue
+  idShort: capacityThroughputValue
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL849#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: capacity throughput
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'The data attribute should be reported as measured for further potential
+          processing. In addition, the normalisation by capacity may add a further
+          useful value that ensures comparability among battery sizes.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.6.8'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: capacityThroughput
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#capacityThroughput
+  idShort: capacityThroughput
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: number of full cycles value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: Total count of times a battery has been fully charged from empty to
+          full capacity and then fully discharged, used as an indicator of the battery's
+          usage and lifespan.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: number of full cycles
+      unit: cycle
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#numberOfFullCyclesValue
+  idShort: numberOfFullCyclesValue
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL868#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: number of full cycles
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Number of (full) charging and discharging cycles.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.6.4'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: numberOfFullCycles
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#numberOfFullCycles
+  idShort: numberOfFullCycles
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: state of certified energy value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Measured or on-board UBE performance at a specific point in its lifetime,
+          expressed as a percentage of the certified usable battery energy.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: state of certified energy
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#stateOfCertifiedEnergyValue
+  idShort: stateOfCertifiedEnergyValue
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: state of certified energy
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Definition based on UNECE GTR 22: The measured or on-board UBE performance
+          at a specific point in its lifetime, expressed as a percentage of the certified
+          usable battery energy.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.2.7'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SOCE
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#stateOfCertifiedEnergy
+  idShort: stateOfCertifiedEnergy
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: remaining energy value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: UBE determined at the present point in the lifetime of the vehicle by
+          the test procedure used for certification.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: remaining energy
+      unit: kilowattHour
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingEnergyValue
+  idShort: remainingEnergyValue
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: remaining energy
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Definition from UNECE GTR 22, applicable only to EVs.
+
+          The energy supplied by the battery from the beginning of the test procedure
+          used for certification until the applicable break-off criterion of the test
+          procedure used for certification is reached.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.2.6'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: remaining energy
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingEnergy
+  idShort: remainingEnergy
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: remaining capacity value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: In-use data attribute on capacity, corresponding with the definition
+          of rated capacity.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: remaining capacility
+      unit: kilowattHour
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingCapacityValue
+  idShort: remainingCapacityValue
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL840#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: remaining capacity
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'The in-use data attribute on capacity, corresponding with the definition
+          of rated capacity.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.2.3'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: remaining capacity
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingCapacity
+  idShort: remainingCapacity
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: negative event value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Negative event, such as an accident. No further definition provided
+          by regulation.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: negative event
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#negativeEventValue
+  idShort: negativeEventValue
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: negative events
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: "The battery passport must contain information and data resulting from\
+          \ its use such as accidents. \n\nDIN DKE Spec 99100 chapter reference: 6.7.8.4"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: negative events
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#negativeEvents
+  idShort: negativeEvents
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: information on accidents
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: "The battery passport must contain information and data resulting from\
+          \ its use such as accidents. \n\nDIN DKE Spec 99100 chapter reference: 6.7.8.4"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: information on accidents
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#informationOnAccidents
+  idShort: informationOnAccidents
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: r pc last updated
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: RPC last updated.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RPC last updated
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#rPCLastUpdated
+  idShort: rPCLastUpdated
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: at so c
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Available capacity in a battery expressed as a percentage of remaining
+          capacity.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: at SoC
+      unit: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#atSoC
+  idShort: atSoC
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL821#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: power capability at
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Power capability at.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: power capability at
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#powerCapabilityAt
+  idShort: powerCapabilityAt
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: remaining power capability value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Remaining power capability value.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: remaining power capability value
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingPowerCapabilityValue
+  idShort: remainingPowerCapabilityValue
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: remaining power capability
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Original power capability (in Watts) and limits, with temperature range
+          when relevant.
+
+          - The amount of energy that a battery is capable to provide over a given
+          period of time under reference conditions.
+
+          - Power capability at 80% and 20% state of charge.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.3.3'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: remaining power capability
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingPowerCapability
+  idShort: remainingPowerCapability
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: evolution of self discharge value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Total count of times a battery has been fully charged from empty to
+          full capacity and then fully discharged, used as an indicator of the battery's
+          usage and lifespan.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: evolution of self discharge value
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#evolutionOfSelfDischargeValue
+  idShort: evolutionOfSelfDischargeValue
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL834#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: evolution of self discharge
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Evolution of self-discharge rates is the change of self-discharge over
+          time and usage, as percentage calculated from the initial and current self-discharge
+          rate.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.4.8'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: evolution of self discharge
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#evolutionOfSelfDischarge
+  idShort: evolutionOfSelfDischarge
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: current self discharging rate value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Current self-discharge in % of capacity per unit of time in defined
+          conditions (temperature range) during the use phase.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: current self discharge rate value
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#currentSelfDischargingRateValue
+  idShort: currentSelfDischargingRateValue
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL825#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: current self discharging rate
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'The current self-discharge rate is the change of the self-discharge
+          rate in an idle state of the battery in reference conditions (temperature
+          etc.) at aging parameter x, e.g. after a certain amount of storage time
+          or, number of cycles.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.4.7'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: current self discharge rate
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#currentSelfDischargingRate
+  idShort: currentSelfDischargingRate
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: remaining round trip energy efficiency value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Percentage of energy that can be recovered and used after a full charge
+          and discharge cycle, reflecting the battery's ability to retain and return
+          energy efficiently over time.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: remaining round trip energy efficiency value
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingRoundTripEnergyEfficiencyValue
+  idShort: remainingRoundTripEnergyEfficiencyValue
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL851#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: remaining round trip energy efficiency
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: "The battery passport shall include information, where possible, about\
+          \ the remaining round trip energy efficiency as information on the state\
+          \ of health of the battery \n\nThe update frequency of remaining round trip\
+          \ energy efficiency should be aligned with the update frequency of round\
+          \ trip energy efficiency fade and should be provided upon change of the\
+          \ battery status.\n\nDIN DKE Spec 99100 chapter reference: 6.7.4.4"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: remaining round trip energy efficiency
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingRoundTripEnergyEfficiency
+  idShort: remainingRoundTripEnergyEfficiency
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: state of charge value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: ' Available capacity in a battery expressed as a percentage of remaining
+          capacity.'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: state of charge value
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#stateOfChargeValue
+  idShort: stateOfChargeValue
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL821#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document identifier
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Alphanumeric character sequence uniquely identifying a document.
+      - language: de
+        text: Alphanumerische Zeichenfolge, die ein Dokument eindeutig identifiziert.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: document identifier (ID)
+      - language: de
+        text: Dokumentennummer
+  id: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentIdentifier
+  idShort: DocumentIdentifier
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: remaining power capability dynamic at
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Defined by 'pre-use power capability (definition of power capability
+          as given in Battery Regulation.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: remaining power capability dynamic at
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingPowerCapabilityDynamicAt
+  idShort: remainingPowerCapabilityDynamicAt
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL853#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: temperature information
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'The battery passport must include periodically recorded information
+          on the operating environmental conditions, including temperature.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.7.5 - 8'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: temperature information
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#temperatureInformation
+  idShort: temperatureInformation
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: time extreme low temp charging
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Cumulated time spent below the given lower boundary of temperature during
+          charging.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: time extreme low temperature charging
+      unit: minuteUnitOfTime
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#timeExtremeLowTempCharging
+  idShort: timeExtremeLowTempCharging
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: time extreme high temp
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Cumulated time spent above the given upper boundary of temperature.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: time extreme high temperature
+      unit: minuteUnitOfTime
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#timeExtremeHighTemp
+  idShort: timeExtremeHighTemp
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: time extreme high temp charging
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Cumulated time spent above the given upper boundary of temperature during
+          Charging.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: time extreme high temperature charging
+      unit: minuteUnitOfTime
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#timeExtremeHighTempCharging
+  idShort: timeExtremeHighTempCharging
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: time extreme low temp
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Cumulated time spent below the given lower boundary of temperature.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: time extreme low temperature
+      unit: minuteUnitOfTime
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#timeExtremeLowTemp
+  idShort: timeExtremeLowTemp
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: state of charge
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_MEASURE
+      definition:
+      - language: en
+        text: Available capacity in a battery expressed as a percentage of remaining
+          capacity.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: state of charge (SoC)
+      unit: '%'
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: ' 0173-1#05-AAA129#006'
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#stateOfCharge
+  idShort: stateOfCharge
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: urn:irdi:0173-1#02-ABL821#002
+    type: ExternalReference
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta-02035-5
+    version: '1'
+  description:
+  - language: en
+    text: Covers all battery lifetime relevant properties.
+  displayName:
+  - language: en
+    text: product condition
+  id: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#ProductCondition/submodel
+  idShort: ProductCondition
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#ProductCondition
+    type: ExternalReference
+  submodelElements:
+  - displayName:
+    - language: en
+      text: energy throughput
+    idShort: EnergyThroughput
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#energyThroughput
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:irdi:0173-1#02-ABL850#001
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: energy throughput value
+      idShort: EnergyThroughputValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#energyThroughputValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL850#001
+        type: ExternalReference
+      value: '100000'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: capacity throughput
+    idShort: CapacityThroughput
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#capacityThroughput
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:irdi:0173-1#02-ABL849#001
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: capacity throughput value
+      idShort: CapacityThroughputValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#capacityThroughputValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL849#001
+        type: ExternalReference
+      value: '214'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: number of full cycles
+    idShort: NumberOfFullCycles
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#numberOfFullCycles
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:irdi:0173-1#02-ABL868#001
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: number of full cycles value
+      idShort: NumberOfFullCyclesValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#numberOfFullCyclesValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL868#001
+        type: ExternalReference
+      value: '600'
+      valueType: xs:unsignedInt
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: state of certified energy
+    idShort: StateOfCertifiedEnergy
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#stateOfCertifiedEnergy
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:irdi:0173-1#02-ABL847#001
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: state of certified energy value
+      idShort: StateOfCertifiedEnergyValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#stateOfCertifiedEnergyValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL847#001
+        type: ExternalReference
+      value: '70'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: remaining energy
+    idShort: RemainingEnergy
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingEnergy
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:irdi:0173-1#02-ABL870#001
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: remaining energy value
+      idShort: RemainingEnergyValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingEnergyValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL870#001
+        type: ExternalReference
+      value: '30'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: remaining capacity
+    idShort: RemainingCapacity
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingCapacity
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:irdi:0173-1#02-ABL840#001
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: remaining capacity value
+      idShort: RemainingCapacityValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingCapacityValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL840#001
+        type: ExternalReference
+      value: '56'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: negative events
+    idShort: NegativeEvents
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#negativeEvents
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: "The battery passport must contain information and data resulting from\
+          \ its use such as accidents. \n\nDIN DKE Spec 99100 chapter reference: 6.7.8.4"
+      displayName:
+      - language: en
+        text: negative event
+      idShort: NegativeEvent
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#NegativeEvent
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: negative event value
+        idShort: NegativeEventValue
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#negativeEventValue
+          type: ExternalReference
+        value: overcharged
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: last update
+        idShort: LastUpdate
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:irdi:0173-1#02-ABG740#003
+          type: ExternalReference
+        value: '2000-01-01T14:23:00'
+        valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: information on accidents
+    idShort: InformationOnAccidents
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#informationOnAccidents
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.shared:3.1.0#DocumentIdentifierSet
+      type: ExternalReference
+    - keys:
+      - type: GlobalReference
+        value: urn:irdi:0173-1#02-ABL848#001
+      type: ExternalReference
+    typeValueListElement: Property
+    value:
+    - displayName:
+      - language: en
+        text: document identifier
+      idShort: DocumentIdentifier
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentIdentifier
+        type: ExternalReference
+      value: XF90-884
+      valueType: xs:string
+    valueTypeListElement: xs:string
+  - displayName:
+    - language: en
+      text: temperature information
+    idShort: TemperatureInformation
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#temperatureInformation
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: time extreme high temp
+      idShort: TimeExtremeHighTemp
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#timeExtremeHighTemp
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL816#001
+        type: ExternalReference
+      value: '0'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: time extreme low temp
+      idShort: TimeExtremeLowTemp
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#timeExtremeLowTemp
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL817#001
+        type: ExternalReference
+      value: '0'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: time extreme high temp charging
+      idShort: TimeExtremeHighTempCharging
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#timeExtremeHighTempCharging
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL818#001
+        type: ExternalReference
+      value: '0'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: time extreme low temp charging
+      idShort: TimeExtremeLowTempCharging
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#timeExtremeLowTempCharging
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL819#001
+        type: ExternalReference
+      value: '0'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: remaining power capability
+    idShort: RemainingPowerCapability
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingPowerCapability
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:irdi:0173-1#02-ABL820#001
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: remaining power capability dynamic at
+      idShort: RemainingPowerCapabilityDynamicAt
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingPowerCapabilityDynamicAt
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL853#001
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: RPC last updated
+        idShort: RPCLastUpdated
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#rPCLastUpdated
+          type: ExternalReference
+        value: '2000-01-01T14:23:00'
+        valueType: xs:dateTime
+      - displayName:
+        - language: en
+          text: at so c
+        idShort: AtSoC
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#atSoC
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:irdi:0173-1#02-ABL821#001
+          type: ExternalReference
+        value: '80'
+        valueType: xs:float
+      - displayName:
+        - language: en
+          text: power capability at
+        idShort: PowerCapabilityAt
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#powerCapabilityAt
+          type: ExternalReference
+        value: '95'
+        valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: evolution of self discharge
+    idShort: EvolutionOfSelfDischarge
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#evolutionOfSelfDischarge
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: evolution of self discharge value
+      idShort: EvolutionOfSelfDischargeValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#evolutionOfSelfDischargeValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL834#001
+        type: ExternalReference
+      value: '1'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: current self discharging rate
+    idShort: CurrentSelfDischargingRate
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#currentSelfDischargingRate
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: current self discharging rate value
+      idShort: CurrentSelfDischargingRateValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#currentSelfDischargingRateValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL825#001
+        type: ExternalReference
+      value: '2'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: remaining round trip energy efficiency
+    idShort: RemainingRoundTripEnergyEfficiency
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingRoundTripEnergyEfficiency
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: remaining round trip energy efficiency value
+      idShort: RemainingRoundTripEnergyEfficiencyValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#remainingRoundTripEnergyEfficiencyValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:iridi:0173-1#02-ABL851#001
+        type: ExternalReference
+      value: '80'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime
+  - displayName:
+    - language: en
+      text: state of charge
+    idShort: StateOfCharge
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#stateOfCharge
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: state of charge value
+      idShort: StateOfChargeValue
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#stateOfChargeValue
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL821#001
+        type: ExternalReference
+      value: '70'
+      valueType: xs:float
+    - displayName:
+      - language: en
+        text: last update
+      idShort: LastUpdate
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.0#lastUpdate
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABG740#003
+        type: ExternalReference
+      value: '2000-01-01T14:23:00'
+      valueType: xs:dateTime

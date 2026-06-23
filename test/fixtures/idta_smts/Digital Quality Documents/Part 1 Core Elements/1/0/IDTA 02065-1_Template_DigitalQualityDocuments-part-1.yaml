@@ -1,0 +1,2118 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    defaultThumbnail:
+      contentType: image/png
+      path: /aasx/files/title-page.png
+    globalAssetId: https://admin-shell.io/idta/asset/DigitalQualityDocument/1/0
+  description:
+  - language: en
+    text: Asset Administration Shell for the Digital Quality Document.
+  displayName:
+  - language: en
+    text: Digital Quality Document AAS
+  id: https://admin-shell.io/idta/aas/DigitalQualityDocument/1/0
+  idShort: DigitalQualityDocumentAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/DigitalQualityDocument/1/0
+    type: ModelReference
+conceptDescriptions:
+- description:
+  - language: en
+    text: Digital file associated with the document.
+  displayName:
+  - language: en
+    text: Digital File
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: MIME-Type, file name and file contents given by the file SubmodelElement
+      - language: de
+        text: "MIME-Typ, Dateiname und Dateiinhalt, die von der Datei SubmodelElement\
+          \ vorgegeben werden\t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Digital file
+      - language: de
+        text: Digitale Datei
+      shortName:
+      - language: en
+        text: Digital file
+      - language: de
+        text: Digitale Datei
+  id: 0173-1#02-ABI504#001/0173-1#01-AHF583#001
+  idShort: DigitalFile
+  isCaseOf:
+  - keys:
+    - type: ConceptDescription
+      value: 0173-1#02-ABI504#001/0173-1#01-AHF583#001
+    type: ModelReference
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Name of the manufacturer.
+  displayName:
+  - language: en
+    text: Manufacturer Name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: legally valid designation of the natural or judicial person which is
+          directly responsible for the design, production, packaging and labeling
+          of a product in respect to its being brought into circulation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ManufacturerName
+      shortName:
+      - language: en
+        text: ManufacturerName
+  id: 0173-1#02-AAO677#002
+  idShort: ManufacturerName
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: "Contains descriptive information about the content of the parent element.\
+      \ This SMC is used in various instances \u2013 software, file, previousReport.\
+      \ Note: In future revisions this SMC will be replaced by a proper integration\
+      \ of the information into the respective SMCs using properties from respective\
+      \ Submodel Templates (e.g., Software Nameplate, Handover Documentation)"
+  displayName:
+  - language: en
+    text: Description
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "Contains descriptive information about the content of the parent element.\
+          \ This SMC is used in various instances \u2013 software, file, previousReport.\
+          \ Note: In future revisions this SMC will be replaced by a proper integration\
+          \ of the information into the respective SMCs using properties from respective\
+          \ Submodel Templates (e.g., Software Nameplate, Handover Documentation)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Description
+      shortName:
+      - language: en
+        text: Description
+      - language: de
+        text: Beschreibung
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/Description/
+  idShort: Description
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'It is used to indicate the name of the parent object (e.g name of software). '
+  displayName:
+  - language: en
+    text: Name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'It is used to indicate the name of the parent object (e.g name of software). '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Name
+      shortName:
+      - language: en
+        text: Name
+  id: http://admin-shell.io/aasx-package-explorer/functions/asciidoc/textblock/1/0
+  idShort: Name
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Measured or specified quantities of the item.
+  displayName:
+  - language: en
+    text: Item Quantities
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Qauntites of the item
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ItemQuantities
+      shortName:
+      - language: en
+        text: Quantity
+  id: https://dccwiki.ptb.de/en/dccitemQuantities
+  idShort: ItemQuantities
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Name of the quantity related to the item.
+  displayName:
+  - language: en
+    text: Item Quantity Name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: name of the item quantity
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ItemQuantityName
+      shortName:
+      - language: en
+        text: QuantityName
+  id: https://gitlab1.ptb.de/d-ptb/d-si/xsd-d-si/-/blob/master/SI_Format.xsd
+  idShort: ItemQuantityName
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'A worldwide unique identifier for the DQD (e.g., calibration certificate
+      number) '
+  displayName:
+  - language: en
+    text: Unique Identifier
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: unique identifier
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Unique Identifier
+  id: 0173-1#02-ABI501#001/0173-1#01-AHF580#001*01
+  idShort: UniqueIdentifier
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This submodel element collection contains essential administrative information
+      about the document.
+  displayName:
+  - language: en
+    text: Administrative Data
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This submodel element collection contains essential administrative information
+          about the document.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AdministrativeData
+      shortName:
+      - language: en
+        text: EMPTY
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/AdministrativeData
+  idShort: AdministrativeData
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Contains essential administrative information for the quality document
+  displayName:
+  - language: en
+    text: Core Data
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Contains essential administrative information for the quality document
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CoreData
+      shortName:
+      - language: en
+        text: Core data
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData
+  idShort: CoreData
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Identifications contains identifiers which exactly describe the content
+      of the parent element
+  displayName:
+  - language: en
+    text: Identifications
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Identifications contains identifiers which exactly describe the content
+          of the parent element
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Identifications
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications
+  idShort: Identifications
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Issuer of the Identification
+  displayName:
+  - language: en
+    text: Identification Issuer
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Issuer of the identification
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: IdentificationIssuer
+      shortName:
+      - language: en
+        text: Issuer
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationIssuer
+  idShort: IdentificationIssuer
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Identification value
+  displayName:
+  - language: en
+    text: Identification Value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Identification value
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: IdentificationValue
+      shortName:
+      - language: en
+        text: Value
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationValue
+  idShort: IdentificationValue
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Name of the identification
+  displayName:
+  - language: en
+    text: Identification Name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Name of the identification
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: IdentificationName
+      shortName:
+      - language: en
+        text: Name
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationName
+  idShort: IdentificationName
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Date of receipt of the items of relevance for the quality document
+  displayName:
+  - language: en
+    text: Item Receipt Date
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Date of receipt of the items of relevance for the quality document
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ItemReceiptDate
+      shortName:
+      - language: en
+        text: ItemReceiptData
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/DateTime
+  idShort: ItemReceiptDate
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This element specifies the location, for instance, where the calibration
+      took place.
+  displayName:
+  - language: en
+    text: Performance Location
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This element specifies the location, for instance, where the calibration
+          took place.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PerformanceLocation
+      shortName:
+      - language: en
+        text: Location
+  id: https://dccwiki.ptb.de/en/dccperformanceLocationType
+  idShort: PerformanceLocation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Date when the document has been officially issued
+  displayName:
+  - language: en
+    text: Issue Date
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Date when the document has been officially issued
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: IssueDate
+      shortName:
+      - language: en
+        text: IssueDate
+  id: 0173-1#02-ABI000#001
+  idShort: IssueDate
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Contains unique identification, description and if applicable, conditions
+      of the calibrated item
+  displayName:
+  - language: en
+    text: Items
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Contains unique identification, description and if applicable, conditions
+          of the calibrated item
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Items
+      shortName:
+      - language: en
+        text: items
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/items
+  idShort: Items
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Item of calibration, conformity assessment or other
+  displayName:
+  - language: en
+    text: Item
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Item of calibration, conformity assessment or other
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Item
+      shortName:
+      - language: en
+        text: Item
+  id: https://wiki.dcc.ptb.de/en/dccitem
+  idShort: Item
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Contains list of statement records regarding to the calibration
+  displayName:
+  - language: en
+    text: Statements
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Contains list of statement records regarding to the calibration
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Statements
+      shortName:
+      - language: en
+        text: Statements
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/statements
+  idShort: Statements
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Date of statement
+  displayName:
+  - language: en
+    text: Date Of Statement
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Date of statement
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DateOfStatement
+      shortName:
+      - language: en
+        text: Date
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/AdministrativeData/Statements/Date
+  idShort: DateOfStatement
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Conformity statement
+  displayName:
+  - language: en
+    text: Conformity
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Conformity statements
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Conformity
+      shortName:
+      - language: en
+        text: Conformity
+  id: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/Statements/Conformity
+  idShort: Conformity
+  modelType: ConceptDescription
+submodels:
+- description:
+  - language: en
+    text: Template submodel for Digital Quality Documents.
+  displayName:
+  - language: en
+    text: Digital Quality Documents
+  id: https://admin-shell.io/idta/SubmodelTemplate/DigitalQualityDocument/1/0
+  idShort: DigitalQualityDocuments
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: https://admin-shell.io/idta/SubmodelTemplate/DigitalQualityDocument/1/0
+    type: ExternalReference
+  submodelElements:
+  - description:
+    - language: en
+      text: Set of document identifiers for the document. One ID in this collection
+        should be used as a preferred ID
+    displayName:
+    - language: en
+      text: Document Ids
+    idShort: DocumentIds
+    modelType: SubmodelElementList
+    qualifiers:
+    - kind: TemplateQualifier
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI501#003
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/0173-1-02-ABI501-003
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: Information about a document identification entity
+      displayName:
+      - language: en
+        text: Document Id
+      idShort: DocumentId
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI501#003/0173-1#01-AHF580#003
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABI501-003
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Identification of the domain in which the given DocumentId is unique.
+            The domain ID can, e.g., be the name or acronym of the providing organisation
+        displayName:
+        - language: en
+          text: Document Domain Id
+        idShort: DocumentDomainId
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABH994#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABH994-003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Alphanumeric character sequence uniquely identifying a document
+        displayName:
+        - language: en
+          text: Document Identifier
+        idShort: DocumentIdentifier
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO099#004
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-AAO099-004
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: "Flag indicating whether a DocumentId within a collection of at least\
+            \ two DocumentIds is the \u2018primary\u2019 identifier for the document.\
+            \ This is the preferred ID of the document (commonly from the point of\
+            \ view of the owner of the asset)"
+        displayName:
+        - language: en
+          text: Document Is Primary
+        idShort: DocumentIsPrimary
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABH995#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABH995-003
+          type: ExternalReference
+        valueType: xs:boolean
+  - description:
+    - language: en
+      text: Set of information for describing the classification of the Document according
+        to ClassificationSystems
+    displayName:
+    - language: en
+      text: Document Classifications
+    idShort: DocumentClassifications
+    modelType: SubmodelElementList
+    qualifiers:
+    - kind: TemplateQualifier
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI502#003
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/0173-1-02-ABI502-003
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: Set of information for describing the classification of the Document
+          according to a ClassificationSystem
+      displayName:
+      - language: en
+        text: Document Classification
+      idShort: DocumentClassification
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI502#003/0173-1#01-AHF581#003
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Unique ID of the document class within a classficationsystem
+        displayName:
+        - language: en
+          text: Class Id
+        idShort: ClassId
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABH996#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABH996-003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Name of the class in the classification system
+        displayName:
+        - language: en
+          text: Class Name
+        idShort: ClassName
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABJ219#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABJ219-002
+          type: ExternalReference
+      - description:
+        - language: en
+          text: 'Identification of the classification system '
+        displayName:
+        - language: en
+          text: Classification System
+        idShort: ClassificationSystem
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABH997#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABH997-003
+          type: ExternalReference
+        valueType: xs:string
+  - description:
+    - language: en
+      text: Information elements of individual document instances, which can be different
+        versions of each other
+    displayName:
+    - language: en
+      text: Document Instances
+    idShort: DocumentInstances
+    modelType: SubmodelElementList
+    qualifiers:
+    - kind: TemplateQualifier
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI503#003
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/0173-1-02-ABI503-003
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: "Information about a document instance. This SMC inherits from \u201C\
+          DocumentVersion\u201D of IDTA 02004-2-0 \u201CHandover Documentation\u201D"
+      displayName:
+      - language: en
+        text: Document Instance
+      idShort: DocumentInstance
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Language of the document instance.
+        displayName:
+        - language: en
+          text: Language
+        idShort: Language
+        modelType: SubmodelElementList
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: ' 0173-1#02-AAN468#008'
+          type: ExternalReference
+        typeValueListElement: Property
+        value:
+        - description:
+          - language: en
+            text: Language of the document
+          displayName:
+          - language: en
+            text: Language
+          idShort: Language
+          modelType: Property
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAN468#008
+            type: ExternalReference
+          valueType: xs:string
+        valueTypeListElement: xs:string
+      - description:
+        - language: en
+          text: Version of the document
+        displayName:
+        - language: en
+          text: Version
+        idShort: Version
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAP003#005
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-AAP003-005
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Name of the document
+        displayName:
+        - language: en
+          text: Title
+        idShort: Title
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABG940#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABG940-003
+          type: ExternalReference
+      - description:
+        - language: en
+          text: Plain text characterizing the content of the document, e.g., the context
+            of the quality document and its conformity statement.
+        displayName:
+        - language: en
+          text: Description
+        idShort: Description
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAN466#004
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-AAN466-004
+          type: ExternalReference
+      - description:
+        - language: en
+          text: Date when the document status was set. Usually, the date when the
+            quality document was issued
+        displayName:
+        - language: en
+          text: Status Set Date
+        idShort: StatusSetDate
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI000#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI000-003
+          type: ExternalReference
+        valueType: xs:dateTime
+      - description:
+        - language: en
+          text: 'Each document instance represents a point in time in the asset life
+            cycle. This status value refers to the milestones in the asset life cycle. '
+        displayName:
+        - language: en
+          text: Status Value
+        idShort: StatusValue
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI001#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI001-003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Short name of the organization that issued the quality document instance
+        displayName:
+        - language: en
+          text: Organization Short Name
+        idShort: OrganizationShortName
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI002-003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Official name of the organization that issued the document
+        displayName:
+        - language: en
+          text: Organization Official Name
+        idShort: OrganizationOfficialName
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI004#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI004-003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: 'Forms a generic refers to-relationship to another document or document
+            instance. '
+        displayName:
+        - language: en
+          text: Refers To Entities
+        idShort: RefersToEntities
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK288#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK288-002
+          type: ExternalReference
+        typeValueListElement: ReferenceElement
+        value:
+        - description:
+          - language: en
+            text: Forms a generic refers to-relationship to another document or document
+              instance
+          displayName:
+          - language: en
+            text: Refers To Entity
+          idShort: RefersToEntity
+          modelType: ReferenceElement
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABK288#002
+            type: ExternalReference
+      - description:
+        - language: en
+          text: Forms a based on-relationship to another document or document instance
+        displayName:
+        - language: en
+          text: Based On References
+        idShort: BasedOnReferences
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK289#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK289-002
+          type: ExternalReference
+        typeValueListElement: ReferenceElement
+        value:
+        - description:
+          - language: en
+            text: BasedOnReference
+          displayName:
+          - language: en
+            text: Based On Reference
+          idShort: BasedOnReference
+          modelType: ReferenceElement
+      - description:
+        - language: en
+          text: MIME-Type, file name and file contents given by the file SubmodelElement.
+            This holds the actual quality document, e.g., the DCC XML file.
+        displayName:
+        - language: en
+          text: Digital Files
+        idShort: DigitalFiles
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK126#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK126-002
+          type: ExternalReference
+        typeValueListElement: File
+        value:
+        - contentType: text/xml
+          description:
+          - language: en
+            text: MIME-Type, file name and file contents given by the file
+          displayName:
+          - language: en
+            text: Digital File
+          idShort: DigitalFile
+          modelType: File
+          qualifiers:
+          - kind: TemplateQualifier
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABK126#002
+            type: ExternalReference
+      - contentType: application/pdf
+        description:
+        - language: en
+          text: Provides a preview of the Document Instance, e.g., the human-readable
+            PDF version of the XML file
+        displayName:
+        - language: en
+          text: Preview File
+        idShort: PreviewFile
+        modelType: File
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK127#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK127-002
+          type: ExternalReference
+      - description:
+        - language: en
+          text: This submodel element collection contains essential administrative
+            information about the document.
+        displayName:
+        - language: en
+          text: Administrative Data
+        idShort: AdministrativeData
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/AdministrativeData
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Contains essential administrative information for the quality document
+          displayName:
+          - language: en
+            text: Core Data
+          idShort: CoreData
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: 'A worldwide unique identifier for the DQD (e.g., calibration
+                certificate number) '
+            displayName:
+            - language: en
+              text: Unique Identifier
+            idShort: UniqueIdentifier
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI501#001/0173-1#01-AHF580#001*01
+              type: ExternalReference
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Identifications contains identifiers which exactly describe the
+                content of the parent element
+            displayName:
+            - language: en
+              text: Identifications
+            idShort: Identifications
+            modelType: SubmodelElementList
+            qualifiers:
+            - kind: TemplateQualifier
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications
+              type: ExternalReference
+            typeValueListElement: SubmodelElementCollection
+            value:
+            - description:
+              - language: en
+                text: Identification
+              displayName:
+              - language: en
+                text: Identification
+              idShort: Identification
+              modelType: SubmodelElementCollection
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identification
+                type: ExternalReference
+              value:
+              - description:
+                - language: en
+                  text: Name of the identification
+                displayName:
+                - language: en
+                  text: Identification Name
+                idShort: IdentificationName
+                modelType: MultiLanguageProperty
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationName
+                  type: ExternalReference
+              - description:
+                - language: en
+                  text: Issuer of the identification to distinguish various categories
+                    of quality document
+                displayName:
+                - language: en
+                  text: Identification Issuer
+                idShort: IdentificationIssuer
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationIssuer
+                  type: ExternalReference
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: Placeholder for the actual identification (e.g., serial number)
+                displayName:
+                - language: en
+                  text: Identification Value
+                idShort: IdentificationValue
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationValue
+                  type: ExternalReference
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: Attribute for which the value is unique within the quality
+                    document
+                displayName:
+                - language: en
+                  text: ID
+                idShort: ID
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/ID
+                  type: ExternalReference
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: Reference to an existing ID within the quality document
+                displayName:
+                - language: en
+                  text: Ref ID
+                idShort: RefID
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToMany
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/refID
+                  type: ExternalReference
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: Specification of a context defining identification. For instance,
+                    the temperature measurement can have as context "ambientTemperature"
+                displayName:
+                - language: en
+                  text: Ref Type
+                idShort: RefType
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identificationshttps://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/refType
+                  type: ExternalReference
+                valueType: xs:string
+          - description:
+            - language: en
+              text: Date when the document has been officially issued
+            displayName:
+            - language: en
+              text: Issue Date
+            idShort: IssueDate
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI000#001
+              type: ExternalReference
+            valueType: xs:dateTime
+        - description:
+          - language: en
+            text: Contains unique identification, description and if applicable, conditions
+              of the item
+          displayName:
+          - language: en
+            text: Items
+          idShort: Items
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/items
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: Identifications contains identifiers which exactly describe the
+                content of the parent element.
+            displayName:
+            - language: en
+              text: Identifications
+            idShort: Identifications
+            modelType: SubmodelElementList
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identification
+              type: ExternalReference
+            typeValueListElement: SubmodelElementCollection
+            value:
+            - description:
+              - language: en
+                text: Identification
+              displayName:
+              - language: en
+                text: Identification
+              idShort: Identification
+              modelType: SubmodelElementCollection
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identification
+                type: ExternalReference
+              value:
+              - description:
+                - language: en
+                  text: Name of the identification
+                displayName:
+                - language: en
+                  text: Identification Name
+                idShort: IdentificationName
+                modelType: MultiLanguageProperty
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationName
+                  type: ExternalReference
+              - description:
+                - language: en
+                  text: Issuer of the identification to distinguish various categories
+                    of quality document
+                displayName:
+                - language: en
+                  text: Identification Issuer
+                idShort: IdentificationIssuer
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationIssuer
+                  type: ExternalReference
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: Placeholder for the actual identification (e.g., serial number)
+                displayName:
+                - language: en
+                  text: Identification Value
+                idShort: IdentificationValue
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationValue
+                  type: ExternalReference
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: Attribute for which the value is unique within the quality
+                    document
+                displayName:
+                - language: en
+                  text: ID
+                idShort: ID
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/ID
+                  type: ExternalReference
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: Reference to an existing ID within the quality document
+                displayName:
+                - language: en
+                  text: Ref ID
+                idShort: RefID
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToMany
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/refID
+                  type: ExternalReference
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: Specification of a context defining identification. For instance,
+                    the temperature measurement can have as context "ambientTemperature"
+                displayName:
+                - language: en
+                  text: Ref Type
+                idShort: RefType
+                modelType: Property
+                qualifiers:
+                - kind: TemplateQualifier
+                  type: SMT/Cardinality
+                  value: ZeroToOne
+                  valueType: xs:string
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identificationshttps://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/refType
+                  type: ExternalReference
+                valueType: xs:string
+            valueTypeListElement: xs:string
+          - description:
+            - language: en
+              text: Item of calibration, conformity assessment or other
+            displayName:
+            - language: en
+              text: Item
+            idShort: Item
+            modelType: SubmodelElementList
+            qualifiers:
+            - kind: TemplateQualifier
+              type: SMT/Cardinality
+              value: OneToMany
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Items
+              type: ExternalReference
+            typeValueListElement: SubmodelElementCollection
+            value:
+            - description:
+              - language: en
+                text: Item
+              displayName:
+              - language: en
+                text: Item
+              idShort: Item
+              modelType: SubmodelElementCollection
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://dccwiki.ptb.de/en/dccitems
+                type: ExternalReference
+              value:
+              - description:
+                - language: en
+                  text: Identifications contains identifiers which exactly describe
+                    the content of the parent element.
+                displayName:
+                - language: en
+                  text: Identifications
+                idShort: Identifications
+                modelType: SubmodelElementList
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identification
+                  type: ExternalReference
+                typeValueListElement: SubmodelElementCollection
+                value:
+                - description:
+                  - language: en
+                    text: Identification
+                  displayName:
+                  - language: en
+                    text: Identification
+                  idShort: Identification
+                  modelType: SubmodelElementCollection
+                  semanticId:
+                    keys:
+                    - type: GlobalReference
+                      value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identification
+                    type: ExternalReference
+                  value:
+                  - description:
+                    - language: en
+                      text: Name of the identification
+                    displayName:
+                    - language: en
+                      text: Identification Name
+                    idShort: IdentificationName
+                    modelType: MultiLanguageProperty
+                    qualifiers:
+                    - kind: TemplateQualifier
+                      type: SMT/Cardinality
+                      value: ZeroToOne
+                      valueType: xs:string
+                    semanticId:
+                      keys:
+                      - type: GlobalReference
+                        value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationName
+                      type: ExternalReference
+                  - description:
+                    - language: en
+                      text: Issuer of the identification to distinguish various categories
+                        of quality document
+                    displayName:
+                    - language: en
+                      text: Identification Issuer
+                    idShort: IdentificationIssuer
+                    modelType: Property
+                    qualifiers:
+                    - kind: TemplateQualifier
+                      type: SMT/Cardinality
+                      value: ZeroToOne
+                      valueType: xs:string
+                    semanticId:
+                      keys:
+                      - type: GlobalReference
+                        value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationIssuer
+                      type: ExternalReference
+                    valueType: xs:string
+                  - description:
+                    - language: en
+                      text: Placeholder for the actual identification (e.g., serial
+                        number)
+                    displayName:
+                    - language: en
+                      text: Identification Value
+                    idShort: IdentificationValue
+                    modelType: Property
+                    qualifiers:
+                    - kind: TemplateQualifier
+                      type: SMT/Cardinality
+                      value: ZeroToOne
+                      valueType: xs:string
+                    semanticId:
+                      keys:
+                      - type: GlobalReference
+                        value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/IdentificationValue
+                      type: ExternalReference
+                    valueType: xs:string
+                  - description:
+                    - language: en
+                      text: Attribute for which the value is unique within the quality
+                        document
+                    displayName:
+                    - language: en
+                      text: ID
+                    idShort: ID
+                    modelType: Property
+                    qualifiers:
+                    - kind: TemplateQualifier
+                      type: SMT/Cardinality
+                      value: ZeroToOne
+                      valueType: xs:string
+                    semanticId:
+                      keys:
+                      - type: GlobalReference
+                        value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/ID
+                      type: ExternalReference
+                    valueType: xs:string
+                  - description:
+                    - language: en
+                      text: Reference to an existing ID within the quality document
+                    displayName:
+                    - language: en
+                      text: Ref ID
+                    idShort: RefID
+                    modelType: Property
+                    qualifiers:
+                    - kind: TemplateQualifier
+                      type: SMT/Cardinality
+                      value: ZeroToMany
+                      valueType: xs:string
+                    semanticId:
+                      keys:
+                      - type: GlobalReference
+                        value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/refID
+                      type: ExternalReference
+                    valueType: xs:string
+                  - description:
+                    - language: en
+                      text: Specification of a context defining identification. For
+                        instance, the temperature measurement can have as context
+                        "ambientTemperature"
+                    displayName:
+                    - language: en
+                      text: Ref Type
+                    idShort: RefType
+                    modelType: Property
+                    qualifiers:
+                    - kind: TemplateQualifier
+                      type: SMT/Cardinality
+                      value: ZeroToOne
+                      valueType: xs:string
+                    semanticId:
+                      keys:
+                      - type: GlobalReference
+                        value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identificationshttps://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/coreData/Identifications/refType
+                      type: ExternalReference
+                    valueType: xs:string
+        - description:
+          - language: en
+            text: Contains list of statement records regarding the quality assessment
+          displayName:
+          - language: en
+            text: Statements
+          idShort: Statements
+          modelType: SubmodelElementList
+          qualifiers:
+          - kind: TemplateQualifier
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/statements
+            type: ExternalReference
+          typeValueListElement: SubmodelElementCollection
+          value:
+          - description:
+            - language: en
+              text: statement records regarding the quality assessment
+            displayName:
+            - language: en
+              text: Statement
+            idShort: Statement
+            modelType: SubmodelElementCollection
+            value:
+            - description:
+              - language: en
+                text: Date of statement
+              displayName:
+              - language: en
+                text: Date Of Statement
+              idShort: DateOfStatement
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/AdministrativeData/Statements/Date
+                type: ExternalReference
+              valueType: xs:dateTime
+            - description:
+              - language: en
+                text: Normative or other reference in accordance which the statement
+                  is made
+              displayName:
+              - language: en
+                text: Statement Reference
+              idShort: StatementReference
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/AdministrativeData/Statement/StatementReference
+                type: ExternalReference
+              valueType: xs:string
+            - description:
+              - language: en
+                text: Additional information providing context for the statement
+              displayName:
+              - language: en
+                text: Declaration
+              idShort: Declaration
+              modelType: MultiLanguageProperty
+              qualifiers:
+              - kind: TemplateQualifier
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/AdministrativeData/Statement/Declaration
+                type: ExternalReference
+            - description:
+              - language: en
+                text: Statement of whether the asset is conform with requirements
+                  according to the quality document
+              displayName:
+              - language: en
+                text: Conformity
+              idShort: Conformity
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              - kind: ValueQualifier
+                type: SMT/Value
+                value: pass
+                valueType: xs:string
+              - kind: ValueQualifier
+                type: SMT/Value
+                value: fail
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/administrativeData/Statements/Conformity
+                type: ExternalReference
+              valueType: xs:string
+      - description:
+        - language: en
+          text: Information about the electronic signature of the quality document.
+            The semantic structure is based on the W3C schema xmldsig
+        displayName:
+        - language: en
+          text: Document Signature
+        idShort: DocumentSignature
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: http://www.w3.org/TR/xmldsig-core1/
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Information about the signature and the algorithms used
+          displayName:
+          - language: en
+            text: Signed Info
+          idShort: SignedInfo
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature/SignedInfo
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: Information about the signature and the algorithms used
+            displayName:
+            - language: en
+              text: Canonicalization Method
+            idShort: CanonicalizationMethod
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature/SignedInfo/CanonicalizationMethod
+              type: ExternalReference
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Information about the method used for creating the signature
+            displayName:
+            - language: en
+              text: Signature Method
+            idShort: SignatureMethod
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature/SignedInfo/SignatureMethod
+              type: ExternalReference
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Additional information for processing the signature
+            displayName:
+            - language: en
+              text: Signature Reference
+            idShort: SignatureReference
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              type: SMT/Cardinality
+              value: OneToMany
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature/SignedInfo/SignatureReference
+              type: ExternalReference
+            value:
+            - description:
+              - language: en
+                text: Contains the transformations applied to the resource prior to
+                  signing
+              displayName:
+              - language: en
+                text: Transforms
+              idShort: Transforms
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature/SignedInfo/SignatureReference/Transforms
+                type: ExternalReference
+              valueType: xs:string
+            - description:
+              - language: en
+                text: Specifies the hash algorithm before applying the hash
+              displayName:
+              - language: en
+                text: Digest Method
+              idShort: DigestMethod
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature/SignedInfo/SignatureReference/DigestMethod
+                type: ExternalReference
+              valueType: xs:string
+            - description:
+              - language: en
+                text: Contains the Base64 encoded result of applying the hash algorithm
+                  to the transformed resource
+              displayName:
+              - language: en
+                text: Digest Value
+              idShort: DigestValue
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature/SignedInfo/SignatureReference/DigestValue
+                type: ExternalReference
+              valueType: xs:string
+        - description:
+          - language: en
+            text: Contains the Base64 encoded result of the hash algorithm, i.e.,
+              the signature generated with the parameters specified in the SignatureMethod
+              defined in SignedInfo after applying the algorithm specified by the
+              CanonicalizationMethod
+          displayName:
+          - language: en
+            text: Signature Value
+          idShort: SignatureValue
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature/SignatureValue
+            type: ExternalReference
+          valueType: xs:string
+        - description:
+          - language: en
+            text: Information to allow the signer to provide recipients with the key
+              that validates the signature, usually in the form of one or more X.509
+              digital certificates
+          displayName:
+          - language: en
+            text: Key Info
+          idShort: KeyInfo
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/DigitalQualityDocument/1/0/DocumentSignature/KeyInfo
+            type: ExternalReference
+          valueType: xs:string

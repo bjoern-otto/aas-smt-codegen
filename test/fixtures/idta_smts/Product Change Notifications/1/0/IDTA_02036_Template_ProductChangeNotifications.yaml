@@ -1,0 +1,3489 @@
+assetAdministrationShells:
+- administration:
+    revision: '0'
+    version: '1'
+  assetInformation:
+    assetKind: Type
+    assetType: Type
+    defaultThumbnail:
+      contentType: image/png
+      path: /aasx/files/title-page.png
+    globalAssetId: https://admin-shell.io/idta/asset/productchangenotifications/1/0
+  id: https://admin-shell.io/idta/aas/productchangenotifications/1/0
+  idShort: ProductChangeNotificationsAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/productchangenotifications/1/0
+    type: ModelReference
+conceptDescriptions:
+- administration:
+    revision: '1'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: address information of a business partner
+      - language: de
+        text: "Adressinformationen zu einem Gesch\xE4ftspartner"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: address
+      - language: de
+        text: Adresse
+  id: 0173-1#02-ABG791#003/0173-1#01-ADR442#008
+  idShort: Address_ECLASS
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABG791#003
+    type: ExternalReference
+  modelType: ConceptDescription
+- administration:
+    revision: '1'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: properties characterizing a geographical location where individual people
+          and organizations are residing according to an address system
+      - language: de
+        text: Merkmale, die einen geografischen Ort kennzeichnen, wo die eine Organisation
+          oder eine Kontaktperson residieren, und die einem Adress-System entsprechen
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: physical address
+      - language: de
+        text: Physische Adresse
+  id: 0112/2///61360_7#AAS034
+  idShort: Address_IEC
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: individual record of product change notification data; provided by the
+          manufacturer; extended over life-time
+      - language: de
+        text: "individueller Datensatz der Produkt\xE4nderungsmeldung; bereitgestellt\
+          \ vom Hersteller; erg\xE4nzt \xFCber die Lebensdauer"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: record of Product Change Notification
+      - language: de
+        text: "Datensatz der Produkt\xE4nderungsmeldung"
+  id: 0173-1#02-ABI294#003/0173-1#01-AHE583#003
+  idShort: Record
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of information identifying the manufacturer or supplier, which puts
+          the described items on the market
+      - language: de
+        text: Reihe von Informationen zur Identifizierung des Herstellers oder Lieferanten,
+          der die beschriebenen Artikel in Umlauf bringt
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer information
+      - language: de
+        text: Hersteller Information
+  id: 0173-1#02-ABI295#003/0173-1#01-AHE584#003
+  idShort: Manufacturer
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: id of change given by and specific to individual namespace of the manufacturer
+      - language: de
+        text: "ID der \xC4nderung, die von und spezifisch f\xFCr den individuellen\
+          \ Namensraum des Herstellers angegeben ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer change idenitifier
+      - language: de
+        text: "Herstellerkennung der \xC4nderung"
+  id: 0173-1#02-ABG772#002
+  idShort: ManufacturerChangeID
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: defined point in time with a specific meaning for life-cycle management
+      - language: de
+        text: definierter Zeitpunkt mit spezifischer Bedeutung im Lebenszyklus-Management
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Milestone
+      - language: de
+        text: Meilenstein
+      valueList:
+        valueReferencePairs:
+        - value: SOP
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABT998#003
+            type: ExternalReference
+        - value: NRND
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABT999#003
+            type: ExternalReference
+        - value: PCN
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABU000#003
+            type: ExternalReference
+        - value: EOS
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABU002#003
+            type: ExternalReference
+        - value: EOP
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABU003#003
+            type: ExternalReference
+        - value: LTD
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABU004#003
+            type: ExternalReference
+        - value: EOSR
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABU087#003
+            type: ExternalReference
+  id: 0173-1#02-ABG773#002
+  idShort: MilestoneClassification
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: individual classification of reason of change
+      - language: de
+        text: "individuelle Klassifkationen des \xC4nderungsgrundes"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: 'Classification of Product Change Notification reason '
+      - language: de
+        text: "Klassifizierung des Benachrichtigungsgrundes f\xFCr Produkt\xE4nderungen"
+  id: 0173-1#02-ABI296#002/0173-1#01-AHE585#002
+  idShort: ReasonOfChange
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'comment explaining the reason of change and further circumstances in
+          natural language. '
+      - language: de
+        text: "Kommentar, der den Grund der \xC4nderung und weitere Umst\xE4nde in\
+          \ allgemeiner Sprache erl\xE4utert"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PCN reason comment
+      - language: de
+        text: "Kommentar zur \xC4nderung"
+  id: 0173-1#02-ABF814#002
+  idShort: PcnReasonComment
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: UTC calendar date when the change will take place
+      - language: de
+        text: "UTC-Kalenderdatum, an dem die \xC4nderung wirksam wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Date of validity of PCN
+      - language: de
+        text: "fr\xFChester Geltungszeitpunkt der \xC4nderung"
+  id: 0173-1#02-ABF815#002
+  idShort: DateOfValidityOfPcn
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: UTC calendar date when the record of change was initially published
+          by the manufacturer
+      - language: de
+        text: "UTC-Kalenderdatum, an dem die Aufzeichnung der \xC4nderung erstmals\
+          \ vom Hersteller ver\xF6ffentlicht wurde"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Date of record of PCN
+      - language: de
+        text: "Anlage- oder \xC4nderungsdatum des Datensatzes"
+  id: 0173-1#02-ABF816#003
+  idShort: DateOfRecordOfPcn
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: information set which describes an item of change by the manufacturer
+      - language: de
+        text: "Datensatz, der den ge\xE4nderten Artikel beschreibt"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: item of change
+      - language: de
+        text: "Ge\xE4nderter Artikel "
+  id: 0173-1#02-ABI297#003/0173-1#01-AHE586#003
+  idShort: ItemOfChange
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: reference to asset identification of the item in the domain of the manufacturer
+      - language: de
+        text: "Verweis auf die Identifizierung des Assets in der Dom\xE4ne des Herstellers"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer asset identifier
+      - language: de
+        text: Hersteller Asset Identifier
+  id: 0173-1#02-ABG775#002
+  idShort: ManufacturerAssetID
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: version of the hardware supplied with the device
+      - language: de
+        text: "Version der Hardware, mit der das Ger\xE4t ausgeliefert wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Hardware version
+      - language: de
+        text: Hardwareversion
+  id: 0173-1#02-AAN270#003
+  idShort: HardwareVersion
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: quantitative statement about the set of products in warehouse / storage
+      - language: de
+        text: Quantitative Angabe zur Menge von Produkten, sie sich auf Lager befinden
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Stock in storage
+      - language: de
+        text: Lagerbestand
+  id: 0173-1#02-BAF551#004
+  idShort: StockInStorage
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: it is recommended to provide at least a classification of the item
+      according to VDMA24903 and according ECLASS. '
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: single product classification item by association with product class
+          in a particular classification system or property dictionary
+      - language: de
+        text: Einzelnes Produktklassifikationselement nach Zuordnung zur Produktklasse
+          in einem bestimmten Klassifikationssystem oder Eigenschaftsverzeichnis
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product classification
+      - language: de
+        text: Produktklassifikation
+  id: 0173-1#02-ABI298#002/0173-1#01-AHE587#002
+  idShort: ProductClassification
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of SubmodelElements describing technical properties of the item,
+          in particular regarding the fit of the product
+      - language: de
+        text: Menge von Submodel-Elementen, die die technischen Eigenschaften des
+          Artikels beschreiben, insbesondere in Bezug auf die Eignung des Produkts
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Technical data - fit
+      - language: de
+        text: Technische Daten - Fit
+  id: 0173-1#02-ABI299#003/0173-1#01-AHE588#003
+  idShort: TechnicalData_Fit
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of SubmodelElements describing technical properties of the item,
+          in particular regarding the (outer) form of the product
+      - language: de
+        text: "Menge von Submodel-Elementen, die die technischen Eigenschaften des\
+          \ Artikels beschreiben, insbesondere in Bezug auf die \xE4u\xDFere Form\
+          \ des Produkts"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Technical data - form
+      - language: de
+        text: Technische Daten - Form
+  id: 0173-1#02-ABI300#003/0173-1#01-AHE589#003
+  idShort: TechnicalData_Form
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of SubmodelElements describing technical properties of the item,
+          in particular regarding the function of the product
+      - language: de
+        text: Menge von Submodel-Elementen, die die technischen Eigenschaften des
+          Artikels beschreiben, insbesondere in Bezug auf die Funktion des Produkts
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Technical data - function
+      - language: de
+        text: Technische Daten - Funktion
+  id: 0173-1#02-ABI301#003/0173-1#01-AHE590#003
+  idShort: TechnicalData_Function
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of SubmodelElements describing technical properties of the item,
+          not being regarding the fit, form or function of the product
+      - language: de
+        text: Menge von Submodel-Elementen, die die technischen Eigenschaften des
+          Artikels beschreiben, nicht in Bezug auf die Eignung, Form oder Funktion
+          des Produkts
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Technical data - other
+      - language: de
+        text: Technische Daten - Andere
+  id: 0173-1#02-ABI302#003/0173-1#01-AHE591#003
+  idShort: TechnicalData_Other
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of information describing conformity declaration, certificate and
+          suitability for different industrial sectors (branches)
+      - language: de
+        text: "Menge von Informationen, die Konformit\xE4tserkl\xE4rungen, Zertifikate\
+          \ und die Eignung f\xFCr verschiedene Industriezweige (Branchen) beschreiben"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Conformity declarations
+      - language: de
+        text: "Konformit\xE4tserkl\xE4rungen"
+  id: 0173-1#02-ABI303#003/0173-1#01-AHE592#003
+  idShort: ConformityDeclarations
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: expected duration in working days of delivery towards representative
+          customers in the same region
+      - language: de
+        text: "Angabe der voraussichtlichen Dauer in Werktagen der Lieferung an repr\xE4\
+          sentative Kunden in der gleichen Region"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Delivery time in same region
+      - language: de
+        text: Lieferzeit in die gleiche Region
+  id: 0173-1#02-ABG778#003
+  idShort: DeliveryTimeClassSameRegion
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'expected duration in working days of delivery towards representative
+          customers in other regions '
+      - language: de
+        text: "Angabe der voraussichtlichen Dauer in Werktagen der Lieferung an repr\xE4\
+          sentative Kunden in anderen Regioen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Delivery time in other region
+      - language: de
+        text: Lieferzeit in eine andere Region
+  id: 0173-1#02-ABG779#003
+  idShort: DeliveryTimeClassOtherRegion
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: international coding of transport, costs and insurance according to
+          INCOTERMS 2000, UN/ECE, Recommendation No. 5 (ECE/TRADE/259)
+      - language: de
+        text: "internationale Kodierung von Transport, Kosten und Versicherung gem\xE4\
+          \xDF INCOTERMS 2000, UN/ECE, Recommendation No. 5 (ECE/TRADE/259)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Incotermcode
+      - language: de
+        text: Incotermcode
+  id: 0173-1#02-AAO280#004
+  idShort: Incotermcode
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: Examples for common names for classification systems are "ECLASS"
+      or "IEC CDD".'
+  - language: en
+    text: 'Note: the SMT "Technical Data" refers to this as: [IRI] https://admin-shell.io/ZVEI/TechnicalData/ProductClassificationSystem/1/1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: reference to the scheduled collection of abstract concepts that are
+          used to distinguish and order objects
+      - language: de
+        text: "referenz der planm\xE4\xDFigen Sammlung von abstrakten Konzepten, die\
+          \ zur Abgrenzung und Ordnung von Objekten verwendet werden"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Classification system
+      - language: de
+        text: Klassifikationssystem
+  id: 0173-1#02-AAR709#002
+  idShort: ClassificationSystem
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: referenced state of development of documents and applications
+      - language: de
+        text: Referenziertes Entwicklungsstadium von Dokumenten und Applikationen
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Version of classification system
+      - language: de
+        text: Version des Klassifikationssystems
+  id: 0173-1#02-AAR710#002
+  idShort: VersionOfClassificationSystem
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: class of the associated product or industrial equipment in the classification
+          system. According to the notation of the system
+      - language: de
+        text: "Klasse des zugeh\xF6rigen Produkts oder der zugeh\xF6rigen Industrieausr\xFC\
+          stung im Klassifikationssystem. Entsprechend der Notation des Systems (IRDI)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product class ID
+      - language: de
+        text: Produktklassen ID
+  id: 0173-1#02-ABG776#002
+  idShort: ProductClassId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: rough categorization of the unit for rule-based processing
+      - language: de
+        text: "grobe Kategorisierung der Einheit f\xFCr die regelbasierte Verarbeitung"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Classification of PCN Reason
+      - language: de
+        text: "Klassifzierung der \xC4nderung"
+  id: 0173-1#02-ABF813#002
+  idShort: ClassificationOfPcnReason
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: class of the reason itself with code as alphanumerical string
+      - language: de
+        text: Klasse des Grundes selbst. Code als alphanumerische Zeichenfolge
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Reason identifier
+      - language: de
+        text: Ursachenidentifizierer
+  id: 0173-1#02-ABG774#002
+  idShort: ReasonId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: indicator, to which degree in terms of fit, form, function the match
+          to the item of change is achieved by the particualr given item. Ranges from
+          0.0 to 1.0, or 0% to 100%.
+      - language: de
+        text: "Indikator, in welchem Ma\xDFe in Bezug auf Anpassung, Form, Funktion\
+          \ die \xDCbereinstimmung mit dem Ver\xE4nderungsposten durch den jeweils\
+          \ gegebenen Posten erreicht wird. Reicht von 0,0 bis 1,0 oder 0% bis 100%"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Target estimate
+      - language: de
+        text: "Zielsch\xE4tzung"
+  id: 0173-1#02-ABG777#003
+  idShort: TargetEstimate
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: submodel containing a set of product change notifications over life-time
+      - language: de
+        text: "Teilmodell, das eine Reihe von Produkt\xE4nderungsbenachrichtigungen\
+          \ \xFCber die Lebensdauer enth\xE4lt"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ProductChangeNotifications
+      - language: de
+        text: "Produkt\xE4nderungsmeldung (PCN)"
+  id: 0173-1#01-AHE582#003
+  idShort: ProductChangeNotifications
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: declaration of an AAS event, which is able to publish the extending
+          of this Submodel by incementally adding product change notifications
+      - language: de
+        text: "Deklaration eines AAS Events, das die Erweiterung dieses Teilmodells\
+          \ durch schrittweises Hinzuf\xFCgen von Produkt\xE4nderungsmeldungen ver\xF6\
+          ffentlichen kann"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PCN events outgoing
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/EventsOutgoing/1/0
+  idShort: PcnEventsOutgoing
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'short description of the product (short text) '
+      - language: de
+        text: Kurze Beschreibung des Produktes (Kurztext)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer product designation
+      - language: de
+        text: Herstellerproduktbezeichnung
+  id: 0173-1#02-AAW338#002
+  idShort: ManufacturerProductDesignation
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 2nd level of a 3 level manufacturer specific product hierarchy
+      - language: de
+        text: 2. Ebene einer 3 stufigen herstellerspezifischen Produkthierarchie
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer product family
+      - language: en
+        text: Herstellerproduktfamilie
+  id: 0173-1#02-AAU731#003
+  idShort: ManufacturerProductFamily
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: legally valid designation of the natural or judicial person which is
+          directly responsible for the design, production, packaging and labeling
+          of a product in respect to its being brought into circulation
+      - language: de
+        text: "Bezeichnung f\xFCr eine nat\xFCrliche oder juristische Person, die\
+          \ f\xFCr die Auslegung, Herstellung und Verpackung sowie die Etikettierung\
+          \ eines Produkts im Hinblick auf das 'Inverkehrbringen' im eigenen Namen\
+          \ verantwortlich ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ManufacturerName
+      - language: de
+        text: Herstellername
+  id: 0173-1#02-AAO677#004
+  idShort: ManufacturerName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of information detailing on the particular changes of a product
+          change notification
+      - language: de
+        text: "Menge von textbasierten Informationen, die die konkreten \xC4nderungen\
+          \ einer Produkt\xE4nderungsmitteilung detailliert beschreiben"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Text based change information
+      - language: de
+        text: "Textbasierte \xC4nderungsinformationen"
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/PcnChangeInformation/1/0
+  idShort: PcnChangeInformation
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of life-cycle milestones, which are set with a new validity date
+      - language: de
+        text: "Meihe von Meilensteinen im Lebenszyklus, f\xFCr die ein neues G\xFC\
+          ltigkeitsdatum festgelegt wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Life-cycle data
+      - language: de
+        text: Lebenszyklusdaten
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/LifeCycleData/List/1/0
+  idShort: LifeCycleData
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: information set which describes a recommended substitution by the manufacturer
+      - language: de
+        text: Informationssatz, der eine vom Hersteller empfohlene Ersatz eines Gegenstandes
+          beschreibt
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Recommended item
+      - language: de
+        text: Empfohlener Ersatz
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/RecommendedItem/1/0
+  idShort: RecommendedItem
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of product classifications
+      - language: en
+        text: Menge an Produktklassifikationen
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product classifications
+      - language: de
+        text: Produktklassifikationen
+  id: 0173-1#02-ABI298#002
+  idShort: ProductClassifications
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: A value information representing the new value of a technical data element
+      - language: de
+        text: Eine Wertangabe, die den neuen Wert eines technischen Datenelements
+          angibt
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: New value of change
+      - language: en
+        text: Neuer Wert
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_Changes/NewValue/1/0
+  idShort: NewValueOfChange
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: file in common data format providing further descriptive information
+          or information in natuaral language or graphical representation
+      - language: de
+        text: "Datei im g\xE4ngigen Datenformat, die weitere beschreibende Informationen\
+          \ oder Informationen in nat\xFCrlicher Sprache oder grafischer Darstellung\
+          \ enth\xE4lt"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Additional information
+      - language: de
+        text: Zusatzinformation
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AdditionalInformation/AdditionalInformation/1/0
+  idShort: AdditionalInformation
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of information elements provided to describe changes in (existing)
+          technical data of the item in a semantically enabled way
+      - language: de
+        text: "Menge von Informationselementen, die bereitgestellt werden, um \xC4\
+          nderungen an den (vorhandenen) technischen Daten des Gegenstands auf semantisch\
+          \ aussagekr\xE4ftige Weise zu beschreiben"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Changes in technical data
+      - language: de
+        text: "\xC4nderungen in technischen Daten"
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_Changes/List/1/0
+  idShort: TechnicalData_Changes
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: single change element to changes of techncial data containing semantically
+          enabled information
+      - language: de
+        text: "Einzelnes \xC4nderungselement f\xFCr \xC4nderungen an technischen Daten,\
+          \ die semantisch verarbeitbare Informationen enthalten"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Single technical change
+      - language: de
+        text: "Einzelne technische \xC4nderung"
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_Changes/Change/1/0
+  idShort: SingleChange
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: back-reference to the respective element in the set of technical data,
+          where the change originates
+      - language: de
+        text: "Verweis auf das entsprechende Element in den technischen Daten, von\
+          \ dem die \xC4nderung stammt"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Origin of change
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_Changes/OriginOfChange/1/0
+  idShort: OriginOfChange
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: A number of recommened items, which propose substitution of the item
+      of change, if this becomes unavailable'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of recommened items, which propose substitution of the item of change,
+          if this becomes unavailable
+      - language: de
+        text: "Menge empfohlener Gegenst\xE4nde, die als Ersatz f\xFCr den ge\xE4\
+          nderten Gegenstand vorgeschlagen werden, falls dieser nicht mehr verf\xFC\
+          gbar ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Recommended items
+      - language: de
+        text: "Empfohlene Ersatzgegenst\xE4nde"
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/RecommendedItem/List/1/0
+  idShort: RecommendedItems
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: one or more classifications of reason of change
+      - language: de
+        text: "mindestens eine oder mehrere Klassifkationen des \xC4nderungsgrundes"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: 'Classifications of Product Change Notification reason '
+      - language: en
+        text: "Klassifizierungen des Benachrichtigungsgrundes f\xFCr Produkt\xE4nderungen"
+  id: 0173-1#02-ABI296#002
+  idShort: ReasonsOfChange
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: The list of File elements can be used to attach a set of conventional
+      "product change information" already provided by many suppliers.'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: files in common data format providing further descriptive information
+          or information in natuaral language or graphical representation
+      - language: de
+        text: "Datei(en) in g\xE4ngigen Datenformaten, die weitere beschreibende Informationen\
+          \ oder Informationen in nat\xFCrlicher Sprache oder grafischer Darstellung\
+          \ enthalten"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Additional informations
+      - language: de
+        text: Zusatzinformationen
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AdditionalInformation/List/1/0
+  idShort: AdditionalInformations
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of technical data elements describing the current state of the item
+          of change compared with other recommended items
+      - language: de
+        text: "Menge von technischen Datenelementen, die den aktuellen Status des\
+          \ \xC4nderungsgegenstands im Vergleich zu anderen empfohlenen Gegenst\xE4\
+          nden beschreiben"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Technical data current state
+      - language: en
+        text: "Technische Daten \u2013 aktueller Stand"
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_CurrentState/List/1/0
+  idShort: TechnicalData_CurrentState
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: list of records of single product change informations
+      - language: de
+        text: "Liste der Datens\xE4tze von Produkt\xE4nderungsmeldungen (PCN) "
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: records of Product Change Notification (PCN)
+      - language: de
+        text: "Datens\xE4tze der Produkt\xE4nderungsmeldungen (PCN) "
+  id: 0173-1#02-ABI294#003
+  idShort: RecordsOfPcn
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: definition of one milestone in the life-cycle of a industrial item or
+          product
+      - language: de
+        text: Definition eines Meilensteins im Lebenszyklus eines industriellen Gegenstands
+          oder Produkts
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Life-cycle milestone
+      - language: de
+        text: Meilenstein im Lebenszyklus
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/LifeCycleData/Milestone/1/0
+  idShort: LifeCycleMilestone
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: Multiple classification systems might be used.'
+  - language: en
+    text: 'Constraint: At least one item classification according VDM24903 shall be
+      given.'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of categorizations of the item of change either as a whole or affect
+          sub-item according VDMA 24903 and further norms
+      - language: de
+        text: "Kategorisierungen des \xC4nderungsgegenstands als Ganzes oder als Teilgegenstand\
+          \ gem\xE4\xDF VDMA 24903 und weiteren Normen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Item categories
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/ItemCategory/List/1/0
+  idShort: ItemCategories
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: categorization of the item of change either as a whole or affect sub-item
+          according VDMA 24903 and further norms
+      - language: de
+        text: "Beschreibung der Produktkategorie, wenn die Einheiten zu einer bestimmten\
+          \ Produktkategorien geh\xF6rt"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Item category
+      - language: de
+        text: Produktkategorie
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/ItemCategory/1/0
+  idShort: ItemCategory
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: Examples for common names for classification systems are "VDMA24903".'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: classification system used for the item categorization of the item of
+          change for rule-based processing
+      - language: de
+        text: "Klassifizierungssystem zur Einordnung des \xC4nderungsobjekts f\xFC\
+          r die regelbasierte Verarbeitung"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Version of classification system
+      - language: de
+        text: Version des Klassifikationssystems
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/ItemCategory/ItemClassificationSystem/1/0
+  idShort: ItemClassificationSystem
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: Ideally, the Property/valueId is used to reference the IRI/ IRDI
+      of the reason id given by ECLASS.'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: class of the item category of a change according VDMA24903 coded as
+          alphanumerical string
+      - language: de
+        text: "Klasse des Artikel-Typs einer \xC4nderung gem\xE4\xDF VDMA24903, kodiert\
+          \ als alphanumerische Zeichenfolge"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Item category
+      - language: de
+        text: Produktkategorie
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/ItemCategory/ItemCategory/1/0
+  idShort: ItemCategory
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: Multiple classification systems might be used.'
+  - language: en
+    text: 'Constraint: At least one item category according VDM24903 shall be given.'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: set of part numbers affected by the present product change notification,
+          if not the whole set for product family and designation
+      - language: de
+        text: "Menge der von der Produkt\xE4nderungsmitteilung betroffene Teilnummern"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Affected part numbers
+      - language: de
+        text: Betroffene Teilnummern
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AffectedPartNumber/List/1/0
+  idShort: AffectedPartNumbers
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: part numbers affected by the present product change notification
+      - language: de
+        text: "von der Produkt\xE4nderungsmitteilung betroffene Teilnummer"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Affected part number
+      - language: de
+        text: Betroffene Teilnummer
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AffectedPartNumber/1/0
+  idShort: AffectedPartNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Start of production
+      - language: de
+        text: Beginn der Herstellung
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Start of production
+      - language: de
+        text: Beginn der Herstellung
+      shortName:
+      - language: en
+        text: SOP
+      - language: de
+        text: SOP
+  id: 0173-1#07-ABT998#003
+  idShort: SOP
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Not Recommended for New Design
+      - language: de
+        text: "Nicht empfohlen f\xFCr Neukonstruktionen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Not Recommended for New Design
+      - language: de
+        text: "Nicht empfohlen f\xFCr Neukonstruktionen"
+      shortName:
+      - language: en
+        text: NRND
+      - language: de
+        text: NRND
+  id: 0173-1#07-ABT999#003
+  idShort: NRND
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Product Change Notice
+      - language: de
+        text: "Produkt\xE4nderungsmitteilung"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product Change Notice
+      - language: de
+        text: "Produkt\xE4nderungsmitteilung"
+      shortName:
+      - language: en
+        text: PCN
+      - language: de
+        text: PDN
+  id: 0173-1#07-ABU000#003
+  idShort: PCN
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Product Discontinuance Notice
+      - language: de
+        text: "Produktabk\xFCndigungsmitteilung"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product Discontinuance Notice
+      - language: de
+        text: "Produktabk\xFCndigungsmitteilung"
+      shortName:
+      - language: en
+        text: PDN
+      - language: en
+        text: PDN
+  id: 0173-1#07-ABU001#003
+  idShort: PDN
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: End Of Sale
+      - language: de
+        text: Einstellung des Vertriebs
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: End Of Sale
+      - language: de
+        text: Einstellung des Vertriebs
+      shortName:
+      - language: en
+        text: EOS
+  id: 0173-1#07-ABU002#003
+  idShort: EOS
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: End Of Production
+      - language: de
+        text: Einstellung der Herstellung
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: End Of Production
+      - language: de
+        text: Einstellung der Herstellung
+      shortName:
+      - language: en
+        text: EOP
+      - language: de
+        text: EOP
+  id: 0173-1#07-ABU003#003
+  idShort: EOP
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Last Time Delivery
+      - language: de
+        text: Letztmalige Lieferung
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Last Time Delivery
+      - language: de
+        text: Letztmalige Lieferung
+      shortName:
+      - language: en
+        text: LTD
+      - language: de
+        text: LTD
+  id: 0173-1#07-ABU004#003
+  idShort: LTD
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: End Of Service and Repair
+      - language: de
+        text: Einstellung von Service, Wartung und Reparatur
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: End Of Service and Repair
+      - language: de
+        text: Einstellung von Service, Wartung und Reparatur
+      shortName:
+      - language: en
+        text: EOSR
+      - language: de
+        text: EOSR
+  id: 0173-1#07-ABU087#003
+  idShort: EOSR
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: human readable title (summary) of information of particular changes
+          of a product change notification
+      - language: de
+        text: "Lesbarer Titel (Zusammenfassung) der Informationen zu bestimmten \xC4\
+          nderungen in einer Produkt\xE4nderungsmitteilung"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Change title
+      - language: de
+        text: "\xC4nderungstitel"
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/PcnChangeInformation/ChangeTitle/1/0
+  idShort: ChangeTitle
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: human readable body (details) of information of particular changes of
+          a product change notification
+      - language: de
+        text: "Lesbarer Text (Details) zu den Informationen \xFCber bestimmte \xC4\
+          nderungen in einer Produkt\xE4nderungsmitteilung"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Change detail
+      - language: de
+        text: "\xC4nderungsdetails"
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/PcnChangeInformation/ChangeDetail/1/0
+  idShort: ChangeDetail
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: Ideally, the Property/valueId is used to reference the IRI/ IRDI
+      of the reason id given by ECLASS.'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: definition, if the PCN record represents a product change notification
+          (PCN) or a product discontinuance notice (PDN)
+      - language: de
+        text: "Angabe, ob der PCN-Datensatz eine Produkt\xE4nderungsmitteilung (PCN)\
+          \ oder eine Produktabk\xFCndigungsmitteilung (PDN) darstellt"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PCN-Type
+      - language: de
+        text: PCN-Typ
+      valueList:
+        valueReferencePairs:
+        - value: PCN
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABU000#003
+            type: ExternalReference
+        - value: PDN
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-ABU001#003
+            type: ExternalReference
+  id: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/PcnType/1/0
+  idShort: PcnType
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: Optional, as it might not exist for long term used items.'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: by manufacturer issued unique combination of numbers and letters used
+          to identify the device for ordering
+      - language: de
+        text: "vom Hersteller vergebene eindeutige Zahlen- und Buchstabenkombination,\
+          \ mit der das Ger\xE4t f\xFCr die Bestellung identifiziert wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturers order code
+      - language: de
+        text: Bestellcode des Herstellers
+  id: 0173-1#02-AAO227#004
+  idShort: OrderCodeOfManufacturer
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta_02036
+    version: '1'
+  id: https://admin-shell.io/idta/SubmodelTemplate/productchangenotifications/1/0
+  idShort: ProductChangeNotifications
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: 0173-1#01-AHE582#003
+    type: ExternalReference
+  submodelElements:
+  - description:
+    - language: en
+      text: 'Note: Industrial users will subscribe to this event by different implementation
+        technologies.'
+    direction: input
+    idShort: PcnEventsOutgoing
+    modelType: BasicEventElement
+    observed:
+      keys:
+      - type: Submodel
+        value: www.example.com/ids/sm/3212_3160_4022_4516
+      type: ModelReference
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/EventsOutgoing/1/0
+      type: ExternalReference
+    state: 'off'
+  - description:
+    - language: en
+      text: 'Note: Newer records shall be added by adding a new highest index to the
+        list.'
+    idShort: Records
+    modelType: SubmodelElementList
+    orderRelevant: true
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI294#003
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI294#003/0173-1#01-AHE583#003
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - idShort: Record__0000__
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI294#003/0173-1#01-AHE583#003
+        type: ExternalReference
+      value:
+      - idShort: Manufacturer
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI295#003/0173-1#01-AHE584#003
+          type: ExternalReference
+        value:
+        - idShort: ManufacturerName
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO677#004
+            type: ExternalReference
+          value:
+          - language: en
+            text: Example company and sons
+        - description:
+          - language: en
+            text: 'Note: This set of information is defined by SMT drop-in "Contact
+              Information" in (current) version 1.0, given by the SMT for Contact
+              and Address Information V1.0. The ECLASS IRDI reserved for the SMC was
+              added as supplementalSemanticId. '
+          - language: en
+            text: 'Note: Use this set of information, until version 1.1 of the SMT
+              drop-in "Contact Information" is published.'
+          - language: en
+            text: 'Note: The idShort shall go without the index "__0__".'
+          idShort: PhysicalAddress__0__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/smt-dropin/smt-dropin-use/1/0
+            type: ExternalReference
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABG791#003/0173-1#01-ADR442#008
+            type: ExternalReference
+        - description:
+          - language: en
+            text: 'Note: this set of information is defined by SMT drop-in "Contact
+              Information" in upcoming version 1.1, given by the SMT for Contact and
+              Address Information V1.1. The ECLASS IRDI reserved for the SMC was added
+              as supplementalSemanticId. '
+          - language: en
+            text: 'Note: Use this set of information, if version 1.1 of the SMT drop-in
+              "Contact Information" is published.'
+          - language: en
+            text: 'Note: The idShort shall go without the index "__1__".'
+          idShort: PhysicalAddress__1__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///61360_7#AAS034
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/smt-dropin/smt-dropin-use/1/0
+            type: ExternalReference
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABG791#003/0173-1#01-ADR442#008
+            type: ExternalReference
+      - idShort: ManufacturerChangeID
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABG772#002
+          type: ExternalReference
+        value: CN123456
+        valueType: xs:string
+      - description:
+        - language: en
+          text: 'Note: Following the VDMA 24903, this mandatory global flag distincts
+            between a PCN and PDN. Use either value PCN or PDN with valueId 0173-1#07-ABU000#003
+            (PCN) or 0173-1#07-ABU001#003 (PDN).'
+        - language: en
+          text: 'Note: According this global flag, the PCN milestone (173-1#07-ABU000#003)
+            communicates the effective date of the PCN and the EOP milestone (EOP
+            milestone (0173-1#07-ABU003#003) communicates the end of production date
+            for the PDN in the life-cycle data.'
+        idShort: PcnType
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/PcnType/1/0
+          type: ExternalReference
+        value: PCN
+        valueId:
+          keys:
+          - type: Submodel
+            value: 0173-1#07-ABU000#003
+          type: ModelReference
+        valueType: xs:string
+      - idShort: LifeCycleData
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/LifeCycleData/List/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/LifeCycleData/Milestone/1/0
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - idShort: Milestone__00__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/LifeCycleData/Milestone/1/0
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: 'Note: defined point in time with a specific meaning for life-cycle
+                management (IEC 62890:2020).'
+            - language: en
+              text: 'Note: Set value and valueId with one of these: SOP (0173-1#07-ABT998#003),  NRND
+                (0173-1#07-ABT999#003),  PCN (0173-1#07-ABU000#003),  EOS (0173-1#07-ABU002#003),  EOP
+                (0173-1#07-ABU003#003),  LTD (0173-1#07-ABU004#003),  EOSR (0173-1#07-ABU087#003)'
+            - language: en
+              text: 'Note: The PDN milestone is not to be used for this classification.
+                Instead, the global flag PcnType is set with value=PCN and valueId=0173-1#07-ABU000#003.'
+            idShort: MilestoneClassification
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG773#002
+              type: ExternalReference
+            value: EOS
+            valueId:
+              keys:
+              - type: Submodel
+                value: 0173-1#07-ABU002#003
+              type: ModelReference
+            valueType: xs:string
+          - description:
+            - language: en
+              text: 'Note: Date is in UTC (coordinated universal time). Typically,
+                time is given, as well.'
+            idShort: DateOfValidity
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABF815#002
+              type: ExternalReference
+            value: '2022-08-01T00:00:00Z'
+            valueType: xs:dateTime
+      - description:
+        - language: en
+          text: 'Note: Multiple classification systems might be used.'
+        - language: en
+          text: 'Constraint: At least one reason according VDM24903 shall be given.'
+        idShort: ReasonsOfChange
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI296#002
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI296#002/0173-1#01-AHE585#002
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - idShort: ReasonOfChange__00__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI296#002/0173-1#01-AHE585#002
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: 'Note: Examples for common names for classification systems are
+                "VDMA24903" or "ECLASS".'
+            idShort: ReasonClassificationSystem
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABF813#002
+              type: ExternalReference
+            value: VDMA24903
+            valueType: xs:string
+          - description:
+            - language: en
+              text: 'Common version identifier of the used classification system,
+                in order to distinguish different version of the property dictionary. '
+            - language: en
+              text: 'Note: Casing is to be ignored.'
+            - language: en
+              text: 'Note: 4 digit year of publication date of classifcation standard
+                can serve as version.'
+            idShort: VersionOfClassificationSystem
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAR710#002
+              type: ExternalReference
+            value: '2017'
+            valueType: xs:string
+          - description:
+            - language: en
+              text: 'Note: Ideally, the Property/valueId is used to reference the
+                IRI/ IRDI of the reason id given by ECLASS.'
+            idShort: ReasonId
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG774#002
+              type: ExternalReference
+            value: RAWM
+            valueType: xs:string
+      - description:
+        - language: en
+          text: 'Note: Multiple classification systems might be used.'
+        - language: en
+          text: 'Constraint: At least one item category according VDM24903 shall be
+            given.'
+        idShort: ItemCategories
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/ItemCategory/List/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/ItemCategory/1/0
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - idShort: ItemCategory__00__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/ItemCategory/1/0
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: 'Note: Examples for common names for classification systems are
+                "VDMA24903".'
+            idShort: ItemClassificationSystem
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/ItemCategory/ItemClassificationSystem/1/0
+              type: ExternalReference
+            value: VDMA24903
+            valueType: xs:string
+          - description:
+            - language: en
+              text: 'Common version identifier of the used classification system,
+                in order to distinguish different version of the property dictionary. '
+            - language: en
+              text: 'Note: Casing is to be ignored.'
+            - language: en
+              text: 'Note: 4 digit year of publication data of classifcation standard
+                can serve as version.'
+            idShort: VersionOfClassificationSystem
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAR710#002
+              type: ExternalReference
+            value: '2017'
+            valueType: xs:string
+          - description:
+            - language: en
+              text: 'Note: Ideally, the Property/valueId is used to reference the
+                IRI/ IRDI of the reason id given by ECLASS.'
+            idShort: ItemCategory
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/ItemCategory/ItemCategory/1/0
+              type: ExternalReference
+            value: ELME
+            valueType: xs:string
+      - description:
+        - language: en
+          text: 'Constraint: Affected part numbers shall only be listed, if not the
+            full range of part numbers produced for this item (product family and
+            designation) is affected.'
+        - language: en
+          text: 'Note: Multiple single part numbers with wildcards or ranges of part
+            numbers are listed.'
+        idShort: AffectedPartNumbers
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AffectedPartNumber/List/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AffectedPartNumber/1/0
+          type: ExternalReference
+        typeValueListElement: Property
+        value:
+        - description:
+          - language: en
+            text: 'Note: This Property codes only part number ("12345"), a set of
+              part numbers ("12345;23456;34567"), a range of part numbers("10000-19999").
+              For each of these, wildcards like asterix ("1*8", all numbers starting
+              with ''1'' and ending with ''8'') or question mark ("1?3?8", all 5 digit
+              numbers starting with ''1'' and ending with ''8'' and middle as ''5'')
+              are allowed.'
+          idShort: AffectedPartNumber__00__
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AffectedPartNumber/1/0
+            type: ExternalReference
+          valueType: xs:string
+        valueTypeListElement: xs:string
+      - description:
+        - language: en
+          text: 'Note: May be substituted by PcnChangeInformation'
+        idShort: PcnReasonComment
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABF814#002
+          type: ExternalReference
+        value:
+        - language: en
+          text: End of sales and substitution with superior product with IO Link.
+      - idShort: PcnChangeInformation
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/PcnChangeInformation/1/0
+          type: ExternalReference
+        value:
+        - idShort: ChangeTitle
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/PcnChangeInformation/ChangeTitle/1/0
+            type: ExternalReference
+          value:
+          - language: en
+            text: Change of product dimensions because of RoHS
+        - idShort: ChangeDetail
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/PcnChangeInformation/ChangeDetail/1/0
+            type: ExternalReference
+          value:
+          - language: en
+            text: 'Because of this and that and that the following features changed:
+              A, B, C..'
+      - description:
+        - language: en
+          text: 'Note: Suppliers are encouraged to add the conventional "product change
+            information" documents and further details, e.g. photo-based or geometric
+            change information to the PCN record.'
+        idShort: AdditionalInformation
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AdditionalInformation/List/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AdditionalInformation/AdditionalInformation/1/0
+          type: ExternalReference
+        typeValueListElement: File
+        value:
+        - description:
+          - language: en
+            text: 'Note: This File element can be used to attach the conventional
+              "product change information" already provided by many suppliers or e.g.
+              some detail geometry information.'
+          idShort: AdditionalInformation__00__
+          modelType: File
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/AdditionalInformation/AdditionalInformation/1/0
+            type: ExternalReference
+      - description:
+        - language: en
+          text: 'Note: Date is in UTC (coordinated universal time). Typically, time
+            is given, as well.'
+        idShort: DateOfRecord
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABF816#003
+          type: ExternalReference
+        value: '2022-07-26T18:27:00Z'
+        valueType: xs:dateTime
+      - idShort: ItemOfChange
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI297#003/0173-1#01-AHE586#003
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: 'Note: mandatory property according to EU Machine Directive 2006/42/EC.'
+          idShort: ManufacturerProductFamily
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAU731#003
+            type: ExternalReference
+          value:
+          - language: en
+            text: Pressure sensor
+        - description:
+          - language: en
+            text: 'Note: mandatory property according to EU Machine Directive 2006/42/EC.'
+          idShort: ManufacturerProductDesignation
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAW338#002
+            type: ExternalReference
+          value:
+          - language: en
+            text: SDE3-D10Z-B-HQ4-2N-M8
+        - description:
+          - language: en
+            text: 'Note: Optional, as it might not exist for long term used items.'
+          idShort: OrderCodeOfManufacturer
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO227#004
+            type: ExternalReference
+          value:
+          - language: en
+            text: FMABC1234
+        - description:
+          - language: en
+            text: 'Note: This can be used to easily retrieve further information on
+              the described item, such as full technical data, documentation, MCAD
+              or ECAD models.'
+          idShort: ManufacturerAssetID
+          modelType: ReferenceElement
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABG775#002
+            type: ExternalReference
+        - description:
+          - language: en
+            text: 'Note: It is encouraged to provide the actual product classficiation,
+              e.g. by ECLASS, in order to ease the identification of relevant items
+              by the industrial user.'
+          idShort: ProductClassifications
+          modelType: SubmodelElementList
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI298#002
+            type: ExternalReference
+          semanticIdListElement:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI298#002/0173-1#01-AHE587#002
+            type: ExternalReference
+          typeValueListElement: SubmodelElementCollection
+          value:
+          - idShort: ProductClassification__00__
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToMany
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI298#002/0173-1#01-AHE587#002
+              type: ExternalReference
+            value:
+            - idShort: ClassificationSystem
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-AAR709#002
+                type: ExternalReference
+              value: ECLASS
+              valueType: xs:string
+            - description:
+              - language: en
+                text: 'Common version identifier of the used classification system,
+                  in order to distinguish different version of the property dictionary. '
+              - language: en
+                text: 'Note: Casing is to be ignored.'
+              - language: en
+                text: 'Note: the SMT "Technical Data" refers to this as: [IRI] https://admin-shell.io/ZVEI/TechnicalData/ClassificationSystemVersion/1/1'
+              idShort: VersionOfClassificationSystem
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-AAR710#002
+                type: ExternalReference
+              value: 14.0 (BASIC)
+              valueType: xs:string
+            - description:
+              - language: en
+                text: 'Note: Ideally, the Property/valueId is used to reference the
+                  IRI/ IRDI of the product class.'
+              - language: en
+                text: 'Note: the SMT "Technical Data" refers to this as: [IRI] https://admin-shell.io/ZVEI/TechnicalData/ProductClassId/1/1'
+              idShort: ProductClassId
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-ABG776#002
+                type: ExternalReference
+              value: 27-27-49-01
+              valueType: xs:string
+        - idShort: HardwareVersion
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAN270#003
+            type: ExternalReference
+          value: '1.1'
+          valueType: xs:string
+        - description:
+          - language: en
+            text: 'Note: This is an indicative figure; the manufacturer/ supplier
+              may use a heuristical model to distribute available stock to a forecasted
+              number of industrial users. Useful for industrial users to assess individual
+              need of products against assumed availability.'
+          idShort: RemainingAmountAvailable
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-BAF551#004
+            type: ExternalReference
+          value: '4500'
+          valueType: xs:positiveInteger
+        - idShort: TechnicalData_Changes
+          modelType: SubmodelElementList
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_Changes/List/1/0
+            type: ExternalReference
+          semanticIdListElement:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_Changes/Change/1/0
+            type: ExternalReference
+          typeValueListElement: SubmodelElementCollection
+          value:
+          - description:
+            - language: en
+              text: 'Note: This SMC can be added to annotate changes in DataElements
+                of existing Submodels (e.g. for technical data) and to provide more
+                specific information to reason and items of a VDMA 24903 change.'
+            idShort: SingleChange__00__
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToMany
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_Changes/Change/1/0
+              type: ExternalReference
+            value:
+            - description:
+              - language: en
+                text: 'Note: An arbitrary Property, MLP, Range-element can be placed
+                  in this structure with arbitrary semanticId. It is marked by the
+                  supplementalSemanticId for ''new value''.'
+              idShort: Arbitrary
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SMT/General/Arbitrary
+                type: ExternalReference
+              supplementalSemanticIds:
+              - keys:
+                - type: GlobalReference
+                  value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_Changes/NewValue/1/0
+                type: ExternalReference
+              value: 100 [mA]
+              valueType: xs:string
+            - description:
+              - language: en
+                text: 'Note: The set of technical data in the definition refers to
+                  the Submodel for technical data in the AAS.'
+              idShort: OriginOfChange
+              modelType: ReferenceElement
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: ConceptDescription
+                  value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_Changes/OriginOfChange/1/0
+                type: ModelReference
+              value:
+                keys:
+                - type: Submodel
+                  value: https://example.com/sm/12345/
+                - type: SubmodelElementCollection
+                  value: TechnicalProperties
+                - type: Property
+                  value: MaxOutputCurrent
+                type: ModelReference
+            - description:
+              - language: en
+                text: 'Note: Ideally, the Property/valueId is used to reference the
+                  IRI/ IRDI of the reason id given by ECLASS.'
+              idShort: ReasonId
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-ABG774#002
+                type: ExternalReference
+              value: RAWM
+              valueType: xs:string
+        - description:
+          - language: en
+            text: 'Note: For the recommended items, the technical data elements are
+              individually grouped in fit, form, function, other. As different alternatives
+              might engange different groupings, the respective technical data elements
+              of the item of change are not grouped, at all.'
+          - language: en
+            text: 'Note: If possible, technical data elements in the recommended items
+              should find its counterparts here (that is: DataElement with identical
+              semanticId).'
+          idShort: TechnicalData_CurrentState
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: ConceptDescription
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/TechnicalData_CurrentState/List/1/0
+            type: ModelReference
+          value:
+          - description:
+            - language: en
+              text: 'Note: Each DataElement represents a change of a technical data
+                element. DataElements such as Property, MultiLanguageProperty and
+                Range are applicable. To bring about the information, both idShort
+                and semanticId can be set to the resepctive {arbitrary} attribute
+                of the corresponding  technical data element.'
+            idShort: Arbitrary
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToMany
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SMT/General/Arbitrary
+              type: ExternalReference
+            valueType: xs:string
+      - description:
+        - language: en
+          text: 'Note: The supplier is encoraged to provide recommended items.'
+        idShort: RecommendedItems
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/RecommendedItem/List/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/RecommendedItem/1/0
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - idShort: RecommendedItem__00__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/VDMA/Fluidics/ProductChangeNotification/RecommendedItem/1/0
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: 'Note: mandatory property according to EU Machine Directive 2006/42/EC.'
+            idShort: ManufacturerProductFamily
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAU731#003
+              type: ExternalReference
+            value:
+            - language: en
+              text: Pressure sensor
+          - description:
+            - language: en
+              text: 'Note: mandatory property according to EU Machine Directive 2006/42/EC.'
+            idShort: ManufacturerProductDesignation
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAW338#002
+              type: ExternalReference
+            value:
+            - language: en
+              text: SDE3-D10Z-B-HQ4-2N-M8
+          - description:
+            - language: en
+              text: 'Note: Mandatory, as required to order.'
+            idShort: OrderCodeOfManufacturer
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO227#004
+              type: ExternalReference
+            value:
+            - language: en
+              text: FMABC1234
+          - idShort: ProductClassifications
+            modelType: SubmodelElementList
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI298#002
+              type: ExternalReference
+            semanticIdListElement:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI298#002/0173-1#01-AHE587#002
+              type: ExternalReference
+            typeValueListElement: SubmodelElementCollection
+            value:
+            - idShort: ProductClassification__00__
+              modelType: SubmodelElementCollection
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: ZeroToMany
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-ABI298#002/0173-1#01-AHE587#002
+                type: ExternalReference
+              value:
+              - idShort: ClassificationSystem
+                modelType: Property
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: 0173-1#02-AAR709#002
+                  type: ExternalReference
+                value: ECLASS
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: 'Common version identifier of the used classification system,
+                    in order to distinguish different version of the property dictionary. '
+                - language: en
+                  text: 'Note: Casing is to be ignored.'
+                - language: en
+                  text: 'Note: the SMT "Technical Data" refers to this as: [IRI] https://admin-shell.io/ZVEI/TechnicalData/ClassificationSystemVersion/1/1'
+                idShort: VersionOfClassificationSystem
+                modelType: Property
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: 0173-1#02-AAR710#002
+                  type: ExternalReference
+                value: 14.0 (BASIC)
+                valueType: xs:string
+              - description:
+                - language: en
+                  text: 'Note: Ideally, the Property/valueId is used to reference
+                    the IRI/ IRDI of the product class.'
+                - language: en
+                  text: 'Note: the SMT "Technical Data" refers to this as: [IRI] https://admin-shell.io/ZVEI/TechnicalData/ProductClassId/1/1'
+                idShort: ProductClassId
+                modelType: Property
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: 0173-1#02-ABG776#002
+                  type: ExternalReference
+                value: 27-27-49-01
+                valueType: xs:string
+          - description:
+            - language: en
+              text: 'Note: it is recommended that the selected property types for
+                the recommended items are matching to the provided properties if the
+                item of change to allow a one-by-one comparison of items.'
+            - language: en
+              text: 'Note: the manufacturers are recommended to select only those
+                property types, which support a meaningful comparison of the recommendation
+                with the item of change. To many property types are considered to
+                increase the signal/ noise ratio of information.'
+            idShort: TechnicalData_Fit
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI299#003/0173-1#01-AHE588#003
+              type: ExternalReference
+            value:
+            - description:
+              - language: en
+                text: 'Note: It is the suppliers role to assess the provided technical
+                  data elements of the recommended item with respect to the actual
+                  item of change. A percentage is given between 0% (totally not suitable
+                  at all) and 100% (equal performance to the actual item of change).'
+              idShort: TargetEstimate
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-ABG777#003
+                type: ExternalReference
+              value: '0.7'
+              valueType: xs:float
+            - description:
+              - language: en
+                text: Arbitrary Property, MLP or Range elements with specific semanticIds
+                  might be added.
+              idShort: Arbitrary
+              modelType: Property
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SMT/General/Arbitrary
+                type: ExternalReference
+              valueType: xs:string
+          - description:
+            - language: en
+              text: 'Note: it is recommended that the selected property types for
+                the recommended items are matching to the provided properties if the
+                item of change to allow a one-by-one comparison of items.'
+            - language: en
+              text: 'Note: the manufacturers are recommended to select only those
+                property types, which support a meaningful comparison of the recommendation
+                with the item of change. To many property types are considered to
+                increase the signal/ noise ratio of information.'
+            idShort: TechnicalData_Form
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI300#003/0173-1#01-AHE589#003
+              type: ExternalReference
+            value:
+            - description:
+              - language: en
+                text: 'Note: It is the suppliers role to assess the provided technical
+                  data elements of the recommended item with respect to the actual
+                  item of change. A percentage is given between 0% (totally not suitable
+                  at all) and 100% (equal performance to the actual item of change).'
+              idShort: TargetEstimate
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-ABG777#003
+                type: ExternalReference
+              value: '0.4'
+              valueType: xs:float
+            - description:
+              - language: en
+                text: Arbitrary Property, MLP or Range elements with specific semanticIds
+                  might be added.
+              idShort: Arbitrary
+              modelType: Property
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SMT/General/Arbitrary
+                type: ExternalReference
+              valueType: xs:string
+          - description:
+            - language: en
+              text: 'Note: it is recommended that the selected property types for
+                the recommended items are matching to the provided properties if the
+                item of change to allow a one-by-one comparison of items.'
+            - language: en
+              text: 'Note: the manufacturers are recommended to select only those
+                property types, which support a meaningful comparison of the recommendation
+                with the item of change. To many property types are considered to
+                increase the signal/ noise ratio of information.'
+            idShort: TechnicalData_Function
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI301#003/0173-1#01-AHE590#003
+              type: ExternalReference
+            value:
+            - description:
+              - language: en
+                text: 'Note: It is the suppliers role to assess the provided technical
+                  data elements of the recommended item with respect to the actual
+                  item of change. A percentage is given between 0% (totally not suitable
+                  at all) and 100% (equal performance to the actual item of change).'
+              idShort: TargetEstimate
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-ABG777#003
+                type: ExternalReference
+              value: '0.87'
+              valueType: xs:float
+            - description:
+              - language: en
+                text: Arbitrary Property, MLP or Range elements with specific semanticIds
+                  might be added.
+              idShort: Arbitrary
+              modelType: Property
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SMT/General/Arbitrary
+                type: ExternalReference
+              valueType: xs:string
+          - description:
+            - language: en
+              text: 'Note: the manufacturers are recommended to select only those
+                property types, which support a meaningful comparison of the recommendation
+                with the item of change. To many property types are considered to
+                increase the signal/ noise ratio of information.'
+            - language: en
+              text: 'Note: the SMC TechnicalData_Other is supposed to comprise meaningful
+                property instances, which do not fit into the categorries fit, form,
+                function.'
+            idShort: TechnicalData_Other
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI302#003/0173-1#01-AHE591#003
+              type: ExternalReference
+            value:
+            - description:
+              - language: en
+                text: 'Note: It is the suppliers role to assess the provided technical
+                  data elements of the recommended item with respect to the actual
+                  item of change. A percentage is given between 0% (totally not suitable
+                  at all) and 100% (equal performance to the actual item of change).'
+              idShort: TargetEstimate
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: ZeroToOne
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-ABG777#003
+                type: ExternalReference
+              value: '0.95'
+              valueType: xs:float
+            - description:
+              - language: en
+                text: Arbitrary Property, MLP or Range elements with specific semanticIds
+                  might be added.
+              idShort: Arbitrary
+              modelType: Property
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SMT/General/Arbitrary
+                type: ExternalReference
+              valueType: xs:string
+          - description:
+            - language: en
+              text: 'Note: see https://en.wikipedia.org/wiki/Incoterms'
+            idShort: IncotermCode
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO280#004
+              type: ExternalReference
+            value: DAT
+            valueType: xs:string
+          - idShort: DeliveryTimeClassOtherRegion
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG779#003
+              type: ExternalReference
+            value: '5'
+            valueType: xs:int
+          - idShort: DeliveryTimeClassSameRegion
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG778#003
+              type: ExternalReference
+            value: '2'
+            valueType: xs:int
+          - idShort: ConformityDeclarations
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABI303#003/0173-1#01-AHE592#003
+              type: ExternalReference
+            value:
+            - description:
+              - language: en
+                text: Arbitrary SubmodelElements with specific semanticIds might be
+                  added.
+              idShort: Arbitrary
+              modelType: Property
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SMT/General/Arbitrary
+                type: ExternalReference
+              valueType: xs:string

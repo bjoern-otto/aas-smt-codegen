@@ -1,0 +1,1806 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Instance
+    globalAssetId: https://admin-shell.io/idta/asset/AIDataset/1/0
+  id: https://admin-shell.io/idta/aas/AIDataset/1/0
+  idShort: AIDatasetAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/AIDataset/1/0
+    type: ModelReference
+conceptDescriptions:
+- description:
+  - language: de
+    text: URI des Produkts
+  - language: en
+    text: URI of the product
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: URI of the product
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: URIOfTheProduct
+  id: '0112/2///61987#ABN590#002 '
+  idShort: URIOfTheProduct
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Version
+  - language: en
+    text: Version
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Version
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Version
+  id: 0173-1#02-AAS354#002
+  idShort: Version
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Refernce to the Contact Information IDTA Submodel to describe the responsible
+      person for the Submodel
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Refernce to the Contact Information IDTA Submodel to describe the responsible
+          person for the Submodel
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ContactInformation
+  id: https://admin-shell.io/idta/AIDataset/ContactInformation/1/0
+  idShort: ContactInformation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Path to the dataset (e.g. local path, serverpath,...)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Path to the dataset (e.g. local path, serverpath,...)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Storage
+  id: https://admin-shell.io/idta/AIDataset/Storage/1/0
+  idShort: Storage
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Additional Information typical for labeled Datasets.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Additional Information typical for labeled Datasets.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Labeled
+  id: https://admin-shell.io/idta/AIDataset/labeled/1/0
+  idShort: Labeled
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about labeled data for classification.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about labeled data for classification.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ClassificationExample1
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/1/0
+  idShort: ClassificationExample1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Number of the different labels in the dataset.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Number of the different labels in the dataset.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NumberLables
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/NumberLabels/1/0
+  idShort: NumberLables
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: possibility to define every lable as a property and the number of samples.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: possibility to define every lable as a property and the number of samples.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Labels
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/Labels/1/0
+  idShort: Labels
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: ExampleCollection for ClassName and Number of class samples
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ExampleCollection for ClassName and Number of class samples
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleLabel1
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/Labels/Label/1/0
+  idShort: ExampleLabel1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Name of the Class
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Name of the Class
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ClassName
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/Labels/Label/ClassName!/0
+  idShort: ClassName
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Number of the label in the dataset
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Number of the label in the dataset
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NumberOfSamples
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/Labels/Label/NumberOfSamples/1/0
+  idShort: NumberOfSamples
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Balance between classes
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Balance between classes
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Balance
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/Balance/1/0
+  idShort: Balance
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Annotationfile of the dataset (e.g. CSV,JSON,...)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Annotationfile of the dataset (e.g. CSV,JSON,...)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AnnotationFile
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/AnnotationFile/1/0
+  idShort: AnnotationFile
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Collection to describe annotations and additional information for every
+      single file in the dataset
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection to describe annotations and additional information for every
+          single file in the dataset
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SingleFiles
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/1/0
+  idShort: SingleFiles
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Example for a SingleFile
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Example for a SingleFile
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleSingleFile1
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/1/0
+  idShort: ExampleSingleFile1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Name of the file
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Name of the file
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Name
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/Name/1/0
+  idShort: Name
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Collection with the labels existing in this file.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection with the labels existing in this file.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Labels
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/Labels/1/0
+  idShort: Labels
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Number of labels in this file
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Number of labels in this file
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NumberLabels
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/Labels/NumberLabels/1/0
+  idShort: NumberLabels
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: ExampleLabel, this property should be existing for every label with the
+      labelname as value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ExampleLabel, this property should be existing for every label with
+          the labelname as value
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Label1
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/Labels/Label/1/0
+  idShort: Label1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Path to the single file
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Path to the single file
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SingleFilePath
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/SingleFilePath/1/0
+  idShort: SingleFilePath
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: AnnotationFile with labelinginformation about the file
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: AnnotationFile with labelinginformation about the file
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AnnotationFile
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/AnnotationFile/1/0
+  idShort: AnnotationFile
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Collection to add addtional information about the file (e.g. speakerinformation
+      for audiodata)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection to add addtional information about the file (e.g. speakerinformation
+          for audiodata)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SingleFileDetails
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/SingleFileDetails/1/0
+  idShort: SingleFileDetails
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is an exampleproperty for addional information
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is an exampleproperty for addional information
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleSingleFileDetail1
+  id: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/SingleFileDetails/SingleFileDetail/1/0
+  idShort: ExampleSingleFileDetail1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about labled data for regression.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about labled data for regression.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RegressionExample1
+  id: https://admin-shell.io/idta/AIDataset/labeled/Regression/1/0
+  idShort: RegressionExample1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property describes the meaning of the label
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property describes the meaning of the label
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: labeledescription
+  id: https://admin-shell.io/id/idta/AIDataset/labeled/Regression/labeledescription
+  idShort: labeledescription
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The annotationfile of the labeled data.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The annotationfile of the labeled data.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AnnotationFile
+  id: https://admin-shell.io/id/idta/AIDataset/labeled/Regression/AnnotationFile
+  idShort: AnnotationFile
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC is used to document the labeled dataset by every file for regression.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC is used to document the labeled dataset by every file for regression.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SingleFiles
+  id: https://admin-shell.io/id/idta/AIDataset/labeled/Regression/SingleFiles
+  idShort: SingleFiles
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is an examplecollection for a single annotation.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is an examplecollection for a single annotation.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleAnnotation
+  id: https://admin-shell.io/id/idta/AIDataset/labeled/Regression/SingleFiles/Annotation
+  idShort: ExampleAnnotation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The single annotationfile can be stored here as a file.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The single annotationfile can be stored here as a file.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AnnotationFile1
+  id: https://admin-shell.io/id/idta/AIDataset/labeled/Regression/SingleFiles/Annotation/AnnotationFile
+  idShort: AnnotationFile1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC can be used to document specific details for your data if you need
+      it.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC can be used to document specific details for your data if you
+          need it.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SingleFileDetails
+  id: https://admin-shell.io/id/idta/AIDataset/labeled/Regression/SingleFiles/Annotation/SongleFileDetails
+  idShort: SingleFileDetails
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is a porperty for a specific metainforamtion for single regressionfiles.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is a porperty for a specific metainforamtion for single regressionfiles.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleDetails1
+  id: https://admin-shell.io/id/idta/AIDataset/labeled/Regression/SingleFiles/Annotation/SingleFileDetails/Detail
+  idShort: ExampleDetails1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about the number of samples in the dataset.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about the number of samples in the dataset.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SizeInformation
+  id: https://admin-shell.io/idta/AIDataset/SizeInformation/1/0
+  idShort: SizeInformation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Number of all samples in the dataset.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Number of all samples in the dataset.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CompleteSize
+  id: https://admin-shell.io/idta/AIDataset//SizeInformation/CompleteSize/1/0
+  idShort: CompleteSize
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The number of the training data, if the dataset is split.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The number of the training data, if the dataset is split.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TrainSize
+  id: https://admin-shell.io/idta/AIDataset/SizeInformation/TrainSize/1/0
+  idShort: TrainSize
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The number of the validation data, if the dataset is split.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The number of the validation data, if the dataset is split.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ValSize
+  id: https://admin-shell.io/idta/AIDataset/SizeInformationValSize/1/0
+  idShort: ValSize
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The number of the test data, if the dataset is split.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The number of the test data, if the dataset is split.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TestSize
+  id: https://admin-shell.io/idta/AIDataset/SizeInformation/TestSize/1/0
+  idShort: TestSize
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Splitratio between the sets, notate as value1:value2:value3 if all three
+      exist, else value1:value2
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Splitratio between the sets, notate as value1:value2:value3 if all three
+          exist, else value1:value2
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SplitRatio
+  id: https://admin-shell.io/idta/AIDataset/SizeInformation/SplitRatio/1/0
+  idShort: SplitRatio
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Metadatainformation about the Dataset.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Metadatainformation about the Dataset.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MetaData
+  id: https://admin-shell.io/idta/AIDataset/MetaData/1/0
+  idShort: MetaData
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Datatype of the samples (e.g. .WAV, .JPEG, ... )
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Datatype of the samples (e.g. .WAV, .JPEG, ... )
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DataType
+  id: https://admin-shell.io/idta/AIDataset/MetaData/FileType/1/0
+  idShort: FileType
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: AdditionalInformation-collection if needed.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: AdditionalInformation-collection if needed.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AdditionalInformation
+  id: https://admin-shell.io/idta/AIDataset/MetaData/AdditionalInformation/1/0
+  idShort: AdditionalInformation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Placeholder example for a additional infoproperty
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Placeholder example for a additional infoproperty
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleInfo1
+  id: https://admin-shell.io/idta/AIDataset/MetaData/AdditionalInformation/Info/1/0
+  idShort: ExampleInfo1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about different metrics of the dataset.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about different metrics of the dataset.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Metrics
+  id: https://admin-shell.io/idta/AIDataset/Metrics/1/0
+  idShort: Metrics
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: metric of the dataset
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is an example metricproperty.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleMetric1
+      shortName:
+      - language: en
+        text: ExampleMetric
+  id: https://admin-shell.io/idta/AIDataset/MetaData/Metrics/Metric/1/0
+  idShort: ExampleMetric
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Boundaryconditions in which the dataset was created.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Boundaryconditions in which the dataset was created.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: BoundaryConditions
+  id: https://admin-shell.io/idta/AIDataset/BoundaryConditions/1/0
+  idShort: BoundaryConditions
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about the Datacollector (e.g. a sensor).
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about the Datacollector (e.g. a sensor).
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DataCollectors
+  id: https://admin-shell.io/idta/AIDataset/BoundaryConditions/DataCollectors/1/0
+  idShort: DataCollectors
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Description of the collector.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Description of the collector.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Collector
+  id: https://admin-shell.io/idta/AIDataset/BoundaryConditions/DataCollectors/CollectorDescription/1/0
+  idShort: Collector
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Conditions about the enviroment the dataset was created.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Conditions about the enviroment the dataset was created.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: EnviromentConditions
+  id: https://admin-shell.io/idta/AIDataset/BoundaryConditions/EnviromentConditions/1/0
+  idShort: EnviromentConditions
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Condiiton about the enviroment.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Condiiton about the enviroment.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleCondition1
+  id: https://admin-shell.io/idta/AIDataset/BoundaryConditions/EnviromentConditions/Condition/1/0
+  idShort: ExampleCondition1
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property contains information, if the dataset is synthetic, real or
+      mixed.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property contains information, if the dataset is synthetic, real
+          or mixed.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SyntheticData
+  id: https://admin-shell.io/idta/AIDataset/BoundaryConditions/SyntheticData/1/0
+  idShort: SyntheticData
+  modelType: ConceptDescription
+submodels:
+- description:
+  - language: en
+    text: 'Categories and Information of the aidataset@en '
+  id: https://admin-shell.io/idta/SubmodelTemplate/AIDataset/1/0
+  idShort: AIDataset
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: https://admin-shell.io/idta/SubmodelTemplate/AIDataset/1/0
+    type: ExternalReference
+  submodelElements:
+  - category: PARAMETER
+    description:
+    - language: de
+      text: eindeutige globale Identifizierung der Produktinstanz unter Verwendung
+        eines universellen Ressourcenbezeichners (URI)
+    - language: en
+      text: unique global identification of the product instance using an universal
+        resource identifier (URI)
+    idShort: URIOfTheProduct
+    modelType: Property
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: '0112/2///61987#ABN590#002 '
+      type: ExternalReference
+    valueType: xs:string
+  - category: PARAMETER
+    description:
+    - language: de
+      text: Version des Datensatzes
+    - language: en
+      text: Version of the dataset
+    idShort: Version
+    modelType: Property
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-AAS354#002
+      type: ExternalReference
+    valueType: xs:string
+  - category: PARAMETER
+    description:
+    - language: en
+      text: Refernce to the Contact Information IDTA Submodel to describe the responsible
+        person for the Submodel
+    idShort: ContactInformation
+    modelType: ReferenceElement
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDataset/ContactInformation/1/0
+      type: ExternalReference
+  - category: PARAMETER
+    description:
+    - language: en
+      text: Path to the dataset (e.g. local path, serverpath,...)
+    idShort: Storage
+    modelType: Property
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDataset/Storage/1/0
+      type: ExternalReference
+    valueType: xs:string
+  - description:
+    - language: en
+      text: Additional Information typical for labeled datasets
+    idShort: Labeled
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDataset/labeled/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: Information about labeled data for classification
+      idShort: Classification
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/Labeled/Classification/1/0
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Number of the different labels in the dataset
+        idShort: NumberLables
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/labeled/Classification/NumberLabels/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Every label as a property and the number of samples
+        idShort: Labels
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/labeled/Classification/Labels/1/0
+          type: ExternalReference
+        value:
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Additional information about one label
+          idShort: ExampleLabel
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/AIDataset/labeled/Classification/Labels/Label/1/0
+            type: ExternalReference
+          value:
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Name of the class
+            idShort: ClassName
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AIDataset/labeled/Classification/Labels/Label/ClassName/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Number of occurrences of the label in the dataset
+            idShort: NumberOfSamples
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AIDataset/labeled/Classification/Labels/Label/NumberOfSamples/1/0
+              type: ExternalReference
+            valueType: xs:string
+      - description:
+        - language: en
+          text: Collection containing every dataset element individuallly
+        idShort: SingleFiles
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Collection for features and the annotatin file for a single dataset
+              element
+          idShort: ExampleSingleFile
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/1/0
+            type: ExternalReference
+          value:
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Name of the file
+            idShort: Name
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/Name/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Collection containing all the labels within the dataset element
+            idShort: Labels
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/Labels/1/0
+              type: ExternalReference
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Number of labels in this dataset element
+              idShort: NumberLabels
+              modelType: Property
+              qualifiers:
+              - type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/Labels/NumberLabels/1/0
+                type: ExternalReference
+              valueType: xs:string
+            - category: PARAMETER
+              description:
+              - language: en
+                text: Example label, this property should be existing for every label
+                  with the labelname as value
+              idShort: Label
+              modelType: Property
+              qualifiers:
+              - type: SMT/Cardinality
+                value: ZeroToMany
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/Labels/Label/1/0
+                type: ExternalReference
+              valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Path to the dataset element
+            idShort: SingleFilePath
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/SingleFilePath/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - category: PARAMETER
+            contentType: application/json
+            description:
+            - language: en
+              text: Annotation file with labeling information about the dataset element
+            idShort: AnnotationFile
+            modelType: File
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/AnnotationFile/1/0
+              type: ExternalReference
+          - description:
+            - language: en
+              text: Collection to add addtional information about the dataset element
+                (e.g. speaker information for audio data)
+            idShort: SingleFileDetails
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - type: SMT/Cardinality
+              value: 'ZeroToOne '
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/SingleFileDetails/1/0
+              type: ExternalReference
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: additional information about the dataset element
+              idShort: ExampleSingleFileDetail
+              modelType: Property
+              qualifiers:
+              - type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/AIDataset/labeled/Classification/SingleFiles/SingleFile/SingleFileDetails/SingleFileDetail/1/0
+                type: ExternalReference
+              valueType: xs:string
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Balance between the classes
+        idShort: Balance
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/labeled/Classification/Balance/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        contentType: application/json
+        description:
+        - language: en
+          text: Annotation file of the dataset (e.g. CSV,JSON,Path...)
+        idShort: AnnotationFile
+        modelType: File
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/labeled/Classification/AnnotationFile/1/0
+          type: ExternalReference
+    - description:
+      - language: en
+        text: Information about labeled data for regression
+      idShort: Regression
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/Labeled/Regression/1/0
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: The meaning of the label
+        idShort: labeledescription
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/labeled/Regression/labeledescription/1/0
+          type: ExternalReference
+        value:
+        - language: en
+          text: EMPTY
+      - category: PARAMETER
+        contentType: text/plain
+        description:
+        - language: en
+          text: Annotation file of the labeled data
+        idShort: AnnotationFile
+        modelType: File
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/labeled/Regression/AnnotationFile/1/0
+          type: ExternalReference
+      - description:
+        - language: en
+          text: Collection containing every dataset element individually
+        idShort: SingleFiles
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/labeled/Regression/SingleFiles/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Collection for a single annotation of a dataset element
+          idShort: ExampleAnnotation
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/AIDataset/labeled/Regression/SingleFiles/Annotation/1/0
+            type: ExternalReference
+          value:
+          - category: PARAMETER
+            contentType: text/plain
+            description:
+            - language: en
+              text: Annotation file with labeling information about the dataset element
+            idShort: AnnotationFile
+            modelType: File
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AIDataset/labeled/Regression/SingleFiles/Annotation/AnnotationFile/1/0
+              type: ExternalReference
+          - description:
+            - language: en
+              text: Collection to add addtional information about the dataset element
+            idShort: SingleFileDetails
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/AIDataset/labeled/Regression/SingleFiles/Annotation/SingleFileDetails/1/0
+              type: ExternalReference
+            value:
+            - category: PARAMETER
+              description:
+              - language: en
+                text: This is a property for a specific metainformation for single
+                  regressionfiles
+              idShort: ExampleDetails
+              modelType: Property
+              qualifiers:
+              - type: SMT/Cardinality
+                value: ZeroToMany
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/AIDataset/labeled/Regression/SingleFiles/Annotation/SingleFileDetails/Detail/1/0
+                type: ExternalReference
+              valueType: xs:string
+  - description:
+    - language: en
+      text: Collection about the number of dataset elements in the dataset and subsets
+    idShort: SizeInformation
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDataset/SizeInformation/1/0
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Number of all samples in the dataset
+      idShort: CompleteSize
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset//SizeInformation/CompleteSize/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Number of all dataset elements in the training subset
+      idShort: TrainSize
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/SizeInformation/TrainSize/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Number of all dataset elements in the validation subset
+      idShort: ValSize
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/SizeInformationValSize/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - category: VARIABLE
+      description:
+      - language: en
+        text: Number of all dataset elements in the test subset
+      idShort: TestSize
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/SizeInformation/TestSize/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Splitratio between the sets, notate as value1:value2:value3 if all three
+          exist, else value1:value2
+      idShort: SplitRatio
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/SizeInformation/SplitRatio/1/0
+        type: ExternalReference
+      valueType: xs:string
+  - category: CONSTANT
+    description:
+    - language: en
+      text: Collection of meta data information about the dataset
+    idShort: MetaData
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDataset/MetaData/1/0
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      description:
+      - language: en
+        text: Data type of the dataset elements (e.g. .WAV, .JPEG, ... )
+      idShort: FileType
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: OneToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/MetaData/FileType/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Collection of additional meta information of the dataset
+      idShort: AdditionalInformation
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/MetaData/AdditionalInformation/1/0
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Meta data information of the dataset
+        idShort: ExampleInfo
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/MetaData/AdditionalInformation/Info/1/0
+          type: ExternalReference
+        valueType: xs:string
+  - description:
+    - language: en
+      text: Collection of different metrics
+    idShort: Metrics
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDataset/Metrics/1/0
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      description:
+      - language: en
+        text: metric of the dataset
+      idShort: ExampleMetric
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/MetaData/Metrics/Metric/1/0
+        type: ExternalReference
+      valueType: xs:string
+  - description:
+    - language: en
+      text: Boundary conditions in which the dataset was created
+    idShort: BoundaryConditions
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDataset/BoundaryConditions/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: Information about the datacollector (e.g. a sensor).
+      idShort: DataCollectors
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/BoundaryConditions/DataCollectors/1/0
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Reference to the data collector
+        idShort: Collector
+        modelType: ReferenceElement
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/BoundaryConditions/DataCollectors/CollectorDescription/1/0
+          type: ExternalReference
+    - description:
+      - language: en
+        text: Collection about environmental conditions the dataset was created with
+      idShort: EnviromentConditions
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/BoundaryConditions/EnviromentConditions/1/0
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Condition about the enviroment
+        idShort: ExampleCondition
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDataset/BoundaryConditions/EnviromentConditions/Condition/1/0
+          type: ExternalReference
+        valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Information, if the dataset is synthetic, real or mixed
+      idShort: SyntheticData
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDataset/BoundaryConditions/SyntheticData/1/0
+        type: ExternalReference

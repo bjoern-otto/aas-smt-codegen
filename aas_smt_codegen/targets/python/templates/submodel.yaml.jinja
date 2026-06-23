@@ -1,0 +1,27 @@
+submodels:
+- idShort: {{ smt.id_short }}
+  description:
+  - language: en
+    text: {{ smt.description }}
+  administration:
+    version: '1'
+    revision: '0'
+    templateId: https://admin-shell.io/idta-02035-1
+  id: {{ smt.id }}
+  kind: Template
+  semanticId:
+    type: ExternalReference
+    keys:
+    - type: GlobalReference
+      value: {{ smt.semantic_id }}
+  supplementalSemanticIds:
+  {% for id in smt.supplemental_semantic_ids -%}
+  - type: ExternalReference
+    keys:
+    - type: GlobalReference
+      value: {{ id }}
+  {% endfor -%}
+  submodelElements:
+  {% for element in smt.submodel_elements -%}
+   {% include 'submodel_element.yaml.jinja' with context -%}
+  {% endfor -%}

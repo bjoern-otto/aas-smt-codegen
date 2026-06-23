@@ -1,0 +1,2600 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/workstationMatching/1/0
+  id: https://admin-shell.io/idta/aas/workstationMatching/1/0
+  idShort: WorkstationMatchingAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/workstationMatching/1/0
+    type: ModelReference
+conceptDescriptions:
+- displayName:
+  - language: en
+    text: Ad hoc demand
+  - language: de
+    text: Adhoc-Bedarf
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Demand that arises adhoc and sporadically
+      - language: de
+        text: Nachfrage die adhoc und sporadisch entsteht
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Ad hoc demand
+      - language: de
+        text: Adhoc-Bedarf
+  id: https://admin-shell.io/idta/enum/adhocdemand
+  idShort: AdHocDemand
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: General demand
+  - language: de
+    text: "Grunds\xE4tzlicher Bedarf"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Demand that is generally existing when producing at a work station
+      - language: de
+        text: "Bedarf der grunds\xE4tzlich besteht, wenn an einer Arbeitsstation gearbeitet\
+          \ wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: GeneralDemand
+      - language: de
+        text: "Grunds\xE4tzlicher Bedarf"
+  id: https://admin-shell.io/idta/enum/generaldemand
+  idShort: GeneralDemand
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Order depending demand
+  - language: de
+    text: "Auftragsabh\xE4ngiger Bedarf"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Demand, that depends on the specific production order/product/workplan
+      - language: de
+        text: Bedarf der durch einen spezifischen Produktionsauftrag/Produkt/Arbeitsplan
+          entsteht
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Order depending demand
+      - language: de
+        text: "Auftragsabh\xE4ngiger Bedarf"
+  id: https://admin-shell.io/idta/enum/orderdependingdemand
+  idShort: OrderDependingDemand
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: WorkstationName
+  displayName:
+  - language: en
+    text: WorkstationName
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of a workstation according to IEC 62264 defined "work unit"
+      - language: de
+        text: Arbeitsplatzbezeichnung einer Arbeitsstation entsprechend in der in
+          IEC 62264 definierten "work unit"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Workstation name
+      - language: de
+        text: Name der Arbeitsstation
+  id: https://admin-shell.io/idta/prop/workstationname
+  idShort: WorkstationName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Internal organizational entity the workstation is assigned to
+      - language: de
+        text: Interner Name der Organisationseinheit, der die Arbeitsstation zugeordnet
+          ist
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Organizational name
+      - language: de
+        text: Organisationsname
+  id: https://admin-shell.io/idta/mlp/orgname
+  idShort: OrgName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Type of the workstation, e.g., cable assembly station
+      - language: de
+        text: Typ der Arbeitsstation, z.B. Verdrahtungsstation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Workstation type
+      - language: de
+        text: Arbeitsstationsart
+  id: https://admin-shell.io/idta/mlp/typeofworkstation
+  idShort: TypeOfWorkstation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: WorkerAssistanceInformation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Information about the kind and degree of implemented worker assistance
+          at the workstation
+      - language: de
+        text: "Informationen zur Art und dem Umfang von Werkerassistenz / Werkerf\xFC\
+          hrung an der Arbeitsstation"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Worker assistance information
+      - language: de
+        text: Informationen zur Werkerassistenz
+  id: https://admin-shell.io/idta/mlp/workerassistanceeinformation
+  idShort: WorkerAssistanceInformation
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Necessary personal tools to be brought with by the worker to the workstation
+      - language: de
+        text: "Notwendige pers\xF6nliche Werkzeuge, welche durch den Werker mit zur\
+          \ Arbeitsstation zu bringen sind"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Necessary personal tools
+      - language: de
+        text: "Notwendige pers\xF6nliche Werkzeuge"
+  id: https://admin-shell.io/idta/mlp/necessarypersonaltools
+  idShort: NecessaryPersonalTools
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Description of the location of the workstation
+      - language: de
+        text: Beschreibung der Lage der Arbeitsstation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Location description
+      - language: de
+        text: Ortsbeschreibung
+  id: https://admin-shell.io/idta/mlp/locationdescription
+  idShort: LocationDescription
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Descriptions how to get from certain locations to a workstation
+      - language: de
+        text: Beschreibung wie von bestimmten Ausgangspunkten zu einer Arbeitsstation
+          gelangt werden kann
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Directions
+      - language: de
+        text: Wegbeschreibung
+  id: https://admin-shell.io/idta/mlp/directions
+  idShort: Directions
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Indentification of the classification system where the qualification
+          is classified
+      - language: de
+        text: Ident des Klassifizierungssystems in dem die Qualifizierung klassifiziert
+          ist
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Qualification classification (ID)
+      - language: de
+        text: Qualifikationsklassifizierung (ID)
+  id: https://admin-shell.io/idta/prop/qualificationclassificationid
+  idShort: QualificationClassificationId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Indentification of the qualification
+      - language: de
+        text: Ident der Qualifikation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Qualification (ID)
+      - language: de
+        text: Qualifikation (ID)
+  id: https://admin-shell.io/idta/prop/qualificationid
+  idShort: QualificationId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Exceptions rules that define possible deviations when the required qualification
+          or skill is not available
+      - language: de
+        text: "Ausnahmeregelungen, die m\xF6gliche Abweichungen von der geforderten\
+          \ Qualifikation oder Kompetenz beschreiben, sollte diese nicht vorhanden\
+          \ sein"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Exception rules
+      - language: de
+        text: Ausnahmeregelungen
+  id: https://admin-shell.io/idta/mlp/exceptionrules
+  idShort: ExceptionRules
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of the classification system where the skill is classified
+      - language: de
+        text: "Ident des Klassifizierungssystems in dem die F\xE4higkeit klassifiziert\
+          \ ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Skill classification (ID)
+      - language: de
+        text: "F\xE4higkeitenklassifizierung (ID)"
+  id: https://admin-shell.io/idta/prop/skillclassificationid
+  idShort: SkillClassificationId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of the classification system where the skill level is
+          classified, e.g., EQR level 1-8
+      - language: de
+        text: "Ident des Klassifizierungssystems in dem die F\xE4higkeit klassifiziert\
+          \ ist, z.B. EQR level 1-8"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Skill level classification (ID)
+      - language: de
+        text: "F\xE4higkeitenklassifizierung (ID)"
+  id: https://admin-shell.io/idta/prop/skilllevelclassificationid
+  idShort: SkillLevelClassificationId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of the skill level for a worker
+      - language: de
+        text: "Ident einer F\xE4higkeitenstufe f\xFCr einen Werker"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Skill level (ID)
+      - language: de
+        text: "F\xE4higkeitenstufe (ID)"
+  id: https://admin-shell.io/idta/prop/skilllevelid
+  idShort: SkillLevelId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of the skill for a worker
+      - language: de
+        text: "Ident einer F\xE4higkeit f\xFCr einen Werker"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Skill (ID)
+      - language: de
+        text: "F\xE4higkeit (ID)"
+  id: https://admin-shell.io/idta/prop/skillid
+  idShort: SkillId
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: RequiredPersonalSafetyEquipment
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Required or recommended personal safety equipment and gear at a workstation,
+          e.g., noise protection
+      - language: de
+        text: "Erforderliche oder empfohlende pers\xF6nliche Schutzausr\xFCstung und\
+          \ Schutzkleidung an der Arbeitsstation, z.B. L\xE4rmschutz"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Required personal safety equipment
+      - language: de
+        text: "Erforderliche pers\xF6nliche Schutzausr\xFCstung"
+  id: https://admin-shell.io/idta/mlp/requiredpersonalsafetyequipment
+  idShort: RequiredPersonalSafetyEquipment
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_MEASURE
+      definition:
+      - language: en
+        text: Maximum weight the worker has to lift at the workstation
+      - language: de
+        text: Maximal zu hebenes Gewicht durch den Werker an der Arbeitsstation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Max. lifting weight
+      - language: de
+        text: Max. Hebegewicht
+      unit: kg
+  id: https://admin-shell.io/idta/prop/maxliftingweight
+  idShort: MaxLiftingWeight
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_MEASURE
+      definition:
+      - language: en
+        text: Minimal height of the worker to perform all operations at the workstation
+      - language: de
+        text: "Minimale Mitarbeitergr\xF6\xDFe, um alle T\xE4tigkeiten an der Arbeitsstation\
+          \ durchf\xFChren zu k\xF6nnen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: 'Minimum worker height '
+      - language: de
+        text: "Minimale Mitarbeitergr\xF6\xDFe "
+      unit: cm
+  id: https://admin-shell.io/idta/prop/minworkerheight
+  idShort: MinWorkerHeight
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of a classification system for worker limitations
+      - language: de
+        text: "Ident eines Klassifizierungssystems f\xFCr Mitarbeitereinschr\xE4nkungen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Limitation classification (ID)
+      - language: de
+        text: "Einschr\xE4nkungsklassifizierung (ID)"
+  id: https://admin-shell.io/idta/prop/limitationclassificationid
+  idShort: LimitationClassificationId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of a personal limitation an employee has
+      - language: de
+        text: "Ident einer pers\xF6nlichen Einschr\xE4nkung, die ein Mitarbeiter hat"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Personal limitation (ID)
+      - language: de
+        text: "Pers\xF6nliche Einschr\xE4nkung (ID)"
+  id: https://admin-shell.io/idta/prop/personallimitationid
+  idShort: PersonalLimitationId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of a worker (employee)
+      - language: de
+        text: Ident einer Werkers (Mitarbeiter)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Worker (ID)
+      - language: de
+        text: Werker (ID)
+  id: https://admin-shell.io/idta/prop/workerid
+  idShort: WorkerId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: en
+        text: Start (date and time) from when a worker is allowed to be deployed at
+          a workstation
+      - language: de
+        text: Startdatum und -zeit ab der ein Werker auf einen Arbeitsplatz eingesetzt
+          werden darf
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: 'Access start '
+      - language: de
+        text: Zugriffsstart
+  id: https://admin-shell.io/idta/prop/accessstart
+  idShort: AccessStart
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: en
+        text: End (date and time) until when a worker is allowed to be deployed at
+          a workstation
+      - language: de
+        text: Enddatum und -zeit bis der ein Werker auf einen Arbeitsplatz eingesetzt
+          werden darf
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Access end
+      - language: de
+        text: Zugriffsende
+  id: https://admin-shell.io/idta/prop/accessend
+  idShort: AccessEnd
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_MEASURE
+      definition:
+      - language: en
+        text: Preferred height of the working table of a workstation measured from
+          floor level, where the worker stands
+      - language: de
+        text: "Pr\xE4ferierte Arbeitsplattenh\xF6he einer Arbeitsstation vom Boden\
+          \ (Standfl\xE4che des Mitarbeiters) aus gemessen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Preferred height
+      - language: de
+        text: "Bevorzugte H\xF6he"
+      unit: mm
+  id: https://admin-shell.io/idta/prop/preferredheight
+  idShort: PreferredHeight
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of a worker-dependend configuration of a workstation
+      - language: de
+        text: "Name einer werkerabh\xE4ngigen Konfiguration f\xFCr eine Arbeitsstation"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Configuation name
+      - language: de
+        text: Konfigurationsname
+  id: https://admin-shell.io/idta/prop/configurationname
+  idShort: ConfigurationName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Configuration value for a worker-depending workstation configuration
+      - language: de
+        text: "Konfigurationswert f\xFCr eine werkerabh\xE4ngige Konfiguration einer\
+          \ Arbeitsstation"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Configuration value
+      - language: de
+        text: Konfigurationswert
+  id: https://admin-shell.io/idta/prop/configurationvalue
+  idShort: ConfigurationValue
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Description of a production planning interval and planning granularity
+          (hour, day, ...), e.g., defined in an APS software
+      - language: de
+        text: "Beschreibung eines Planungsintervalls und der vorliegenden Planungsgranularit\xE4\
+          t (Stunde, Tag, ...), z.B. wie es in einer APS-Software definiert ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Interval description
+      - language: de
+        text: Intervallbeschreibung
+  id: https://admin-shell.io/idta/mlp/intervaldescription
+  idShort: IntervalDescription
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: en
+        text: Begin (timestamp) of a planning interval for qualification demand depending
+          on the planning horizon
+      - language: de
+        text: "Start (Zeitstempel) eines Planungsintervalls f\xFCr Qualifikationsbedarf\
+          \ abh\xE4ngig vom Planungshorizont"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Interval start
+      - language: de
+        text: Intervalstartt
+  id: https://admin-shell.io/idta/prop/intervalstart
+  idShort: IntervalStart
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: en
+        text: End (timestamp) of a planning interval for qualification demand depending
+          on the planning horizon
+      - language: de
+        text: "Ende (Zeitstempel) eines Planungsintervalls f\xFCr Qualifikationsbedarf\
+          \ abh\xE4ngig vom Planungshorizont"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Interval end
+      - language: de
+        text: Intervallende
+  id: https://admin-shell.io/idta/prop/intervalend
+  idShort: IntervalEnd
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Kind of the demand, defined by the enumeration: ad-hoc, general, orderDepending'
+      - language: de
+        text: 'Art der Nachfrage, durch eine Enumeration beschrieben: ad-hoc, general,
+          orderDepending'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Demand kind
+      - language: de
+        text: Bedarfsquelle
+  id: https://admin-shell.io/idta/prop/demandkind
+  idShort: DemandKind
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: en
+        text: Point in time where a process with a certain resource demand starts
+      - language: de
+        text: Zeitpunkt an dem ein Prozess mit einem bestimmtem Ressourcenbedarf startet
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Start time
+      - language: de
+        text: Startzeit
+  id: https://admin-shell.io/idta/prop/starttime
+  idShort: StartTime
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: en
+        text: Point in time where a process with a certain resource demand ends
+      - language: de
+        text: Zeitpunkt an dem ein Prozess mit einem bestimmtem Ressourcenbedarf endet
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: End time
+      - language: de
+        text: Endzeit
+  id: https://admin-shell.io/idta/prop/endtime
+  idShort: EndTime
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_MEASURE
+      definition:
+      - language: en
+        text: Manual work time that is planned for a production process
+      - language: de
+        text: "Manuelle Arbeitszeit, die f\xFCr einen Produktionsprozess geplant ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Process time
+      - language: de
+        text: Prozesszeit
+      unit: min
+  id: https://admin-shell.io/idta/prop/processtime
+  idShort: ProcessTime
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of the workstation
+      - language: de
+        text: Indent der Arbeitsstation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Workstation ID
+      - language: de
+        text: Arbeitsstation ID
+  id: https://admin-shell.io/idta/prop/workstationid
+  idShort: WorkstationId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Description how personal data are captured and processed at the workstation
+      - language: de
+        text: "Beschreibung in welcher Form an der Arbeitsstation pers\xF6nliche Daten\
+          \ erfasst und verarbeitet werden"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Personal data processing
+      - language: de
+        text: "Verarbeitung pers\xF6nlicher Daten"
+  id: https://admin-shell.io/idta/mlp/personaldataprocessing
+  idShort: PersonalDataProcessing
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    version: '1'
+  description:
+  - language: en
+    text: Submodel containing workstation data in order to match and deploy workers
+      to workstations
+  - language: de
+    text: "Teilmodell mit Arbeitsstationsdaten f\xFCr die Mitarbeitereinsatzplanung"
+  displayName:
+  - language: en
+    text: Workstation Worker Matching Data
+  - language: de
+    text: "Daten f\xFCr die Mitarbeitereinsatzplanung"
+  id: https://admin-shell.io/idta/SubmodelTemplate/workstationMatching/1/0
+  idShort: WorkstationWorkerMatchingData
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/sm/workstationworkermatchingdata
+    type: ModelReference
+  submodelElements:
+  - description:
+    - language: en
+      text: General workstation data, which are relevant for worker deployment control
+        and deployment planning
+    - language: de
+      text: "Allgemeine Arbeitsstationsdaten, die f\xFCr die Mitarbeitereinsatzsteuerung\
+        \ und -planung relevant sind"
+    idShort: GeneralWorkstationData
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/smc/generalworkstationdata/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: General information about the workstation in respect of worker deployment
+      - language: de
+        text: "Allgemeine Informationen zur Arbeitsstation mit Relevanz f\xFCr die\
+          \ Mitarbeitereinsatzplanung"
+      displayName:
+      - language: en
+        text: General workstation information
+      - language: de
+        text: Allgemeine Arbeitsstationsinformationen
+      idShort: WorkstationInformation
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/smc/workstationinformation/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Workstation name
+        displayName:
+        - language: en
+          text: Workstation name
+        - language: de
+          text: Name der Arbeitsstation
+        idShort: WorkstationName
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/workstationname/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: Workstation ID
+        - language: de
+          text: Arbeitsstation ID
+        idShort: WorkstationId
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/prop/workstationid/1/0
+          type: ModelReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: Organizational name
+        - language: de
+          text: Organisationsname
+        idShort: OrgName
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/mlp/orgname/1/0
+          type: ModelReference
+        value:
+        - language: en
+          text: Organizational name
+      - displayName:
+        - language: en
+          text: Workstation type
+        - language: de
+          text: Arbeitsstationsart
+        idShort: TypeOfWorkstation
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/mlp/typeofworkstation/1/0
+          type: ModelReference
+        value:
+        - language: en
+          text: TypeOfWorkstation
+      - description:
+        - language: en
+          text: Worker assistance information
+        displayName:
+        - language: en
+          text: Worker assistance information
+        - language: de
+          text: Informationen zur Werkerassistenz
+        idShort: WorkerAssistanceInformation
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/mlp/workerassistanceeinformation/1/0
+          type: ExternalReference
+        value:
+        - language: en
+          text: Worker assistance information
+      - description:
+        - language: en
+          text: Required personal safety equipment
+        displayName:
+        - language: en
+          text: Required personal safety equipment
+        - language: de
+          text: "Erforderliche pers\xF6nliche Schutzausr\xFCstung"
+        idShort: RequiredPersonalSafetyEquipment
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/mlp/requiredpersonalsafetyequipment/1/0
+          type: ModelReference
+        value:
+        - language: en
+          text: Required personal safety equipment
+      - displayName:
+        - language: en
+          text: Necessary personal tools
+        - language: de
+          text: "Notwendige pers\xF6nliche Werkzeuge"
+        idShort: NecessaryPersonalTools
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/mlp/necessarypersonaltools/1/0
+          type: ModelReference
+        value:
+        - language: en
+          text: Necessary personal tools
+      - displayName:
+        - language: en
+          text: 'Personal data processing '
+        - language: de
+          text: "Verarbeitung pers\xF6nlicher Daten"
+        idShort: PersonalDataProcessing
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/mlp/personaldataprocessing/1/0
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Personal data processing '
+      - displayName:
+        - language: en
+          text: Location description
+        - language: de
+          text: Ortsbeschreibung
+        idShort: LocationDescription
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/mlp/locationdescription/1/0
+          type: ModelReference
+        value:
+        - language: en
+          text: Location description
+      - displayName:
+        - language: en
+          text: Directions
+        - language: de
+          text: Wegbeschreibung
+        idShort: Directions
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/mlp/directions/1/0
+          type: ModelReference
+        value:
+        - language: en
+          text: Directions
+    - description:
+      - language: en
+        text: Worker qualifications that are required in order to work at the workstation
+      - language: de
+        text: "Mitarbeiterqualifikationen die vorhanden sein m\xFCssen, um an der\
+          \ Arbeitsstation eingesetzt werden zu k\xF6nnen"
+      displayName:
+      - language: en
+        text: General qualification demand
+      - language: de
+        text: Allgemeine Qualifikationsanforderungen
+      idShort: GeneralQualificationDemand
+      modelType: SubmodelElementList
+      orderRelevant: true
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/sml/generalqualificationdemand/1/0
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - description:
+        - language: en
+          text: Worker qualification that is required to work at the workstation
+        displayName:
+        - language: en
+          text: Worker qualification that is required to work at the workstation
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/smc/generalqualificationdemandrecord/1/0
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: en
+            text: Qualification classification (ID)
+          - language: de
+            text: Qualifikationsklassifizierung (ID)
+          idShort: QualificationClassificationId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: ConceptDescription
+              value: https://admin-shell.io/idta/prop/qualificationclassificationid/1/0
+            type: ModelReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: Qualification (ID)
+          - language: de
+            text: Qualifikation (ID)
+          idShort: QualificationId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: ConceptDescription
+              value: https://admin-shell.io/idta/prop/qualificationid/1/0
+            type: ModelReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: Exception rules
+          - language: de
+            text: Ausnahmeregelungen
+          idShort: ExceptionRules
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: ConceptDescription
+              value: https://admin-shell.io/idta/mlp/exceptionrules/1/0
+            type: ModelReference
+          value:
+          - language: en
+            text: Exception rules
+    - description:
+      - language: en
+        text: Worker skills that are required in order to work at the workstation
+      - language: de
+        text: "Mitarbeiterf\xE4higkeiten die vorhanden sein m\xFCssen, um an der Arbeitsstation\
+          \ eingesetzt werden zu k\xF6nnen"
+      displayName:
+      - language: en
+        text: General skill demand
+      - language: de
+        text: "Allgemeine F\xE4higkeitsanforderungen"
+      idShort: GeneralSkillDemand
+      modelType: SubmodelElementList
+      orderRelevant: true
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/sml/generalskilldemand/1/0
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - description:
+        - language: en
+          text: Worker skill that is required in order to work at the workstation
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/smc/generalskilldemandrecord/1/0
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: en
+            text: Skill classification (ID)
+          - language: de
+            text: "F\xE4higkeitenklassifizierung (ID)"
+          idShort: SkillClassificationId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: ConceptDescription
+              value: https://admin-shell.io/idta/prop/skillclassificationid/1/0
+            type: ModelReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: Skill level classification (ID)
+          - language: de
+            text: "F\xE4higkeitenklassifizierung (ID)"
+          idShort: SkillLevelClassificationId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: ConceptDescription
+              value: https://admin-shell.io/idta/prop/skilllevelclassificationid/1/0
+            type: ModelReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: Skill level (ID)
+          - language: de
+            text: "F\xE4higkeitenstufe (ID)"
+          idShort: SkillLevelId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: ConceptDescription
+              value: https://admin-shell.io/idta/prop/skilllevelid/1/0
+            type: ModelReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: Skill (ID)
+          - language: de
+            text: "F\xE4higkeit (ID)"
+          idShort: SkillId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: ConceptDescription
+              value: https://admin-shell.io/idta/prop/skillid/1/0
+            type: ModelReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: Exception rules
+          - language: de
+            text: Ausnahmeregelungen
+          idShort: ExceptionRules
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/mlp/exceptionrules/1/0
+            type: ExternalReference
+          value:
+          - language: en
+            text: Exception rules
+  - description:
+    - language: en
+      text: Ergonomic characteristics of the workstation which might influence the
+        worker deployment
+    - language: de
+      text: Ergonomische Arbeitsplatzeigenschaften, die einen Einfluss auf den Mitarbeitereinsatz
+        haben
+    displayName:
+    - language: en
+      text: Ergonomic workstation profile
+    - language: de
+      text: Ergonomisches Arbeitsplatzprofil
+    idShort: ErgonomicWorkstationProfile
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/smc/ergonomicworkstationprofile/1/0
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: Max. lifting weight
+      - language: de
+        text: Max. Hebegewicht
+      idShort: MaxLiftingWeight
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: ConceptDescription
+          value: https://admin-shell.io/idta/prop/maxliftingweight/1/0
+        type: ModelReference
+      valueType: xs:integer
+    - displayName:
+      - language: en
+        text: 'Minimum worker height '
+      - language: de
+        text: "Minimale Mitarbeitergr\xF6\xDFe "
+      idShort: MinWorkerHeight
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: ConceptDescription
+          value: https://admin-shell.io/idta/prop/minworkerheight/1/0
+        type: ModelReference
+      valueType: xs:integer
+    - description:
+      - language: en
+        text: List of all personal limitations that are accepted for working at the
+          workstation, e.g., special measures have been implemented
+      - language: de
+        text: "Liste von pers\xF6nlichen Einschr\xE4nkungen, die an der Arbeitsstation\
+          \ zugelassen sind. Zum Beispiel weil bestimmte Arbeitsgestaltungsma\xDF\
+          nahmen getroffen wurden."
+      displayName:
+      - language: en
+        text: Allowed personal limitations
+      - language: de
+        text: "Akzeptierte Mitarbeitereinschr\xE4nkungen"
+      idShort: AllowedPersonalLimitations
+      modelType: SubmodelElementList
+      orderRelevant: true
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/sml/allowedpersonallimitations/1/0
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - description:
+        - language: en
+          text: Personal limitation that is accepted for working at the workstation,
+            e.g., special measures have been implemented
+        modelType: SubmodelElementCollection
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/smc/allowedpersonallimitationsrecord/1/0
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: en
+            text: Limitation classification (ID)
+          - language: de
+            text: "Einschr\xE4nkungsklassifizierung (ID)"
+          idShort: LimitationClassificationId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/limitationclassificationid/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: Personal limitation (ID)
+          - language: de
+            text: "Pers\xF6nliche Einschr\xE4nkung (ID)"
+          idShort: PersonalLimitationId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: ConceptDescription
+              value: https://admin-shell.io/idta/prop/personallimitationid/1/0
+            type: ModelReference
+          valueType: xs:string
+  - description:
+    - language: en
+      text: Worker specific configuration options of a workstation
+    - language: de
+      text: "Arbeitsstationskonfigurationsoptionen f\xFCr einen Mitarbeiter"
+    displayName:
+    - language: en
+      text: 'Workstation configuration records '
+    - language: de
+      text: "Arbeitsstationskonfigurationseintr\xE4ge"
+    idShort: WorkstationConfigurationRecords
+    modelType: SubmodelElementList
+    orderRelevant: true
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/sml/workstationconfigurationrecords/1/0
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: Worker specific configuration options of a workstation
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/smc/workstationconfigurationrecord/1/0
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: Worker (ID)
+        - language: de
+          text: Werker (ID)
+        idShort: WorkerId
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/prop/workerid/1/0
+          type: ModelReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: 'Access start '
+        - language: de
+          text: Zugriffsstart
+        idShort: AccessStart
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/accessstart/1/0
+          type: ExternalReference
+        valueType: xs:dateTime
+      - displayName:
+        - language: en
+          text: Access end
+        - language: de
+          text: Zugriffsende
+        idShort: AccessEnd
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/prop/accessend/1/0
+          type: ModelReference
+        valueType: xs:dateTime
+      - displayName:
+        - language: en
+          text: Preferred height
+        - language: de
+          text: "Bevorzugte H\xF6he"
+        idShort: PreferredHeight
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/preferredheight/1/0
+          type: ExternalReference
+        valueType: xs:integer
+      - description:
+        - language: en
+          text: 'Proprietary worker-depending configurations '
+        - language: de
+          text: "Propriet\xE4re werkerindividuelle Konfigurationsmerkmale"
+        displayName:
+        - language: en
+          text: Proprietary configurations
+        - language: de
+          text: "Propriet\xE4re Konfigurationen"
+        idShort: ProprietaryConfigurations
+        modelType: SubmodelElementList
+        orderRelevant: true
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/sml/proprietaryconfigurations/1/0
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: Proprietary worker-depending configuration
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/smc/proprietaryconfigurationsrecord/1/0
+            type: ExternalReference
+          value:
+          - displayName:
+            - language: en
+              text: Configuation name
+            - language: de
+              text: Konfigurationsname
+            idShort: ConfigurationName
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: ConceptDescription
+                value: https://admin-shell.io/idta/prop/configurationname/1/0
+              type: ModelReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: Configuration value
+            - language: de
+              text: Konfigurationswert
+            idShort: ConfigurationValue
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: ConceptDescription
+                value: https://admin-shell.io/idta/prop/configurationvalue/1/0
+              type: ModelReference
+            valueType: xs:string
+  - description:
+    - language: en
+      text: Production plan depending planned qualification demand at a workstation
+    - language: de
+      text: "Vom Produktionsplan abh\xE4ngiger und geplanter Qualifikationsbedarf\
+        \ an einer Arbeitsstation"
+    displayName:
+    - language: en
+      text: Planned qualification demand
+    - language: de
+      text: Geplanter Qualifikationsbedarf
+    idShort: PlannedQualificationDemand
+    modelType: SubmodelElementList
+    orderRelevant: true
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/sml/plannedqualificationdemand/1/0
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: Production plan depending planned qualification demand at a workstation
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/smc/plannedqualificationdemandrecord/1/0
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: Interval description
+        - language: de
+          text: Intervallbeschreibung
+        idShort: IntervalDescription
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/mlp/intervaldescription/1/0
+          type: ModelReference
+        value:
+        - language: en
+          text: Interval description
+      - displayName:
+        - language: en
+          text: Interval start
+        - language: de
+          text: Intervallstart
+        idShort: IntervalStart
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/prop/intervalstart/1/0
+          type: ModelReference
+        valueType: xs:dateTime
+      - displayName:
+        - language: en
+          text: Interval end
+        - language: de
+          text: Intervallende
+        idShort: IntervalEnd
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/prop/intervalend/1/0
+          type: ModelReference
+        valueType: xs:dateTime
+      - description:
+        - language: en
+          text: Worker qualifications that are required in order to work at the workstation
+        - language: de
+          text: "Mitarbeiterqualifikationen die vorhanden sein m\xFCssen, um an der\
+            \ Arbeitsstation eingesetzt werden zu k\xF6nnen"
+        idShort: QualificationDemandRecords
+        modelType: SubmodelElementList
+        orderRelevant: true
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/sml/qualificationdemandrecords/1/0
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: Worker qualification that is required to work at the workstation
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/smc/qualificationdemandrecord/1/0
+            type: ExternalReference
+          value:
+          - displayName:
+            - language: en
+              text: Qualification classification (ID)
+            - language: de
+              text: Qualifikationsklassifizierung (ID)
+            idShort: QualificationClassificationId
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/qualificationclassificationid/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: Qualification (ID)
+            - language: de
+              text: Qualifikation (ID)
+            idShort: QualificationId
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/qualificationid/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: Exception rules
+            - language: de
+              text: Ausnahmeregelungen
+            idShort: ExceptionRules
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/mlp/exceptionrules/1/0
+              type: ExternalReference
+            value:
+            - language: en
+              text: Exception rules
+          - displayName:
+            - language: en
+              text: Demand kind
+            - language: de
+              text: Bedarfsquelle
+            idShort: DemandKind
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/demandkind/1/0
+              type: ExternalReference
+            valueId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/enum/adhocdemand
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/enum/generaldemand
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/enum/orderdependingdemand
+              type: ExternalReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: Start time
+            - language: de
+              text: Startzeit
+            idShort: StartTime
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: ConceptDescription
+                value: https://admin-shell.io/idta/prop/starttime/1/0
+              type: ModelReference
+            valueType: xs:dateTime
+          - displayName:
+            - language: en
+              text: End time
+            - language: de
+              text: Endzeit
+            idShort: EndTime
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: ConceptDescription
+                value: https://admin-shell.io/idta/prop/endtime/1/0
+              type: ModelReference
+            valueType: xs:dateTime
+          - displayName:
+            - language: en
+              text: Process time
+            - language: de
+              text: Prozesszeit
+            idShort: ProcessTime
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: ConceptDescription
+                value: https://admin-shell.io/idta/prop/processtime/1/0
+              type: ModelReference
+            valueType: xs:integer
+  - description:
+    - language: en
+      text: Production plan depending planned skill demand at a workstation
+    - language: de
+      text: "Vom Produktionsplan abh\xE4ngiger und geplanter Qualifikationsbedarf\
+        \ an einer Arbeitsstation"
+    displayName:
+    - language: en
+      text: Planned skill demand
+    - language: de
+      text: "Geplanter F\xE4higkeitenbedarf"
+    idShort: PlannedSkillDemand
+    modelType: SubmodelElementList
+    orderRelevant: true
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/sml/plannedskilldemand/1/0
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: Production plan depending planned skill demand at a workstation
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/smc/plannedskilldemandrecord/1/0
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: Interval description
+        - language: de
+          text: Intervallbeschreibung
+        idShort: IntervalDescription
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/mlp/intervaldescription/1/0
+          type: ModelReference
+        value:
+        - language: en
+          text: Exception rules
+      - displayName:
+        - language: en
+          text: Interval start
+        - language: de
+          text: Intervallstart
+        idShort: IntervalStart
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/prop/intervalstart/1/0
+          type: ModelReference
+        valueType: xs:dateTime
+      - displayName:
+        - language: en
+          text: Interval end
+        - language: de
+          text: Intervallende
+        idShort: IntervalEnd
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: https://admin-shell.io/idta/prop/intervalend/1/0
+          type: ModelReference
+        valueType: xs:dateTime
+      - description:
+        - language: en
+          text: Worker skills that are required in order to work at the workstation
+        - language: de
+          text: "Mitarbeiterf\xE4higkeiten die vorhanden sein m\xFCssen, um an der\
+            \ Arbeitsstation eingesetzt werden zu k\xF6nnen"
+        idShort: SkillDemandRecords
+        modelType: SubmodelElementList
+        orderRelevant: true
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/sml/skilldemandrecords/1/0
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: Worker skill that is required in order to work at the workstation
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/smc/skilldemandrecord/1/0
+            type: ExternalReference
+          value:
+          - displayName:
+            - language: en
+              text: Skill classification (ID)
+            - language: de
+              text: "F\xE4higkeitenklassifizierung (ID)"
+            idShort: SkillClassificationId
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/skillclassificationid/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: Skill level classification (ID)
+            - language: de
+              text: "F\xE4higkeitenklassifizierung (ID)"
+            idShort: SkillLevelClassificationId
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/skilllevelclassificationid/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: Skill level (ID)
+            - language: de
+              text: "F\xE4higkeitenstufe (ID)"
+            idShort: SkillLevelId
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/skilllevelid/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: Skill (ID)
+            - language: de
+              text: "F\xE4higkeit (ID)"
+            idShort: SkillId
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/skillid/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: Exception rules
+            - language: de
+              text: Ausnahmeregelungen
+            idShort: ExceptionRules
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/mlp/exceptionrules/1/0
+              type: ExternalReference
+            value:
+            - language: en
+              text: Exception rules
+          - displayName:
+            - language: en
+              text: Demand kind
+            - language: de
+              text: Bedarfsquelle
+            idShort: DemandKind
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/demandkind/1/0
+              type: ExternalReference
+            valueId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/enum/adhocdemand
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/enum/generaldemand
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/enum/orderdependingdemand
+              type: ExternalReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: Start time
+            - language: de
+              text: Startzeit
+            idShort: StartTime
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: ConceptDescription
+                value: https://admin-shell.io/idta/prop/starttime/1/0
+              type: ModelReference
+            valueType: xs:dateTime
+          - displayName:
+            - language: en
+              text: End time
+            - language: de
+              text: Endzeit
+            idShort: EndTime
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: ConceptDescription
+                value: https://admin-shell.io/idta/prop/endtime/1/0
+              type: ModelReference
+            valueType: xs:dateTime
+          - displayName:
+            - language: en
+              text: Process time
+            - language: de
+              text: Prozesszeit
+            idShort: ProcessTime
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: ConceptDescription
+                value: https://admin-shell.io/idta/prop/processtime/1/0
+              type: ModelReference
+            valueType: xs:integer

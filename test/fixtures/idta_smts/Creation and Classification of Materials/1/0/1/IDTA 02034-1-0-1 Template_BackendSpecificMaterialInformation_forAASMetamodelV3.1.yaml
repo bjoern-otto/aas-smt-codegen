@@ -1,0 +1,318 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/CreationandClassificationofMaterials/1/0
+  id: https://admin-shell.io/idta/aas/CreationandClassificationofMaterials/1/0
+  idShort: CreationandClassificationofMaterialsAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/1/0
+    type: ModelReference
+conceptDescriptions:
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: BackendSpecificMaterialInformation
+  id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/1/0
+  idShort: BackendSpecificMaterialInformation
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaterialSystemProperties
+  id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/1/0
+  idShort: MaterialSystemProperties
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaterialType
+  id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/MaterialType/1/0
+  idShort: MaterialType
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: BaseUnitOfMeasure
+  id: ttps://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/BaseUnitOfMeasure/1/0
+  idShort: BaseUnitOfMeasure
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaterialStatus
+  id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/MaterialStatus/1/0
+  idShort: MaterialStatus
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Industry
+  id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/Industry/1/0https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/Industry/1/0
+  idShort: Industry
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ProductName
+  id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/ProductName/1/0
+  idShort: ProductName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaterialNumber
+  id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/MaterialNumber/1/0
+  idShort: MaterialNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Description
+  id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/Description/1/0
+  idShort: Description
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: EMPTY
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Plant
+  id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/Plant/1/0
+  idShort: Plant
+  modelType: ConceptDescription
+submodels:
+- id: https://admin-shell.io/idta/BackendSpecificMaterialInformation/1/0
+  idShort: BackendSpecificMaterialInformation
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/1/0
+    type: ExternalReference
+  submodelElements:
+  - idShort: MaterialSystemProperties
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/1/0
+      type: ExternalReference
+    value:
+    - idShort: MaterialType
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/MaterialType/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - idShort: BaseUnitOfMeasure
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: TemplateQualifier
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: ttps://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/BaseUnitOfMeasure/1/0
+        type: ExternalReference
+      value:
+      - language: en
+        text: unitofmeasure
+    - idShort: MaterialStatus
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/MaterialStatus/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - idShort: Industry
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/Industry/1/0https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/Industry/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - idShort: ProductName
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: TemplateQualifier
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/ProductName/1/0
+        type: ExternalReference
+      value:
+      - language: en
+        text: productname
+    - idShort: MaterialNumber
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/MaterialNumber/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - idShort: Description
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: TemplateQualifier
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/Description/1/0
+        type: ExternalReference
+      value:
+      - language: en
+        text: description
+    - idShort: Plant
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/BackendSpecificMaterialInformation/MaterialSystemProperties/Plant/1/0
+        type: ExternalReference
+      valueType: xs:string

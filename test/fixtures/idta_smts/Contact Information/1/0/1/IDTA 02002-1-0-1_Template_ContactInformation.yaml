@@ -1,0 +1,1227 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/ContactInformation/1/0
+  id: https://admin-shell.io/idta/aas/ContactInformation/1/0
+  idShort: ContactInformationAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/ContactInformation/1/0
+    type: ModelReference
+conceptDescriptions:
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: function of a contact person in a process
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RoleOfContactPerson
+  id: 0173-1#02-AAO204#003
+  idShort: RoleOfContactPerson
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: code of a country
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NationalCode
+  id: 0173-1#02-AAO134#002
+  idShort: NationalCode
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Available language
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Language
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Language
+  idShort: Language
+  isCaseOf:
+  - keys:
+    - type: Submodel
+      value: 0173-1#02-AAO895#003
+    type: ModelReference
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: town or city
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CityTown
+  id: 0173-1#02-AAO132#002
+  idShort: CityTown
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: name of the company
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Company
+  id: 0173-1#02-AAW001#001
+  idShort: Company
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: administrative section within an organisation where a business partner
+          is located
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Department
+  id: 0173-1#02-AAO127#003
+  idShort: Department
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Phone number including type
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Phone
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Phone
+  idShort: Phone
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Fax number including type
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Fax
+  id: 0173-1#02-AAQ834#005
+  idShort: Fax
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: E-mail address and encryption method
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Email
+  id: 0173-1#02-AAQ836#005
+  idShort: Email
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ContactInformation/IPCommunication IP-based communication channels,
+          e.g. chat or video call
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: IPCommunication_00
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/
+  idShort: IPCommunication__00__
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: street name and house number
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Street
+  id: 0173-1#02-AAO128#002
+  idShort: Street
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ZIP code of address
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Zipcode
+  id: 0173-1#02-AAO129#002
+  idShort: Zipcode
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: P.O. box number
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: POBox
+  id: 0173-1#02-AAO130#002
+  idShort: POBox
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ZIP code of P.O. box address
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ZipCodeOfPOBox
+  id: 0173-1#02-AAO131#002
+  idShort: ZipCodeOfPOBox
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: federal state a part of a state
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: StateCounty
+  id: 0173-1#02-AAO133#002
+  idShort: StateCounty
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: surname of a contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NameOfContact
+  id: 0173-1#02-AAO205#002
+  idShort: NameOfContact
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: first name of a contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FirstName
+  id: 0173-1#02-AAO206#002
+  idShort: FirstName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: middle names of contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MiddleNames
+  id: 0173-1#02-AAO207#002
+  idShort: MiddleNames
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: common, formal, religious, or other title preceding a contact person's
+          name
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Title
+  id: 0173-1#02-AAO208#003
+  idShort: Title
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: academic title preceding a contact person's name
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AcademicTitle
+  id: 0173-1#02-AAO209#003
+  idShort: AcademicTitle
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: additional information of the contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FurtherDetailsOfContact
+  id: 0173-1#02-AAO210#002
+  idShort: FurtherDetailsOfContact
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: web site address where information about the product or contact is given
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AddressOfAdditionalLink
+  id: 0173-1#02-AAQ326#002
+  idShort: AddressOfAdditionalLink
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: complete telephone number to be called to reach a business partner
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TelephoneNumber
+  id: 0173-1#02-AAO136#002
+  idShort: TelephoneNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of a telephone according to its location or usage
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfTelephone
+  id: 0173-1#02-AAO137#003
+  idShort: TypeOfTelephone
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Specification of the available time window
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AvailableTime
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/AvailableTime/
+  idShort: AvailableTime
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: complete telephone number to be called to reach a business partner's
+          fax machine
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FaxNumber
+  id: 0173-1#02-AAO195#002
+  idShort: FaxNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of the fax according its location or usage
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfFaxNumber
+  id: 0173-1#02-AAO196#003
+  idShort: TypeOfFaxNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: electronic mail address of a business partner
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: EmailAddress
+  id: 0173-1#02-AAO198#002
+  idShort: EmailAddress
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: public part of an unsymmetrical key pair to sign or encrypt text or
+          messages
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PublicKey
+  id: 0173-1#02-AAO200#002
+  idShort: PublicKey
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of an e-mail address according to its location or usage
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfEmailAddress
+  id: 0173-1#02-AAO199#003
+  idShort: TypeOfEmailAddress
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of a public key according to its encryption process
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfPublicKey
+  id: 0173-1#02-AAO201#002
+  idShort: TypeOfPublicKey
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of an IP-based communication channel
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfCommunication
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/IPCommunication/TypeOfCommunication
+  idShort: TypeOfCommunication
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "The Submodel \u201CContactInformations\u201D is the collection for\
+          \ various contact information."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ContactInformations
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations
+  idShort: ContactInformations
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "The SMC \u201CContactInformation\u201D contains information on how\
+          \ to contact the manufacturer or an authorised service provider, e.g. when\
+          \ a maintenance service is required"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ContactInformation
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation
+  idShort: ContactInformation
+  isCaseOf:
+  - keys:
+    - type: Submodel
+      value: 0173-1#02-AAQ837#005
+    type: ModelReference
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: offsets from Coordinated Universal Time (UTC)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TimeZone
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/TimeZone
+  idShort: TimeZone
+  modelType: ConceptDescription
+submodels:
+- id: https://admin-shell.io/idta/SubmodelTemplate/ContactInformation/1/0
+  idShort: ContactInformations
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations
+    type: ModelReference
+  submodelElements:
+  - description:
+    - language: en
+      text: "The SMC \u201CContactInformation\u201D contains information on how to\
+        \ contact the manufacturer or an authorised service provider, e.g. when a\
+        \ maintenance service is required"
+    idShort: ContactInformation
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      type: Multiplicity
+      value: OneToMany
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: "enumeration: 0173-1#07-AAS927#001 (administrativ contact), 0173-1#07-AAS928#001\
+          \ (commercial contact), 0173-1#07-AAS929#001 (other contact), 0173-1#07-AAS930#001\
+          \ (hazardous goods contact), 0173-1#07-AAS931#001 (technical contact). Note:\
+          \ the above mentioned ECLASS enumeration should be declared as \u201Copen\u201D\
+          \ for further addition. ECLASS enumeration IRDI is preferable. If no IRDI\
+          \ available, custom input as String may also be accepted."
+      idShort: RoleOfContactPerson
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO204#003
+        type: ExternalReference
+      value: 0173-1#07-AAS931#001
+      valueType: xs:string
+    - description:
+      - language: en
+        text: " Note: country codes defined accord. to ISO 3166-1. Recommendation:\
+          \ property declaration as MLP is required by its semantic definition. As\
+          \ the property value is language independent, users are recommended to provide\
+          \ maximal 1 string in any language of the user\u2019s choice."
+      idShort: NationalCode
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO134#002
+        type: ExternalReference
+      value:
+      - language: en
+        text: DE
+    - description:
+      - language: en
+        text: 'Note: language codes defined accord. to ISO 639-1. Note: as per ECLASS
+          definition, Expression and representation of thoughts, information, feelings,
+          ideas through characters.'
+      idShort: Language
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Language
+        type: ExternalReference
+      value: de
+      valueType: xs:string
+    - description:
+      - language: en
+        text: "Note: notation accord. to ISO 8601 Note: for time in UTC the zone designator\
+          \ \u201CZ\u201D is to be used"
+      idShort: TimeZone
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/TimeZone
+        type: ExternalReference
+      value: Z
+      valueType: xs:string
+    - idShort: CityTown
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO132#002
+        type: ExternalReference
+      value:
+      - language: de
+        text: Musterstadt
+    - idShort: Company
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAW001#001
+        type: ExternalReference
+      value:
+      - language: en
+        text: ABC Company
+    - idShort: Department
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO127#003
+        type: ExternalReference
+      value:
+      - language: de
+        text: Vertrieb
+    - idShort: Phone
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Phone
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: "Recommendation: property declaration as MLP is required by its semantic\
+            \ definition. As the property value is language independent, users are\
+            \ recommended to provide maximal 1 string in any language of the user\u2019\
+            s choice."
+        idShort: TelephoneNumber
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO136#002
+          type: ExternalReference
+        value:
+        - language: en
+          text: '+491234567890'
+      - description:
+        - language: en
+          text: ' enumeration: 0173-1#07-AAS754#001 (office), 0173-1#07-AAS755#001
+            (office mobile), 0173-1#07-AAS756#001 (secretary), 0173-1#07-AAS757#001
+            (substitute), 0173-1#07-AAS758#001 (home), 0173-1#07-AAS759#001 (private
+            mobile)'
+        idShort: TypeOfTelephone
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO137#003
+          type: ExternalReference
+        value: 0173-1#07-AAS754#001
+        valueType: xs:string
+      - idShort: AvailableTime
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/AvailableTime/
+          type: ExternalReference
+        value:
+        - language: de
+          text: "Montag \u2013 Freitag 08:00 bis 16:00"
+    - idShort: Fax
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAQ834#005
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: "Recommendation: property declaration as MLP is required by its semantic\
+            \ definition. As the property value is language independent, users are\
+            \ recommended to provide maximal 1 string in any language of the user\u2019\
+            s choice."
+        idShort: FaxNumber
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO195#002
+          type: ExternalReference
+        value:
+        - language: en
+          text: '+491234567890'
+      - description:
+        - language: en
+          text: 'enumeration: 0173-1#07-AAS754#001 (office), 0173-1#07-AAS756#001
+            (secretary), 0173-1#07-AAS758#001 (home)'
+        idShort: TypeOfFaxNumber
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO196#003
+          type: ExternalReference
+        value: 0173-1#07-AAS754#001
+        valueType: xs:string
+    - idShort: Email
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAQ836#005
+        type: ExternalReference
+      value:
+      - idShort: EmailAddress
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO198#002
+          type: ExternalReference
+        value: email@muster-ag.de
+        valueType: xs:string
+      - description:
+        - language: en
+          text: "Recommendation: property declaration as MLP is required by its semantic\
+            \ definition. As the property value is language independent, users are\
+            \ recommended to provide maximal 1 string in any language of the user\u2019\
+            s choice."
+        idShort: PublicKey
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO200#002
+          type: ExternalReference
+        value:
+        - language: en
+          text: PGPKEY-12345
+      - description:
+        - language: en
+          text: 'enumeration: 0173-1#07-AAS754#001 (office), 0173-1#07-AAS756#001
+            (secretary), 0173-1#07-AAS757#001 (substitute), 0173-1#07-AAS758#001 (home)'
+        idShort: TypeOfEmailAddress
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO199#003
+          type: ExternalReference
+        value: 0173-1#07-AAS754#001
+        valueType: xs:string
+      - idShort: TypeOfPublicKey
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO201#002
+          type: ExternalReference
+        value:
+        - language: en
+          text: PGP
+    - idShort: IPCommunication__00__
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/IPCommunication/
+        type: ExternalReference
+      value:
+      - idShort: AddressOfAdditionalLink
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ326#002
+          type: ExternalReference
+        valueType: xs:string
+      - idShort: TypeOfCommunication
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/1/0/ ContactInformations/ContactInformation/IPCommunication/TypeOfCommunication
+          type: ExternalReference
+        value: Chat
+        valueType: xs:string
+      - idShort: AvailableTime
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/AvailableTime/
+          type: ExternalReference
+        value:
+        - language: de
+          text: "Montag \u2013 Freitag 08:00 bis 16:00"
+    - idShort: Street
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO128#002
+        type: ExternalReference
+      value:
+      - language: de
+        text: "Musterstra\xDFe 1"
+    - description:
+      - language: en
+        text: "Recommendation: property declaration as MLP is required by its semantic\
+          \ definition. As the property value is language independent, users are recommended\
+          \ to provide maximal 1 string in any language of the user\u2019s choice."
+      idShort: Zipcode
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO129#002
+        type: ExternalReference
+      value:
+      - language: de
+        text: '12345'
+    - idShort: POBox
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO130#002
+        type: ExternalReference
+      value:
+      - language: en
+        text: PF 1234
+    - description:
+      - language: en
+        text: "Recommendation: property declaration as MLP is required by its semantic\
+          \ definition. As the property value is language independent, users are recommended\
+          \ to provide maximal 1 string in any language of the user\u2019s choice."
+      idShort: ZipCodeOfPOBox
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO131#002
+        type: ExternalReference
+      value:
+      - language: en
+        text: '12345'
+    - idShort: StateCounty
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO133#002
+        type: ExternalReference
+      value:
+      - language: de
+        text: Muster-Bundesland
+    - idShort: NameOfContact
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO205#002
+        type: ExternalReference
+      value:
+      - language: en
+        text: Doe
+    - idShort: FirstName
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO206#002
+        type: ExternalReference
+      value:
+      - language: en
+        text: John
+    - idShort: MiddleNames
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO207#002
+        type: ExternalReference
+      value:
+      - language: en
+        text: A.
+    - idShort: Title
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO208#003
+        type: ExternalReference
+      value:
+      - language: en
+        text: Mr.
+    - idShort: AcademicTitle
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO209#003
+        type: ExternalReference
+      value:
+      - language: en
+        text: Dr.
+    - idShort: FurtherDetailsOfContact
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO210#002
+        type: ExternalReference
+      value:
+      - language: en
+        text: Contact available weekdays only
+    - idShort: AddressOfAdditionalLink
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAQ326#002
+        type: ExternalReference
+      value: AddressOfAdditionalLink
+      valueType: xs:string

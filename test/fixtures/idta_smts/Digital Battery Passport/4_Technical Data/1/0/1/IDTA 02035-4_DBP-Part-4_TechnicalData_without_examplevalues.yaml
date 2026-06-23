@@ -1,0 +1,2413 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    defaultThumbnail:
+      contentType: image/png
+      path: /aasx/files/SMT_Vorlage_Deckblatt_CatenaX1_Part4_TechnicalData_page1.png
+    globalAssetId: https://admin-shell.io/idta/asset/digitalbatterypassport/TechnicalData/1/0
+  displayName:
+  - language: en
+    text: technical data for battery data aas
+  id: https://admin-shell.io/idta/aas/digitalbatterypassport/TechnicalData/1/0
+  idShort: TechnicalDataForBatteryDataAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/DigitalBatteryPassport/TechnicalData/1/0
+    type: ModelReference
+conceptDescriptions:
+- displayName:
+  - language: en
+    text: voltage nom
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: voltage the battery is rated for - NOM
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: voltage - NOM
+      shortName:
+      - language: en
+        text: VolNom
+  id: 0173-1#02-ABL588#001
+  idShort: Voltage_NOM
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL588#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: voltage max
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: voltage the battery is rated for - MAX
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: voltage - MAX
+      shortName:
+      - language: en
+        text: VolMax
+  id: 0173-1#02-ABL589#001
+  idShort: Voltage_MAX
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL589#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: voltage min
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: voltage the battery is rated for - MIN
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: voltage - MIN
+      shortName:
+      - language: en
+        text: VolMin
+  id: 0173-1#02-ABL587#001
+  idShort: Voltage_MIN
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL587#001
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: rated capacity
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: total number of ampere-hours (Ah) that can be withdrawn from a fully
+          charged battery under specific conditions
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: rated capacity
+      shortName:
+      - language: en
+        text: RatCap
+  id: 0173-1#02-ABL869#002
+  idShort: RatedCapacity
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL869#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: capacity fade
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: decrease over time and upon usage in the amount of charge that a battery
+          can deliver at the rated voltage, with respect to the original rated capacity
+          declared by the manufacturer
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: capacity fade
+      shortName:
+      - language: en
+        text: CapFad
+  id: 0173-1#02-ABL828#002
+  idShort: CapacityFade
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL828#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: certified usable battery energy
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: energy supplied by the battery from the beginning of the test procedure
+          used for certification until the applicable break-off criterion of the test
+          procedure used for certification is reached
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: certified usable battery energy (UBE certified)
+      shortName:
+      - language: en
+        text: CerUsaBatEne(ubCer
+  id: 0173-1#02-ABL829#002
+  idShort: CertifiedUsableBatteryEnergy
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL829#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: initial round trip energy efficiency
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: initial round trip energy efficiency means the ratio of the net energy
+          delivered by a battery during a discharge test to the total energy required
+          to restore the initial State of Charge by a standard charge
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: initial round trip energy efficiency
+      shortName:
+      - language: en
+        text: IniRouTriEneEff
+  id: 0173-1#02-ABL833#002
+  idShort: InitialRoundTripEnergyEfficiency
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL833#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: round trip energy efficiency at 50 percent of cycle life
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: round trip energy efficiency at 50% of cycle-life and measured at 50%
+          of cycle life as determined in a pre-use standardized measurement
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: round trip energy efficiency at 50% of cycle life
+  id: 0173-1#02-ABL866#002
+  idShort: RoundTripEnergyEfficiencyAt50PercentOfCycleLife
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL866#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: energy round trip efficiency fade
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: decrease of round trip energy efficiency as percentage, calculated from
+          remaining and initial round trip energy efficiency
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: round trip energy efficiency fade
+      shortName:
+      - language: en
+        text: RouTriEneEffFad
+  id: 0173-1#02-ABL827#002
+  idShort: EnergyRoundTripEfficiencyFade
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL827#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: initial self discharging rate
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: initial self-discharge in % of capacity per unit of time in defined
+          conditions (temperature range etc) as pre-use metric
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: initial self-discharging rate
+      shortName:
+      - language: en
+        text: IniSelDisRat
+  id: 0173-1#02-ABL834#002
+  idShort: InitialSelfDischargingRate
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL834#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: initial internal resistance at battery cell level
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: measure of a battery cell's opposition to current flow at the beginning
+          of its operational life, affecting its performance, efficiency, and heat
+          generation (internal resistance means the absolute value of the quotient
+          of the voltage drop between the terminals by the electric current increase
+          in the battery circuit during a current pulse)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: initial internal resistance at battery cell level
+  id: 0173-1#02-ABL844#002
+  idShort: InitialInternalResistanceAtBatteryCellLevel
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL844#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: initial internal resistance at battery pack level
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: measure of opposition to current flow in an entire battery pack at the
+          start of its operational life, affecting overall performance, efficiency,
+          and heat generation (internal resistance means the absolute value of the
+          quotient of the voltage drop between the terminals by the electric current
+          increase in the battery circuit during a current pulse)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: initial internal resistance at battery pack level
+  id: 0173-1#02-ABL846#002
+  idShort: InitialInternalResistanceAtBatteryPackLevel
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL846#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: initial internal resistance at battery module level
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: initial internal resistance means the absolute beginning value of the
+          quotient of the voltage drop between the terminals by the electric current
+          increase in the battery circuit during a current pulse
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: initial internal resistance at battery module level
+  id: 0173-1#02-ABL832#002
+  idShort: InitialInternalResistanceAtBatteryModuleLevel
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL832#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: internal resistance increase at battery pack level
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: increase of internal resistance in % as calculated from current and
+          initial values (calculated from initial and current internal resistance
+          on battery pack level)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: internal resistance increase at battery cell level
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#internalResistanceIncreaseAtBatteryPackLevel
+  idShort: internalResistanceIncreaseAtBatteryPackLevel
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: maximum permitted battery power
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: maximum permitted power the battery is rated for, includes the data
+          relevant for power limits
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: maximum permitted battery power
+      shortName:
+      - language: en
+        text: MaxPerBatPow
+  id: 0173-1#02-ABL843#002
+  idShort: MaximumPermittedBatteryPower
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL843#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: power capability fade
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: power capability at 80% and 20% state of charge (as defined in Battery
+          Regulation Annex IV Part B)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: power capability fade
+      shortName:
+      - language: en
+        text: PowCapFad
+  id: 0173-1#02-ABL852#002
+  idShort: PowerCapabilityFade
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL852#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: original power capability
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'List of pre-use power capabilities (definition of power capability
+          as given in Battery Regulation).
+
+
+          Power capability shall be measured at reference conditions, which must include
+          measurements at 80% and 20% state of charge for EV and industrial batteries.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.3.2'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: original power capability
+      shortName:
+      - language: en
+        text: OriPowCap
+  id: 0173-1#02-ABL853#002
+  idShort: OriginalPowerCapability
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: temperature range idle state lower boundary
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: lower boundary of the surrounding temperature range, which the battery
+          can safely withstand
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: temperature range idle state (lower boundary)
+      shortName:
+      - language: en
+        text: TemRanIdlSta(loBou
+  id: 0173-1#02-ABL842#002
+  idShort: TemperatureRangeIdleState_LowerBoundary
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL842#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: temperature range idle state upper boundary
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: upper boundary of the surrounding temperature range, which the battery
+          can safely withstand
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: temperature range idle state (upper boundary)
+      shortName:
+      - language: en
+        text: TemRanIdlSta(upBou
+  id: 0173-1#02-ABL871#002
+  idShort: TemperatureRangeIdleState_UpperBoundary
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL871#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: capacity threshold for exhaustion
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: interpreted as minimum percentage of rated capacity, above which the
+          battery is still considered operational as EV battery in its current life.
+          The value has to be provided by the economic operator. This metric may serve
+          as indicator for a necessary end of current life as EV and may be understood
+          in the context of warranty.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: capacity threshold for exhaustion
+      shortName:
+      - language: en
+        text: CapThrForExh
+  id: 0173-1#02-ABL838#002
+  idShort: CapacityThresholdForExhaustion
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-ABL838#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery category
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Categories relevant for the battery passport: LMT battery, electric
+          vehicle battery, stationary or other industrial battery >2kWh.
+
+
+          DIN DKE Spec chapter reference: 6.1.3.5'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: BatteryCategory
+      shortName:
+      - language: en
+        text: batteryCategory
+      valueList:
+        valueReferencePairs:
+        - value: lmt
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#BatteryCategoryEnum:_lmt4ed46f76
+            type: ExternalReference
+        - value: ev
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#BatteryCategoryEnum:_ev67d35554
+            type: ExternalReference
+        - value: industrial
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#BatteryCategoryEnum:_industrial8ff09c47
+            type: ExternalReference
+        - value: stationary
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#BatteryCategoryEnum:_stationarye3f7fc13
+            type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#batteryCategory
+  idShort: batteryCategory
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery mass
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: 'Mass of the entire battery in kilograms. Voluntary: if the battery
+          is defined on pack or module level: also weight of the modules and/or cells.
+
+
+          DIN DKE Spec chapter reference: 6.1.3.6'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: battery mass
+      shortName:
+      - language: en
+        text: batteryMass
+      unit: kilogram
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#kilogram
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#batteryMass
+  idShort: batteryMass
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-AAF040#010
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: internal resistance increase at battery module level
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_MEASURE
+      definition:
+      - language: en
+        text: Internal resistance increase at battery module level.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: internal resistance increase at battery module level
+      unit: percent
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#initialInternalResistanceAtBatteryModuleLevel
+  idShort: internalResistanceIncreaseAtBatteryModuleLevel
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: internal resistance increase at battery cell level
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_MEASURE
+      definition:
+      - language: en
+        text: Internal resistance increase at battery cell level.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: internal resistance increase at battery cell level
+      unit: percent
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#internalResistanceIncreaseAtBatteryCellLevel
+  idShort: internalResistanceIncreaseAtBatteryCellLevel
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: power capability at
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Power capability.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: power capability
+      shortName:
+      - language: en
+        text: powerCapabilityAt
+      unit: watt
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#watt
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#powerCapabilityAt
+  idShort: powerCapabilityAt
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: at so c
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Power capability shall be measured at reference conditions, which must
+          include measurements at 80% and 20% state of charge for EV and industrial
+          batteries.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: state of charge (SoC) in percent
+      shortName:
+      - language: en
+        text: atSoC
+      unit: percent
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#atSoC
+  idShort: atSoC
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: expected lifetime
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: 'The battery passport must include information about the expected battery
+          lifetime in calendar years.
+
+
+          The update interval must be upon placement on the market and upon change
+          of the battery status.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.6.2'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: expected lifetime in calendar years
+      shortName:
+      - language: en
+        text: expectedLifetime
+      unit: year
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#year
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#expectedLifetime
+  idShort: expectedLifetime
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: expected number of cycles
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: 'Expected battery lifetime expressed in cycles.
+
+          The exception for non-cycle applications in Article 10 appears sensible,
+          but is not included in the Annex XIII provision.
+
+          The data attribute is defined by measurement conditions of the cycle-life
+          test such as the C-Rate (see below) and the depth of discharge in the cycle-life
+          test
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.6.3'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: expected number of cycles
+      unit: cycle
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#cycle
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#expectedNumberOfCycles
+  idShort: expectedNumberOfCycles
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: power capability ratio
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: "The nominal battery power is the suitable approximate value of the\
+          \ power capability used to designate or identify the battery, while the\
+          \ battery energy is determined in reference conditions to be defined.\n\
+          \   \n   DIN DKE Spec 99100 chapter reference: 6.7.3.6\n   "
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: power capability ratio
+      unit: percent
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#percent
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#powerCapabilityRatio
+  idShort: powerCapabilityRatio
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: general information
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: General information, for example ordering and manufacturer information.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: general information
+      shortName:
+      - language: en
+        text: generalInformation
+  id: 0173-1#02-ABK161#002/0173-1#01-AHX838#002
+  idShort: generalInformation
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: c rate life cycle test
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: 'The C-rate should be provided separately for both the charge and discharge
+          of the battery, if applicable.
+
+
+          The exception for non-cycle applications as mentioned in "Expected lifetime:
+          Number of charge-discharge cycles" should apply to this data attribute as
+          well.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.6.6'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: C-rate life cycle test
+      shortName:
+      - language: en
+        text: cRateLifeCycleTest
+      unit: C
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#cRateLifeCycleTest
+  idShort: cRateLifeCycleTest
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: 'reference test for ''Expected lifetime: Number of charge-discharge cycles'''
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: "The battery passport must include information about the expected battery\
+          \ lifetime expressed in cycles, and reference test used. \n\nDIN DKE Spec\
+          \ 99100 chapter reference: 6.7.6.5"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: 'reference test for ''Expected lifetime: Number of charge-discharge
+          cycles'''
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#cycleLifeReferenceTest
+  idShort: cycleLifeReferenceTest
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Document identifyer
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: alphanumeric character sequence uniquely identifying a document
+      - language: de
+        text: 'alphanumerische Zeichenfolge, die ein Dokument eindeutig identifiziert '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DocumentIdentifier
+      - language: be
+        text: Dokumentennummer
+      shortName:
+      - language: en
+        text: DocNumber
+      - language: de
+        text: DokNummer
+  id: 0173-1#02-AAO099#004
+  idShort: DocumentIdentifier
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: warranty period
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'The battery passport must include information about the period for
+          which the commercial warranty applies.
+
+
+          DIN DKE Spec chapter reference: 6.1.3.4
+
+
+          The format shall be provided in ISO 8601 Notation for duration'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: warranty period
+      shortName:
+      - language: en
+        text: warrantyPeriod
+      unit: month
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:org.eclipse.esmf.samm:unit:2.1.0#month
+        type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.1#warrantyPeriod
+  idShort: warrantyPeriod
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: identifier of the manufacturer
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: "A battery passport must include information identifying the manufacturer.\n\
+          \n DIN DKE Spec 99100 chapter reference: 6.1.2.4"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: identifier of the manufacturer
+      shortName:
+      - language: en
+        text: manufacturerIdenti
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#manufacturerIdentifier
+  idShort: manufacturerIdentifier
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery characteristics
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Individual battery characteristics based on DIN DKE SPEC 99100.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: battery characteristics
+      shortName:
+      - language: en
+        text: technicalPropertyA
+  id: 0173-1#02-ABK163#002
+  idShort: technicalPropertyAreas
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: warranty information
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: " The battery passport must include information about the period for\
+          \ which the commercial warranty applies.\n \n DIN DKE Spec chapter reference:\
+          \ 6.1.3.4\n"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: warranty information
+      shortName:
+      - language: en
+        text: warrantyInformatio
+  id: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.1#warrantyInformation
+  idShort: warrantyInformation
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: IDTA-02003-2-0
+    version: '1'
+  description:
+  - language: en
+    text: Technical data of the battery.
+  displayName:
+  - language: en
+    text: technical data
+  id: https://admin-shell.io/idta/SubmodelTemplate/DigitalBatteryPassport/TechnicalData/1/0
+  idShort: TechnicalData
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: https://admin-shell.io/idta/digitalbatterypassport/TechnicalData/1/0
+    type: ExternalReference
+  submodelElements:
+  - idShort: GeneralInformation
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABK161#002/0173-1#01-AHX838#002
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#generalInformation
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      description:
+      - language: en
+        text: 'Legally valid designation of the natural or judicial body which is
+          directly responsible for the design, production, packaging and labeling
+          of a product in respect to its being brought into the market.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.1.2.4 c) '
+      idShort: ManufacturerName
+      modelType: Property
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+          type: ExternalReference
+        type: ExampleValue
+        value: Example Company
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO677#004
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-AAO677-004
+        type: ExternalReference
+      - keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.generic.technical_data:2.0.0#manufacturerName
+        type: ExternalReference
+      valueType: xs:string
+    - contentType: image/png
+      description:
+      - language: en
+        text: Imagefile for logo of manufacturer provided in common format (.png,
+          .jpg).
+      idShort: CompanyLogo
+      modelType: File
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI776#002
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABI776-002
+        type: ExternalReference
+      - keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.generic.technical_data:2.0.0#companyLogo
+        type: ExternalReference
+    - idShort: ManufacturerIdentifier
+      modelType: Property
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#manufacturerIdentifier
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: "A battery passport must include the battery category.\n\nThe battery\
+          \ category must be provided on the battery label.\n\nThe battery must be\
+          \ categorised by its intended use in (string values):\n- \"lmt\"\n- \"ev\"\
+          \ \n- \"industrial\", or\n- \"stationary\"\n\nDIN DKE Spec 99100 chapter\
+          \ reference: 6.1.3.5\n\n"
+      idShort: BatteryCategory
+      modelType: Property
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#batteryCategory
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAR724#007
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      idShort: BatteryMass
+      modelType: Property
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: ConceptDescription
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#batteryMass
+        type: ModelReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAF040#010
+        type: ExternalReference
+      valueType: xs:float
+    - description:
+      - language: en
+        text: List for image file(s) for associated product provided in common format
+          (.png, .jpg).
+      idShort: ProductImages
+      modelType: SubmodelElementList
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABM220#001
+        type: ExternalReference
+      semanticIdListElement:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABM220#001/0173-1#01-AHY911#001
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABM220-001
+        type: ExternalReference
+      - keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.generic.technical_data:2.0.0#productImages
+        type: ExternalReference
+      typeValueListElement: File
+      value:
+      - contentType: image/png
+        description:
+        - language: en
+          text: Image file for associated product provided in common format (.png,
+            .jpg).
+        idShort: ProductImage
+        modelType: File
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABM220#001/0173-1#01-AHY911#001
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.shared:3.1.0#ResourceWithContentType
+          type: ExternalReference
+    - description:
+      - language: en
+        text: warranty information
+      idShort: WarrantyInformation
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.1#warrantyInformation
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO677#004
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: warranty period
+        idShort: WarrantyPeriod
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.1#warrantyPeriod
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAX540#004
+          type: ExternalReference
+        valueType: xs:string
+  - idShort: TechnicalPropertyAreas
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABK163#002
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/0173-1-02-ABK163-002
+      type: ExternalReference
+    - keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#technicalPropertyAreas
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: 'Information on battery capacity, energy and voltage.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.2'
+      idShort: CapacityEnergyVoltage
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#capacityEnergyVoltage
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'voltage - NOM
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.2.11'
+        idShort: NominalVoltage
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL588#001
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#nominalVoltage
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'voltage - MIN
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.2.9'
+        idShort: MinVoltage
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL587#001
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#minimumVoltage
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'voltage - MAX
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.2.10'
+        idShort: MaxVoltage
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL589#001
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#maximumVoltage
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'rated capacity
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.2.2'
+        idShort: RatedCapacity
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL869#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#ratedCapacity
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'capacity fade
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.2.4'
+        idShort: CapacityFade
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL828#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#capacityFade
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'Certified usable battery energy (UBE certified)
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.2.5'
+        idShort: CertifiedUsableBatteryEnergy
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL829#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#ratedEnergy
+          type: ExternalReference
+        valueType: xs:float
+    - description:
+      - language: en
+        text: 'Information regarding round trip energy efficiency.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.4'
+      idShort: RoundTripEnergyEfficiency
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#roundTripEnergyEfficiency
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'initial round trip energy efficiency
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.4.2'
+        idShort: InitialRoundTripEnergyEfficiency
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL833#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#initialRoundTripEnergyEfficiency
+          type: ExternalReference
+        valueType: xs:integer
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'round trip energy efficiency at 50% of cycle life
+
+
+            DIN DKE Spec 99100 chapter reference:  6.7.4.3'
+        idShort: RoundTripEnergyEfficiencyAt50PercentOfCycleLife
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL866#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#roundTripEfficiencyAt50PercentCycleLife
+          type: ExternalReference
+        valueType: xs:integer
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'round trip energy efficiency fade
+
+
+            DIN DKE Spec 99100 chapter reference:  6.7.4.5'
+        idShort: EnergyRoundTripEfficiencyFade
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL827#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#energyRoundTripEfficiencyFade
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'initial self-discharging rate
+
+
+            DIN DKE Spec 99100 chapter reference:  6.7.4.6'
+        idShort: InitialSelfDischargingRate
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL834#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#initialSelfDischargingRate
+          type: ExternalReference
+        valueType: xs:integer
+    - description:
+      - language: en
+        text: 'Data elements regarding internal resistance and electrochemical impedance.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.5
+
+
+          '
+      idShort: Resistance
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#resistance
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'Internal battery cell and pack resistance - Internal resistance (in
+            Ohm)
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.5.2'
+        idShort: InitialInternalResistanceOnBatteryCellLevel
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL844#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#initialInternalResistanceOfBatteryCell
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: "Initial (Pre-Use) internal resistance on battery pack level. \n\n\
+            DIN DKE Spec 99100 chapter reference: 6.7.5.2"
+        idShort: InitialInternalResistanceOnBatteryPackLevel
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL846#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#initialInternalResistanceOfBatteryPack
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'Initial internal resistance on battery module level
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.5.2'
+        idShort: InitialInternalResistanceOnBatteryModuleLevel
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL832#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#initialInternalResistanceOfBatteryModule
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'initial internal resistance on battery cell level
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.5.3'
+        idShort: InternalResistanceIncreaseOfBatteryCellLevel
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#internalResistanceIncreaseOfBatteryCell
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL831#002
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'initial internal resistance on battery pack level
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.5.3'
+        idShort: InternalResistanceIncreaseOfBatteryPackLevel
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#internalResistanceIncreaseOfBatteryPack
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL831#001
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        idShort: InternalResistanceIncreaseOfBatteryModuleLevel
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#initialInternalResistanceOfBatteryModule
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL836#001
+          type: ExternalReference
+        valueType: xs:float
+    - description:
+      - language: en
+        text: 'Information regarding power capability.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.3'
+      idShort: PowerCapability
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#powerCapability
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'maximum permitted battery power
+
+
+            DIN DKE Spec 99100 chapter reference:  6.7.3.5'
+        idShort: MaximumPermittedBatteryPower
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL843#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#maximumPermittedBatteryPower
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'Power fade
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.3.4'
+        idShort: PowerFade
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL852#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#powerFade
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        idShort: RatioNorminalBatteryPowerAndBatteryEnergy
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#powerCapabilityRatio
+          type: ExternalReference
+        valueType: xs:float
+      - idShort: OriginalPowerCapability
+        modelType: SubmodelElementList
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL853#002
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#PowerCapabilityAt
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#originalPowerCapability
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: 'Power capability measured at a reference condition, for example
+              at 80% or 20% state of charge (SoC).
+
+
+              DIN DKE Spec 99100 chapter reference: 6.7.3.2'
+          idShort: PowerCapabilityAt
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#PowerCapabilityAt
+            type: ExternalReference
+          value:
+          - idShort: atSoc
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#atSoC
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABL821#001
+              type: ExternalReference
+            valueType: xs:unsignedInt
+          - idShort: powerCapabilityAt
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#powerCapabilityAt
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABL853#001
+              type: ExternalReference
+            valueType: xs:float
+    - description:
+      - language: en
+        text: 'Information regarding temperature conditions.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.7'
+      idShort: Temperature
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#temperature
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'temperature range idle state (lower boundary)
+
+
+            DIN DKE Spec 99100 chapter reference:  6.7.7.3'
+        idShort: TemperatureRangeIdleState_LowerBoundary
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL842#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#temperatureRangeIdleStateLowerBoundary
+          type: ExternalReference
+        valueType: xs:float
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'temperature range idle state (upper boundary)
+
+
+            DIN DKE Spec 99100 chapter reference: 6.7.7.4'
+        idShort: TemperatureRangeIdleState_UpperBoundary
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL871#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#temperatureRangeIdleStateUpperBoundary
+          type: ExternalReference
+        valueType: xs:float
+    - description:
+      - language: en
+        text: 'Information regarding battery lifetime.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.7.6'
+      idShort: Lifetime
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#lifetime
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+        type: ExternalReference
+      value:
+      - idShort: ExpectedLifetimeInCalendarYears
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#expectedLifetime
+          type: ExternalReference
+        valueType: xs:unsignedInt
+      - idShort: ExpectedNumberOfCycles
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#expectedNumberOfCycles
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL830#001
+          type: ExternalReference
+        valueType: xs:unsignedInt
+      - category: PARAMETER
+        description:
+        - language: en
+          text: 'interpreted as minimum percentage of rated capacity, above which
+            the battery is still considered operational as EV battery in its current
+            life. The value has to be provided by the economic operator. This metric
+            may serve as indicator for a necessary end of current life as EV and may
+            be understood in the context of warranty.
+
+
+            DIN DKE Spec 99100 chapter reference:  6.7.6.9'
+        displayName:
+        - language: en
+          text: capacity threshold for exhaustion
+        idShort: CapacityThresholdExhaustion
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: ConceptDescription
+            value: 0173-1#02-ABL838#002
+          type: ModelReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#capacityThresholdForExhaustion
+          type: ExternalReference
+        valueType: xs:float
+      - description:
+        - language: en
+          text: "This data attribute is a measurement parameter for \u201CExpected\
+            \ lifetime: Number of charge-discharge cycles\u201D: Applied charge and\
+            \ discharge rate in terms of rated capacity (C-rate) of relevant cycle-life\
+            \ reference test.\n\nDIN DKE Spec 99100 chapter reference:  6.7.6.6"
+        idShort: CRateOfRelevantCycleLifeTest
+        modelType: Property
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#cRateLifeCycleTest
+          type: ExternalReference
+        valueType: xs:decimal
+  supplementalSemanticIds:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#01-AHX837#002
+    type: ExternalReference
+  - keys:
+    - type: GlobalReference
+      value: urn:samm:io.admin-shell.idta.batterypass.technical_data:1.0.0#TechnicalData
+    type: ExternalReference

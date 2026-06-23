@@ -1,0 +1,835 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: http://admin-shell.io/idta/asset/ControlComponentType/1/0
+  id: http://admin-shell.io/idta/aas/ControlComponentType/1/0
+  idShort: ControlComponentTypeAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: http://admin-shell.io/idta/SubmodelTemplate/ControlComponentType/1/0
+    type: ModelReference
+conceptDescriptions:
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Skills
+      shortName:
+      - language: en
+        text: Skills
+  id: https://admin-shell.io/idta/ControlComponent/Skills/1/0
+  idShort: Skills
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Skill
+      shortName:
+      - language: en
+        text: Skill
+  id: https://admin-shell.io/idta/ControlComponent/Skill/1/0
+  idShort: Skill
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Skill Name
+      shortName:
+      - language: en
+        text: Name
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Name/1/0
+  idShort: Name
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DisplayName
+      shortName:
+      - language: en
+        text: DisplayName
+  id: https://admin-shell.io/idta/ControlComponent/Skill/DisplayName/1/0
+  idShort: DisplayName
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Disabled
+      shortName:
+      - language: en
+        text: Disabled
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Disabled/1/0
+  idShort: Disabled
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Modes
+      shortName:
+      - language: en
+        text: Modes
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Modes/1/0
+  idShort: Modes
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Mode
+      shortName:
+      - language: en
+        text: Mode
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Mode/1/0
+  idShort: Mode
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Parameters
+      shortName:
+      - language: en
+        text: Parameters
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Parameters/1/0
+  idShort: Parameters
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Parameter
+      shortName:
+      - language: en
+        text: Parameter
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/1/0
+  idShort: Parameter
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Parameter Name
+      shortName:
+      - language: en
+        text: Name
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/Name/1/0
+  idShort: Name
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Parameter Direction
+      shortName:
+      - language: en
+        text: Direction
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/Direction/1/0
+  idShort: Direction
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Parameter Type
+      shortName:
+      - language: en
+        text: Type
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/Type/1/0
+  idShort: Type
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Values
+      shortName:
+      - language: en
+        text: Values
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/Values/1/0
+  idShort: Values
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Errors
+      shortName:
+      - language: en
+        text: Errors
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Errors/1/0
+  idShort: Errors
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Uses
+      shortName:
+      - language: en
+        text: Uses
+  id: https://admin-shell.io/idta/ControlComponent/Skill/Uses/1/0
+  idShort: Uses
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Control Componen Type
+      shortName:
+      - language: en
+        text: Type
+  id: https://admin-shell.io/idta/ControlComponent/Type/1/0
+  idShort: Type
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Interfaces
+      shortName:
+      - language: en
+        text: Interfaces
+  id: https://admin-shell.io/idta/ControlComponent/Type/Interfaces/1/0
+  idShort: Interfaces
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Interface
+      shortName:
+      - language: en
+        text: Interface
+  id: https://admin-shell.io/idta/ControlComponent/Type/Interface/1/0
+  idShort: Interface
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Errors
+      shortName:
+      - language: en
+        text: Errors
+  id: https://admin-shell.io/idta/ControlComponent/Type/Errors/1/0
+  idShort: Errors
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ErrorCode
+      shortName:
+      - language: en
+        text: ErrorCode
+  id: https://admin-shell.io/idta/ControlComponent/Type/ErrorCode/1/0
+  idShort: ErrorCode
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Control Component Instance
+      shortName:
+      - language: en
+        text: Instance
+  id: https://admin-shell.io/idta/ControlComponent/Instance/1/0
+  idShort: Instance
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Instance Endpoints
+      shortName:
+      - language: en
+        text: Endpoints
+  id: https://admin-shell.io/idta/ControlComponent/Instance/Endpoints/1/0
+  idShort: Endpoints
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Instance Endpoint
+      shortName:
+      - language: en
+        text: Endpoint
+  id: https://admin-shell.io/idta/ControlComponent/Instance/Endpoint/1/0
+  idShort: Endpoint
+  modelType: ConceptDescription
+- administration:
+    revision: '0'
+    version: '1'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Instance Type
+      shortName:
+      - language: en
+        text: Type
+  id: https://admin-shell.io/idta/ControlComponent/Instance/Type/1/0
+  idShort: Type
+  modelType: ConceptDescription
+submodels:
+- id: http://admin-shell.io/idta/SubmodelTemplate/ControlComponentType/1/0
+  idShort: ControlComponentType
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: http://admin-shell.io/idta/ControlComponent/Type/1/0
+    type: ModelReference
+  submodelElements:
+  - description:
+    - language: en
+      text: Collection of references to control interfaces supported by the component
+        type, e.g. to elements of the Interface Metadata SMC of the Asset Interface
+        Description submodel, the MTP submodel or OPC UA Server Datasheet submodel.
+    idShort: Interfaces
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      type: Multiplicity
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/ControlComponent/Type/Interfaces/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: 'Reference to a single control interface. '
+      idShort: Interface
+      modelType: ReferenceElement
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToMany
+        valueType: xs:string
+      - kind: ConceptQualifier
+        type: PresetIdShort
+        value: To be filled; normally same as idShort, might be with {00}
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/ControlComponent/Type/Interface/1/0
+        type: ExternalReference
+  - description:
+    - language: en
+      text: Collection of skills offered by the component type
+    idShort: Skills
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      type: Multiplicity
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/ControlComponent/Skills/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: Contains the basic information to call (request the execution of) a
+          skill, e.g. its signature
+      idShort: Skill
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        type: PresetIdShort
+        value: To be filled; normally same as idShort, might be with {00}
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/ControlComponent/Skill/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Name used to select the skill via its interface.
+        idShort: Name
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/ControlComponent/Skill/Name/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Name to display the skill, e.g. in an HMI or GUI.
+        idShort: DisplayName
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/ControlComponent/Skill/DisplayName/1/0
+          type: ExternalReference
+      - description:
+        - language: en
+          text: Boolean property that defines if the skill is (currently) disabled,
+            e.g. not licensed, tested, suitable.
+        idShort: Disabled
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/ControlComponent/Skill/Disabled/1/0
+          type: ExternalReference
+        valueType: xs:boolean
+      - description:
+        - language: en
+          text: Collection of operation, operating, operational or execution modes
+            (depending on the standard), in which the skill is available/allowed to
+            execute.
+        idShort: Modes
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/ControlComponent/Skill/Modes/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Name of the operation, operating, operational or execution modes
+              (depending on the standard), in which the skill is available/allowed
+              to execute.
+          idShort: Mode
+          modelType: Property
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: OneToMany
+            valueType: xs:string
+          - kind: ConceptQualifier
+            type: PresetIdShort
+            value: To be filled; normally same as idShort, might be with {00}
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/ControlComponent/Skill/Mode/1/0
+            type: ExternalReference
+          valueType: xs:string
+      - description:
+        - language: en
+          text: Collection of parameters used for the configuration of the skill.
+        idShort: Parameters
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/ControlComponent/Skill/Parameters/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Parameter used for the configuration of the skill.
+          idShort: Parameter
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: ConceptQualifier
+            type: Multiplicity
+            value: ZeroToMany
+            valueType: xs:string
+          - kind: ConceptQualifier
+            type: PresetIdShort
+            value: To be filled; normally same as idShort, might be with {00}
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/1/0
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: Name of the parameter.
+            idShort: Name
+            modelType: Property
+            qualifiers:
+            - kind: ConceptQualifier
+              type: Multiplicity
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/Name/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - description:
+            - language: en
+              text: 'Indicates whether the parameter is an input (In) or an output
+                (Out) of the skill. An InOut parameter can be set from outside and
+                can also be changed from skill itself. '
+            idShort: Direction
+            modelType: Property
+            qualifiers:
+            - kind: ConceptQualifier
+              type: Multiplicity
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/Direction/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - description:
+            - language: en
+              text: 'Data type as string used to interpret the parameter. '
+            idShort: Type
+            modelType: Property
+            qualifiers:
+            - kind: ConceptQualifier
+              type: Multiplicity
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/Type/1/0
+              type: ExternalReference
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Collection of properties of the accepted values that the parameter
+                may take.
+            idShort: Values
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: ConceptQualifier
+              type: Multiplicity
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/ControlComponent/Skill/Parameter/Values/1/0
+              type: ExternalReference
+      - description:
+        - language: en
+          text: Collection of references to the error codes of the component that
+            may be triggered by this skill.
+        idShort: Errors
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/ControlComponent/Skill/Errors/1/0
+          type: ExternalReference
+      - description:
+        - language: en
+          text: Collection of references to other skills, that this skill uses.
+        idShort: Uses
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: ConceptQualifier
+          type: Multiplicity
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/ControlComponent/Skill/Uses/1/0
+          type: ExternalReference
+  - description:
+    - language: en
+      text: Collection of all possible error codes that may appear in components of
+        this type.
+    idShort: Errors
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      type: Multiplicity
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/ControlComponent/Type/Errors/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: Semantic description of the error code in multiple languages
+      idShort: ErrorCode
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: ConceptQualifier
+        type: Multiplicity
+        value: ZeroToMany
+        valueType: xs:string
+      - kind: ConceptQualifier
+        type: PresetIdShort
+        value: To be filled; normally same as idShort, might be with {00}
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/ControlComponent/Type/ErrorCode/1/0
+        type: ExternalReference
+      value:
+      - language: en
+        text: Pressure Loss

@@ -1,0 +1,1143 @@
+assetAdministrationShells:
+- administration:
+    revision: '0'
+    version: '1'
+  assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/MaterialCompositionForDBPAAS/1/0
+  displayName:
+  - language: en
+    text: material composition for dbpaas
+  id: https://admin-shell.io/idta/aas/MaterialCompositionForDBPAAS/1/0
+  idShort: MaterialCompositionForDBPAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#MaterialComposition/submodel
+    type: ModelReference
+conceptDescriptions:
+- category: APPLICATION_CLASS
+  description:
+  - language: en
+    text: "Mandatory data: Battery chemistry; critical raw materials; materials used\
+      \ in the cathode, anode, and \nelectrolyte; hazardous substances; impact of\
+      \ substances on the environment and on human health or \nsafety."
+  displayName:
+  - language: en
+    text: material composition
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "Mandatory data: Battery chemistry; critical raw materials; materials\
+          \ used in the cathode, anode, and \nelectrolyte; hazardous substances; impact\
+          \ of substances on the environment and on human health or \nsafety."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: material composition
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#MaterialComposition
+  idShort: MaterialComposition
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: short name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Short name.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: short name
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#shortName
+  idShort: shortName
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: clear name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Clear name.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: clear name
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#clearName
+  idShort: clearName
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: impact
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Impact.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: impact
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#Impact
+  idShort: Impact
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery chemistry
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Composition of a product in general terms by specifying the cathode
+          and anode active material as well as electrolyte.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.5.2'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: product chemistry
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryChemistry
+  idShort: batteryChemistry
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: component name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of component.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: name
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#componentName
+  idShort: componentName
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: component ID
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identifier of the component.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Identifier of the component.
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#componentId
+  idShort: componentId
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery material location
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Battery component that relates to the material.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: location
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterialLocation
+  idShort: batteryMaterialLocation
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery material identifier
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Registration number of an international designation standard (CAS =
+          Chemical Abstracts Service) for chemical substances. For each chemical substance
+          registered in the CAS database (also biosequences, alloys, polymers) there
+          is a unique CAS number.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: identifier
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterialIdentifier
+  idShort: batteryMaterialIdentifier
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery material name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Clear name of Material.
+
+
+          Alphanumeric character string which describes the object.'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: name
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterialName
+  idShort: batteryMaterialName
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-AAN920#003
+    type: ExternalReference
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery material mass
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Weight of component material.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: weight
+      unit: gram
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterialMass
+  idShort: batteryMaterialMass
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: is critical raw material
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: BOOLEAN
+      definition:
+      - language: en
+        text: 'The battery passport must contain information on the critical raw materials
+          present in the battery.
+
+
+          The information on the critical raw materials must also be provided on the
+          battery label.
+
+          Per Annex VI, Part A(10), critical raw materials must be reported if present
+          in the battery in a concentration of more than 0,1 % weight by weight. '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: is critical raw material
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#isCriticalRawMaterial
+  idShort: isCriticalRawMaterial
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery material
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Material of battery.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: battery material
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#BatteryMaterial
+  idShort: BatteryMaterial
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: battery materials
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: '"Component materials used" (No. 17.a-c): Naming the materials (as a
+          composition of substances) in cathode, anode, electrolyte according to public
+          standards, including specification of the corresponding component (i.e.,
+          cathode, anode, or electrolyte). We suggest a reporting threshold of 0.1
+          % weight by weight.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.5.3-6.5.4'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: battery materials
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterials
+  idShort: batteryMaterials
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: hazardous substance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: '"Hazardous substance" (No 20.a-e): Name (agreed substance nomenclature,
+          e.g. IUPAC or chemical name) a hazardous substance (as ''any substance that
+          poses a threat to human health and the environment''). Suggested above 0.1
+          % weight by weight within each (sub-)component.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.5.4 - 6.5.6'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: hazardous substance
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#HazardousSubstance
+  idShort: HazardousSubstance
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: hazardous substance class
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Battery Regulation narrows reporting to substances falling under defined
+          hazard classes and categories of the CLP regulation.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: class
+      valueList:
+        valueReferencePairs:
+        - value: AcuteToxicity
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#AcuteToxicity
+            type: ExternalReference
+        - value: SkinCorrosionOrIrritation
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#SkinCorrosionOrIrritation
+            type: ExternalReference
+        - value: EyeDamageOrIrritation
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#EyeDamageOrIrritation
+            type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceClass
+  idShort: hazardousSubstanceClass
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: hazardous substance name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Clear name of hazardous substance.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: name
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceName
+  idShort: hazardousSubstanceName
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: hazardous substance concentration
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Concentration of hazardous substance.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: concentration
+      unit: percent
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceConcentration
+  idShort: hazardousSubstanceConcentration
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: hazardous substance impact
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Impact statements based on, e.g., REACH or GHS for all hazard classes
+          applicable to substances in the battery.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: impact
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceImpact
+  idShort: hazardousSubstanceImpact
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: hazardous substance location
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Hazardous substances (No. 19-23): Location on a (sub-)component-level
+          of all hazardous substances (as ''any substance that poses a threat to human
+          health and the environment''). Suggested via a unique identifier or nomenclature.'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: location
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceLocation
+  idShort: hazardousSubstanceLocation
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: hazardous substance identifier
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: CAS identifier of hazardous substance.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: identifier
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceIdentifier
+  idShort: hazardousSubstanceIdentifier
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: hazardous substances
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: '"Hazardous substances" (No 20.a-e): Name (agreed substance nomenclature,
+          e.g. IUPAC or chemical name) all hazardous substance (as ''any substance
+          that poses a threat to human health and the environment''). Suggested above
+          0.1 % weight by weight within each (sub-)component.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.5.4 - 6.5.6'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: hazardous substances
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstances
+  idShort: hazardousSubstances
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: acute toxicity
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: acute toxicity
+      value: AcuteToxicity
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#AcuteToxicity
+  idShort: AcuteToxicity
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: skin corrosion or irritation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: skin corrosion or irritation
+      value: SkinCorrosionOrIrritation
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#SkinCorrosionOrIrritation
+  idShort: SkinCorrosionOrIrritation
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: eye damage or irritation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: eye damage or irritation
+      value: EyeDamageOrIrritation
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#EyeDamageOrIrritation
+  idShort: EyeDamageOrIrritation
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta-02035-6
+    version: '1'
+  description:
+  - language: en
+    text: "Mandatory data: Battery chemistry; critical raw materials; materials used\
+      \ in the cathode, anode, and \nelectrolyte; hazardous substances; impact of\
+      \ substances on the environment and on human health or \nsafety."
+  displayName:
+  - language: en
+    text: material composition
+  id: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#MaterialComposition/submodel
+  idShort: MaterialComposition
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#MaterialComposition
+    type: ExternalReference
+  submodelElements:
+  - displayName:
+    - language: en
+      text: battery chemistry
+    idShort: BatteryChemistry
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryChemistry
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: short name
+      idShort: ShortName
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#shortName
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: en
+        text: clear name
+      idShort: ClearName
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#clearName
+        type: ExternalReference
+      valueType: xs:string
+  - displayName:
+    - language: en
+      text: battery materials
+    idShort: BatteryMaterials
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterials
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - displayName:
+      - language: en
+        text: battery material
+      idShort: BatteryMaterial
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: OneToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#BatteryMaterial
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: battery material location
+        idShort: BatteryMaterialLocation
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterialLocation
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: en
+            text: component name
+          idShort: ComponentName
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#componentName
+            type: ExternalReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: component ID
+          idShort: ComponentId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#componentId
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: en
+          text: battery material identifier
+        idShort: BatteryMaterialIdentifier
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterialIdentifier
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://www.cas.org/cas-data/cas-registry
+          type: ExternalReference
+        - keys:
+          - type: GlobalReference
+            value: urn:irdi:0173-1#02-ABH034#003
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: battery material name
+        idShort: BatteryMaterialName
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterialName
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:irdi:0173-1#02-AAN920#003
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: battery material mass
+        idShort: BatteryMaterialMass
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#batteryMaterialMass
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: en
+          text: is critical raw material
+        idShort: IsCriticalRawMaterial
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#isCriticalRawMaterial
+          type: ExternalReference
+        valueType: xs:boolean
+  - displayName:
+    - language: en
+      text: hazardous substances
+    idShort: HazardousSubstances
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstances
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - displayName:
+      - language: en
+        text: hazardous substance
+      idShort: HazardousSubstance
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#HazardousSubstance
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: hazardous substance class
+        idShort: HazardousSubstanceClass
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceClass
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: hazardous substance name
+        idShort: HazardousSubstanceName
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceName
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: hazardous substance concentration
+        idShort: HazardousSubstanceConcentration
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceConcentration
+          type: ExternalReference
+        valueType: xs:double
+      - displayName:
+        - language: en
+          text: hazardous substance impact
+        idShort: HazardousSubstanceImpact
+        modelType: SubmodelElementList
+        orderRelevant: false
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceImpact
+          type: ExternalReference
+        typeValueListElement: Property
+        value:
+        - displayName:
+          - language: en
+            text: impact
+          idShort: Impact
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#Impact
+            type: ExternalReference
+          valueType: xs:string
+        valueTypeListElement: xs:string
+      - displayName:
+        - language: en
+          text: hazardous substance location
+        idShort: HazardousSubstanceLocation
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceLocation
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: en
+            text: component name
+          idShort: ComponentName
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#componentName
+            type: ExternalReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: component ID
+          idShort: ComponentId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#componentId
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: en
+          text: hazardous substance identifier
+        idShort: HazardousSubstanceIdentifier
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.0#hazardousSubstanceIdentifier
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://www.cas.org/cas-data/cas-registry
+          type: ExternalReference
+        valueType: xs:string

@@ -1,0 +1,4627 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/MaintenanceInstructions/1/0
+  id: https://admin-shell.io/idta/aas/MaintenanceInstructions/1/0
+  idShort: MaintenanceInstructions
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/MaintenanceInstructions/1/0
+    type: ModelReference
+conceptDescriptions:
+- description:
+  - language: de
+    text: "Festlegung, ob ein Asset wartungsfrei ist, oder eine Wartung ben\xF6tigt.\
+      \ Bei einem wartungsfreien Asset Wert =True . Wird eine Wartung ben\xF6tig Wert\
+      \ = False. Somit kann ausgeschlossen werden, dass ein Hersteller vergessen hat\
+      \ das SM Maintenance zu erstellen und der Anwender hat die Sicherheit, dass\
+      \ das Asset wartungsfrei ist. "
+  - language: en
+    text: 'Determines whether an asset is maintenance-free or requires maintenance.
+      If an asset is maintenance-free, value = true. If maintenance is required, value
+      = false. This excludes the possibility that a manufacturer has forgotten to
+      create the SM Maintenance and the user has the certainty that the asset is maintenance-free. '
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Determines whether an asset is maintenance-free or requires maintenance.
+          If an asset is maintenance-free, value = true. If maintenance is required,
+          value = false. This excludes the possibility that a manufacturer has forgotten
+          to create the SM Maintenance and the user has the certainty that the asset
+          is maintenance-free. '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceFreeAsset
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenancefreeasset/1/0
+  idShort: MaintenanceFreeAsset
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Wartungsdetails f\xFCr eine spezifischen Zeitinterval - Beispiel Wartung\
+      \ nach 6 Monaten"
+  - language: en
+    text: Maintenance details for a specific time interval - e.g. maintenance after
+      6 months
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Maintenance details for a specific time interval - e.g. maintenance
+          after 6 months
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceInstructionsForSpecificInterval__00__
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenanceinstructionsforspecificinterval/1/0
+  idShort: MaintenanceInstructionsForSpecificInterval__00__
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Grundlegende Informationen f\xFCr dieses Wartungsinterval"
+  - language: en
+    text: Basic information for this maintenance interval
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Basic information for this maintenance interval
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: BasicMaintenanceInformation
+  id: https://admin-shell.io/idta/maintenanceinstructions/basicmaintenanceinformation/1/0
+  idShort: BasicMaintenanceInformation
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "ID f\xFCr diese Wartung "
+  - language: en
+    text: A maintenance ID can be assigned to link maintenance to documents
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ID for this maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceID
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenanceid/1/0
+  idShort: MaintenanceID
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Name f\xFCr diesen Wartung"
+  - language: en
+    text: A maintenance name can be assigned to describe this maintenance in a more
+      understandable way for people.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Name for this maintenance '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NameOfMaintenance
+  id: https://admin-shell.io/idta/maintenanceinstructions/nameofmaintenance/1/0
+  idShort: NameOfMaintenance
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Herkunft der Wartungsinformationen - Beispiele: Komponentenhersteller,\
+      \ Maschinenbauer oder Anlagenbauer, \xDCberwachungsbeh\xF6rden"
+  - language: en
+    text: 'Origin of maintenance information - examples: Component manufacturers,
+      machine or plant manufacturers, monitoring authorities'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Origin of maintenance information - examples: Component manufacturers,
+          machine or plant manufacturers, monitoring authorities'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SourceOfMaintenanceInstructions
+  id: https://admin-shell.io/idta/maintenanceinstructions/sourceofmaintenanceinstructions/1/0
+  idShort: SourceOfMaintenanceInstructions
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Gibt die Zeitspanne zwischen zwei Wartungsarbeiten an, die zur Aufrechterhaltung\
+      \ der angegebenen Ger\xE4teeigenschaften erforderlich ist."
+  - language: en
+    text: Indicates the time period between two maintenance operations necessary to
+      maintain the specified instrument characteristics.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Specification of the maintenance interval
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: IntervalSpecification
+  id: 0173-1#02-AAN911#001
+  idShort: IntervalSpecification
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Wert des Wartungsintervalls
+  - language: en
+    text: Value of the maintenance interval
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Value of the maintenance interval
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceIntervalValue
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenanceintervalvalue/1/0
+  idShort: MaintenanceIntervalValue
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Interval Einheit
+  - language: en
+    text: Unit of the maintenance interval.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Interval Unit
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceIntervalUnit
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenanceintervalunit/1/0
+  idShort: MaintenanceIntervalUnit
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Sammlung der Alarme
+  - language: en
+    text: Collection of the alarms
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Alarm at reaching the maintenance limit
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AlarmValues
+  id: https://admin-shell.io/idta/maintenanceinstructions/alarmvalues/1/0
+  idShort: AlarmValues
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: 'Die Definition eines Alarmwertes erfolgt in dieser SMC. '
+  - language: en
+    text: 'The definition of an alarm value is done in this SMC. '
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection for the definition of an alarm
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Alarm__00__
+  id: https://admin-shell.io/idta/maintenanceinstructions/alarm/1/0
+  idShort: Alarm__00__
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Name of the alarm
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AlarmName
+  id: https://admin-shell.io/idta/maintenanceinstructions/alarmname/1/0
+  idShort: AlarmName
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: '% Wert von MaintenanceLimit'
+  - language: en
+    text: '% Value of MaintenanceLimit'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Percentage value of MaintenanceLimit
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: WarningLimitRelativeValue
+  id: https://admin-shell.io/idta/maintenanceinstructions/warninglimitrelativevalue/1/0
+  idShort: WarningLimitRelativeValue
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: 'Schwere des Alarms (Info, Warnung, Alarm, Abschaltung) '
+  - language: en
+    text: Severity of Alarm (Info, Warnung, Alarm, Switch Off)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Severity of Alarm (Info, Warnung, Alarm, Switch Off)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: WarningLimitSeverity
+  id: https://admin-shell.io/idta/maintenanceinstructions/warninglimitseverity/1/0
+  idShort: WarningLimitSeverity
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Flowchart einer Wartung z.B. als PDF Datei
+  - language: en
+    text: Flowchart of a maintenance e.g. as a PDF file
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Flowchart of a maintenance e.g. as a PDF file
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FlowChartOfMaintenanceSteps
+  id: https://admin-shell.io/idta/maintenanceinstructions/flowchartofmaintenancesteps/1/0
+  idShort: FlowChartOfMaintenanceSteps
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Normen, Gesetze und Verordnungen die bei der Wartung beachtet werden m\xFC\
+      ssen"
+  - language: en
+    text: Standards, laws and regulations that must be observed during maintenance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Standards, laws and regulations that must be observed during maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RelatedStandardsLawsRegulations
+  id: https://admin-shell.io/idta/maintenanceinstructions/relatedstandardslawsregulations/1/0
+  idShort: RelatedStandardsLawsRegulations
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Sammlung der Kontaktdaten, zwecks Freigabe welche vor einer Wartung  - Beispiel
+      eine Leitwarte in einem Werk
+  - language: en
+    text: Collection of contact details for authorization before maintenance - example
+      of a control room in a factory
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection of contact details for authorization before maintenance -
+          example of a control room in a factory
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ContactForMaintenanceAuthorization
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation
+  idShort: ContactForMaintenanceAuthorization
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Sicherheitshinweise und Vorschriften, die bei der Wartung beachtet werden\
+      \ m\xFCssen"
+  - language: en
+    text: Safety instructions and regulations that must be observed during maintenance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Safety instructions and regulations that must be observed during maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SafetyRegulationsToBeObserved
+  id: https://admin-shell.io/idta/maintenanceinstructions/safetyregulationstobeobserved/1/0
+  idShort: SafetyRegulationsToBeObserved
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Details zu den f\xFCr die Wartung ben\xF6tigten Technikern"
+  - language: en
+    text: Details of the technicians required for maintenance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Details of the technicians required for maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceTechnicians
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenancetechnicians/1/0
+  idShort: MaintenanceTechnicians
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Anzahl der f\xFCr die Wartung ben\xF6tigten Techniker"
+  - language: en
+    text: Number of technicians needed for maintenance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Number of technicians needed for maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NumberOfRequiredTechnicians
+  id: https://admin-shell.io/idta/maintenanceinstructions/numberofrequiredtechnicians/1/0
+  idShort: NumberOfRequiredTechnicians
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Anforderung an die Mindestqualifikation der Techniker
+  - language: en
+    text: Requirement for the minimum qualification of technicians
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Requirement for the minimum qualification of technicians
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RequiredQualification
+  id: 0173-1#02-BAF831#002
+  idShort: RequiredQualification
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Dauer der gesamten Wartung
+  - language: en
+    text: Duration of the entire maintenance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Duration of the entire maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: EstimatedTotalWorkingTime
+  id: https://admin-shell.io/idta/maintenanceinstructions/estimatedtotalworkingtime/1/0
+  idShort: EstimatedTotalWorkingTime
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Wert f\xFCr die Dauer der gesamten Wartung"
+  - language: en
+    text: Value for the duration of the entire maintenance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Value for the duration of the entire maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ValueTotalEstimatedWorkingTime
+  id: https://admin-shell.io/idta/maintenanceinstructions/valuetotalestimatedworkingtime/1/0
+  idShort: ValueTotalEstimatedWorkingTime
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Einheit f\xFCr die Dauer der gesamten Wartung - Beispiel Stunden, Tage,\
+      \ Wochen"
+  - language: en
+    text: Unit for the duration of the entire maintenance - example hours, days, weeks
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Unit for the duration of the entire maintenance - example hours, days,
+          weeks
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: UnitValueTotalEstimatedWorkingTime
+  id: https://admin-shell.io/idta/maintenanceinstructions/unitvaluetotalestimatedworkingtime/1/0
+  idShort: UnitValueTotalEstimatedWorkingTime
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Auflistung der einzelnen Wartungsschritte inkl. aller ben\xF6tigten Details\
+      \ je Wartungsschritt"
+  - language: en
+    text: Listing of the individual maintenance steps incl. all required details per
+      maintenance step
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Listing of the individual maintenance steps incl. all required details
+          per maintenance step
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ListMaintenanceSteps
+  id: https://admin-shell.io/idta/maintenanceinstructions/listmaintenancesteps/1/0
+  idShort: ListMaintenanceSteps
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: 'Sammlung aller Details und Informationen zu einem Wartungsschritt '
+  - language: en
+    text: Collection of all details and information about a maintenance ste
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection of all details and information about a maintenance ste
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceStep__00__
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenancestep/1/0
+  idShort: MaintenanceStep__00__
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "ID oder Nummer des Wartungsschritts f\xFCr eine klare Strukturierung der\
+      \ Wartung"
+  - language: en
+    text: ID or number of the maintenance step for a clear structuring of the maintenance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ID or number of the maintenance step for a clear structuring of the
+          maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceStepID
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenancestepid/1/0
+  idShort: MaintenanceStepID
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Benennung des Wartungsschritt - Beispiel Wartungsstart
+  - language: en
+    text: Naming of the maintenance step - example maintenance start
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Naming of the maintenance step - example maintenance start
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceStepName
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenancestepname/1/0
+  idShort: MaintenanceStepName
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Angabe zur Lokalisierung des Wartungsschritts
+  - language: en
+    text: Indication of the localization of the maintenan
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indication of the localization of the maintenan
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: LocalizationDescription
+  id: https://admin-shell.io/idta/maintenanceinstructions/localizationdescription/1/0
+  idShort: LocalizationDescription
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Link zu einem anderen SM Maintenance. Beispiel Link zum SM Maintenance eines
+      Sensors in einer Maschine. Von hier kann somit in eine Wartungsinformation einer
+      unterlagerten Komponente gesprungen werden.
+  - language: en
+    text: Link to another SM Maintenance. Example Link to the SM Maintenance of a
+      sensor in a machine. From here, it is possible to jump to the maintenance information
+      of a subordinate component.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Link to another SM Maintenance. Example Link to the SM Maintenance of
+          a sensor in a machine. From here, it is possible to jump to the maintenance
+          information of a subordinate component.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: LinkSMMaintenanceComponentModuleMachine
+  id: https://admin-shell.io/idta/maintenanceinstructions/linksmmaintenancecomponentmodulemachine/1/0
+  idShort: LinkSMMaintenanceComponentModuleMachine
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Link zu einer unterlagerten AAS. Beispiel Link zur Sensors in einer Maschine.
+      Von hier kann somit zu den Inforamtionen einer unterlagerten Komponente gesprungen
+      werden.
+  - language: en
+    text: Link to a subordinate AAS. Example Link to the sensors in a machine. From
+      here you can jump to the information of a subordinate component.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Link to a subordinate AAS. Example Link to the sensors in a machine.
+          From here you can jump to the information of a subordinate component.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: LinkAASComponentModuleMachine
+  id: https://admin-shell.io/idta/maintenanceinstructions/linkaascomponentmodulemachine/1/0
+  idShort: LinkAASComponentModuleMachine
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Arbeitsanweisung/ Beschreibung eines Wartungsschritts als Alternative zu
+      dem Sprung in eine Wartungsinformation von unterlagerten Komponenten.
+  - language: en
+    text: Work instruction/ description of a maintenance step as an alternative to
+      jumping to a maintenance information of subordinate components.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Work instruction/ description of a maintenance step as an alternative
+          to jumping to a maintenance information of subordinate components.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: InstructionMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/instructionmaintenancestep/1/0
+  idShort: InstructionMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Verkn\xFCpfung von unterst\xFCtzenden Dokumenten die zu diesem Wartungsschritt\
+      \ geh\xF6ren"
+  - language: en
+    text: Linking of supporting documents that belong to this maintenance step
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Linking of supporting documents that belong to this maintenance step
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RelatedDocumentOrFileMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/relateddocumentorfilemaintenancestep/1/0
+  idShort: RelatedDocumentOrFileMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Link auf ein in diesem Wartungsschritt ben\xF6tigtes Ersatzteils. Eine\
+      \ Liste aller ben\xF6tigten Ersatzteile f\xFCr eine Wartung befindet sich in\
+      \ der SMC SparePartList des SM Maintenance"
+  - language: en
+    text: Link to a spare part required in this maintenance step.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Link to a spare part required in this maintenance step.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SparePartForMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/sparepartformaintenancestep/1/0
+  idShort: SparePartForMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Angabe zur ben\xF6tigten Anzahl des unter SparePartForMaintenanceStep referenzierten\
+      \ Ersatzteils f\xFCr diesen Wartungsschritt"
+  - language: en
+    text: Required number of the spare part referenced under SparePartForMaintenanceStep
+      for this maintenance step.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Required number of the spare part referenced under SparePartForMaintenanceStep
+          for this maintenance step.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: QuantityOfSparePartForMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/quantityofsparepartformaintenancestep/1/0
+  idShort: QuantityOfSparePartForMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Link auf ein ben\xF6tigtes Verbrauchsmaterial."
+  - language: en
+    text: Link to a required consumable.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Link to a required consumable.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConsumablesForMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/consumablesformaintenancestep/1/0
+  idShort: ConsumablesForMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Angabe zur ben\xF6tigten Menge des unter ConsumablesForMaintenanceStep\
+      \ referenzierten Verbrauchmaterials f\xFCr diesen Wartungsschritt"
+  - language: en
+    text: Indication of the required number of consumables referenced under ConsumablesForMaintenanceStep
+      for this maintenance step.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indication of the required number of consumables referenced under ConsumablesForMaintenanceStep
+          for this maintenance step.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: QuantityOfConsumablesForMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/quantityofconsumablesformaintenancestep/1/0
+  idShort: QuantityOfConsumablesForMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Einheit der ben\xF6tigten Anzahl des unter ConsumablesForMaintenanceStep\
+      \ referenzierten Verbrauchmaterials f\xFCr diesen Wartungsschritt. Beispiele:\
+      \ Blatt, Gramm, Milliliter"
+  - language: en
+    text: 'Unit of the required number of consumables referenced under ConsumablesForMaintenanceStep
+      for this maintenance step. Examples: Sheet, gram, millilitre'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Unit of the required number of consumables referenced under ConsumablesForMaintenanceStep
+          for this maintenance step. Examples: Sheet, gram, millilitre'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: UnitForQuantityOfConsumablesForMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/unitforquantityofconsumablesformaintenancestep/1/0
+  idShort: UnitForQuantityOfConsumablesForMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Verweis auf ein ben\xF6tigtes Werkzeug. Eine Liste aller ben\xF6tigten\
+      \ Ersatzteile f\xFCr eine Wartung befindet sich in der SMC MaintenanceToolList\
+      \ des SM Maintenance"
+  - language: en
+    text: Reference to a required tool. A list of all required spare parts for a maintenance
+      can be found in the SMC MaintenanceToolList of the SM Maintenance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Reference to a required tool. A list of all required spare parts for
+          a maintenance can be found in the SMC MaintenanceToolList of the SM Maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ToolsForMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/toolsformaintenancestep/1/0
+  idShort: ToolsForMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Angabe zur ben\xF6tigten Anzahl des unter ToolsForMaintenanceStep referenzierten\
+      \ Werkzeugs f\xFCr diesen Wartungsschritt"
+  - language: en
+    text: Indication of the required number of the tool referenced under ToolsForMaintenanceStep
+      for this maintenance step.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indication of the required number of the tool referenced under ToolsForMaintenanceStep
+          for this maintenance step.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: QuantityOfToolsForMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/quantityoftoolsformaintenancestep/1/0
+  idShort: QuantityOfToolsForMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Vorgabe, ob dieser Wartungsschritt dokumentiert werden muss. O entspricht
+      keine Dokumentation notwendig, 1 entspricht Dokumentation notwendig
+  - language: en
+    text: Specifies whether this maintenance step must be documented. O corresponds
+      to no documentation necessary, 1 corresponds to documentation necessary
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Specifies whether this maintenance step must be documented. O corresponds
+          to no documentation necessary, 1 corresponds to documentation necessary
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DocumentationSignatureMandatory
+  id: https://admin-shell.io/idta/maintenanceinstructions/documentationsignaturemandatory/1/0
+  idShort: DocumentationSignatureMandatory
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Gesch\xE4tzte Dauer f\xFCr diesen Wartungsschritt"
+  - language: de
+    text: Estimated duration for this maintenance step
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "Gesch\xE4tzte Dauer f\xFCr diesen Wartungsschritt"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: EstimatedDurationTimeMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/estimateddurationtimemaintenancestep/1/0
+  idShort: EstimatedDurationTimeMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Angabe der Dauer f\xFCr diesen Wartungsschritt (Wert)"
+  - language: en
+    text: Indication of the duration for this maintenance step (value)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Indication of the duration for this maintenance step (value)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ValueEstimatedDurationTimeMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/valueestimateddurationtimemaintenancestep/1/0
+  idShort: ValueEstimatedDurationTimeMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Zeiteinheit f\xFCr den Wert der Dauer f\xFCr diesen wArtungsschritt - Beispiel\
+      \ Stunden, Tage, Wochen"
+  - language: en
+    text: Time unit for the value of the duration for this wArting step - example
+      hours, days, weeks
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Time unit for the value of the duration for this wArting step - example
+          hours, days, weeks
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: UnitEstimatedDurationTimeMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/unitestimateddurationtimemaintenancestep/1/0
+  idShort: UnitEstimatedDurationTimeMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Bedinung f\xFCr den n\xE4chsten Wartungsschritt "
+  - language: en
+    text: 'Condition for the next maintenance step '
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Condition for the next maintenance step '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConditionForNextMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/conditionfornextmaintenancestep/1/0
+  idShort: ConditionForNextMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Referenz auf den folgenden Wartungsschritt, wenn die Bedingung erf\xFC\
+      llt ist."
+  - language: en
+    text: Reference to the following maintenance step if the condition is fulfilled.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Reference to the following maintenance step if the condition is fulfilled.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NextMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/nextmaintenancestep/1/0
+  idShort: NextMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Alternativer n\xE4chster Schritt, wenn die vorherige Bedingung nicht erf\xFC\
+      llt ist. "
+  - language: en
+    text: 'Alternative next step if the previous condition is not fulfilled. '
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Alternative next step if the previous condition is not fulfilled. '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConditionForAlternativeNextStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/conditionforalternativenextstep/1/0
+  idShort: ConditionForAlternativeNextStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Referenz auf den folgenden Wartungsschritt, wenn die Bedingung nicht erf\xFC\
+      llt ist."
+  - language: en
+    text: Reference to the following maintenance step if the condition is not fulfilled.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Reference to the following maintenance step if the condition is not
+          fulfilled.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AlternativeNextMaintenanceStep
+  id: https://admin-shell.io/idta/maintenanceinstructions/alternativenextmaintenancestep/1/0
+  idShort: AlternativeNextMaintenanceStep
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Beendigung der Wartung, wenn dies der letzte Wartungsschritt war. 1 = Ende
+      der Wartung erreicht
+  - language: en
+    text: End of maintenance if this was the last maintenance step. 1 = End of maintenance
+      reached
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: End of maintenance if this was the last maintenance step. 1 = End of
+          maintenance reached
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: EndOfMaintenance
+  id: https://admin-shell.io/idta/maintenanceinstructions/endofmaintenance/1/0
+  idShort: EndOfMaintenance
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Gesamtliste der ben\xF6tigten Werkzeuge f\xFCr alle Wartungsintervalle\
+      \ eines Assets"
+  - language: en
+    text: Total list of tools required for all maintenance intervals of an ass
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Total list of tools required for all maintenance intervals of an ass
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceToolList
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenancetoollist/1/0
+  idShort: MaintenanceToolList
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Informationen und Details zu einem f\xFCr die Wartung ben\xF6tigten Werkzeugs"
+  - language: en
+    text: Information and details on a tool needed for maintenance
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information and details on a tool needed for maintenance
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceTool__00__
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenancetool/1/0
+  idShort: MaintenanceTool__00__
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: ID des Werkzeugs
+  - language: en
+    text: ID of the tool
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ID of the tool
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ToolID
+  id: https://admin-shell.io/idta/maintenanceinstructions/toolid/1/0
+  idShort: ToolID
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Bezeichnung des Werkzeugs
+  - language: en
+    text: Designation of the tool
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Designation of the tool
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ToolName
+  id: https://admin-shell.io/idta/maintenanceinstructions/toolname/1/0
+  idShort: ToolName
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Kollektion ben\xF6tige Anzahl des Werkzeugs f\xFCr die Wartungsintervalle."
+  - language: en
+    text: Collection Total quantity of tools required for maintenance intervals.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection Total quantity of tools required for maintenance intervals.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CollectionMaxQuantityOfTool
+  id: https://admin-shell.io/idta/maintenanceinstructions/collectionmaxquantityoftool/1/0
+  idShort: CollectionMaxQuantityOfTool
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Kollektion Ben\xF6tige Anzahl des Werkzeugs f\xFCr ein spezifisches Wartungsintervall."
+  - language: en
+    text: Collection Total quantity of tools required for one specific maintenance
+      intervals.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection Total quantity of tools required for one specific maintenance
+          intervals.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CollectionMaxQuantityOfToolForSpecificInterval__00__
+  id: https://admin-shell.io/idta/maintenanceinstructions/collectionmaxquantityoftoolforspecificinterval/1/0
+  idShort: CollectionMaxQuantityOfToolForSpecificInterval__00__
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Ben\xF6tigte Gesamtanzahl des Werkzeugs f\xFCr einen Wartungsinterval"
+  - language: en
+    text: Total number of tools required for specific maintenance interval
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Total number of tools required for specific maintenance interval
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaxQuantityOfTool
+  id: https://admin-shell.io/idta/maintenanceinstructions/maxquantityoftool/1/0
+  idShort: MaxQuantityOfTool
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Name des Werkzeugherstellers
+  - language: en
+    text: Name of the tool manufacturer
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Name of the tool manufacturer
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CompanyNameToolSupplier
+  id: https://admin-shell.io/idta/maintenanceinstructions/companynametoolsupplier/1/0
+  idShort: CompanyNameToolSupplier
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: unique combination of numbers and letters issued by the manufacturer
+          that is used to identify the tool for ordering
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: OrderCodeToolOfManufacturer
+  id: 0112/2///61987#ABA950#008
+  idShort: OrderCodeToolOfManufacturer
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Detaillierte Beschreibung des Werkzeugs
+  - language: en
+    text: 'Detailed description of the tool: Example'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Detailed description of the tool: Example'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ToolDescription
+  id: https://admin-shell.io/idta/maintenanceinstructions/tooldescription/1/0
+  idShort: ToolDescription
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Gesamtliste der ben\xF6tigten Verbrauchsmaterialien f\xFCr alle Wartungsintervalle"
+  - language: en
+    text: Total list of consumables required for all maintenance intervals
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Total list of consumables required for all maintenance intervals
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceConsumablesList
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenanceconsumableslist/1/0
+  idShort: MaintenanceConsumablesList
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Informationen zu einem Verbauchsmaterial
+  - language: en
+    text: Information on a consumable
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information on a consumable
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceConsumable
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenanceconsumable/1/0
+  idShort: MaintenanceConsumable
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: ID des Verbauchsmaterials
+  - language: de
+    text: ID of the consumable
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: An ID can be assigned to uniquely identify a consumable, e.g. the globalAssetId
+          of the tool.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConsumableID
+  id: https://admin-shell.io/idta/maintenanceinstructions/consumableid/1/0
+  idShort: ConsumableID
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: A name for the consumable can be stored to name the consumable more understandable
+      for humans.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: A name for the consumable can be stored to name the consumable more
+          understandable for humans.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConsumableName
+  id: https://admin-shell.io/idta/maintenanceinstructions/consumablename/1/0
+  idShort: ConsumableName
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Ben\xF6tige Anzahl des Verbrauchsmaterials f\xFCr die Wartungsintervalle."
+  - language: en
+    text: Total quantity of concumable required for maintenance intervals.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Total quantity of concumable required for maintenance intervals.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CollectionQuantityOfConsumable
+  id: https://admin-shell.io/idta/maintenanceinstructions/collectionquantityofconsumables/1/0
+  idShort: CollectionQuantityOfConsumable
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Kollektion ben\xF6tige Anzahl des Verbrauchmaterials f\xFCr ein spezifisches\
+      \ Wartungsintervall"
+  - language: en
+    text: Collection total quantity of consumable required for a specific maintenance
+      intervals
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection total quantity of consumable required for a specific maintenance
+          intervals
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: QuantityOfConsumableForSpecificInterval__00__
+  id: https://admin-shell.io/idta/maintenanceinstructions/quantityofconsumableforspecificinterval/1/0
+  idShort: QuantityOfConsumableForSpecificInterval__00__
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Ben\xF6tigte Gesamtanzahl des Verbrauchsmaterials f\xFCr einen Wartungsinterval"
+  - language: en
+    text: Total number of consumble required for specific maintenance interval
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Total number of consumble required for specific maintenance interval
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: QuantityOfConsumable
+  id: https://admin-shell.io/idta/maintenanceinstructions/quantityofconsumable/1/0
+  idShort: QuantityOfConsumable
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Referenz zu Namen eines spezifischen Wartungsintervals
+  - language: en
+    text: Referenceto name of specific maintenance interval
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Referenceto name of specific maintenance interval
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ReferenceNameOfMaintenance
+  id: https://admin-shell.io/idta/maintenanceinstructions/referencenameofmanintainance/1/0
+  idShort: ReferenceNameOfMaintenance
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Einheit zur ben\xF6tigten Gesamtmenge des Verbauchsmaterials. Beispiel:\
+      \ Blatt, Milliliter, Gramm, ..."
+  - language: en
+    text: 'Unit for the total quantity of consumable material required. Example: sheet,
+      millilitre, gram, ...'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Unit for the total quantity of consumable material required. Example:
+          sheet, millilitre, gram, ...'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: UnitMaxQuantityOfConsumable
+  id: https://admin-shell.io/idta/maintenanceinstructions/unitmaxquantityofconsumable/1/0
+  idShort: UnitMaxQuantityOfConsumable
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Hersteller des Verbauchsmaterials
+  - language: en
+    text: Manufacturer of the consumable
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Manufacturer of the consumable
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CompanyNameSupplierConsumable
+  id: https://admin-shell.io/idta/maintenanceinstructions/companynamesupplierconsumable/1/0
+  idShort: CompanyNameSupplierConsumable
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: unique combination of numbers and letters issued by the manufacturer that
+      is used to identify the consumable for ordering
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: unique combination of numbers and letters issued by the manufacturer
+          that is used to identify the consumable for ordering
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: OrderCodeConsumableOfManufacturer
+  id: https://admin-shell.io/idta/maintenanceinstructions/partnumberordernumberconsumable/1/0
+  idShort: OrderCodeConsumableOfManufacturer
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Beschreibung des Verbauchsmaterials. Beispiel: Reinigungspapier; Farbe\
+      \ blau; Blattgr\xF6\xDFe 380x 380 mm doppellagig, ..."
+  - language: en
+    text: 'Description of the consumables. Example: Cleaning paper; colour blue; sheet
+      size 380x 380 mm double-ply, ...'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Description of the consumables. Example: Cleaning paper; colour blue;
+          sheet size 380x 380 mm double-ply, ...'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConsumableDescription
+  id: https://admin-shell.io/idta/maintenanceinstructions/consumabledescription/1/0
+  idShort: ConsumableDescription
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Angabe zur fachgerechten Entsorgung des Verbauchsmaterials.
+  - language: en
+    text: Information on the proper disposal of the consumables.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information on the proper disposal of the consumables.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DisposalInstructionsForConsumable
+  id: https://admin-shell.io/idta/maintenanceinstructions/disposalinstructionsforconsumable/1/0
+  idShort: DisposalInstructionsForConsumable
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Gesamtliste der ben\xF6tigten Ersatzteile f\xFCr alle Wartungsintervalle"
+  - language: en
+    text: Complete list of required spare parts for all maintenance intervals
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Complete list of required spare parts for all maintenance intervals
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceSparePartList
+  id: https://admin-shell.io/idta/maintenanceinstructions/maintenancesparepartlist/1/0
+  idShort: MaintenanceSparePartList
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Informationen zu einem Ersatzteil
+  - language: en
+    text: Information on a spare part
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information on a spare part
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaintenanceSparePart
+  id: htthttps://admin-shell.io/idta/maintenanceinstructions/maintenancesparepart/1/0
+  idShort: MaintenanceSparePart
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: ID des Ersatzteils
+  - language: en
+    text: ID of the spare part
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: An ID can be assigned to uniquely identify a spare part, e.g. the globalAssetId
+          of the spare part.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SparePartID
+  id: https://admin-shell.io/idta/maintenanceinstructions/sparepartid/1/0
+  idShort: SparePartID
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Bezeichnung des Ersatzteils
+  - language: en
+    text: Designation of the spare part
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Designation of the spare part
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SparePartName
+  id: https://admin-shell.io/idta/maintenanceinstructions/sparepartname/1/0
+  idShort: SparePartName
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Kollektion ben\xF6tige Anzahl des Ersatzteils f\xFCr die Wartungsintervalle."
+  - language: en
+    text: Collection quantity of spare part required for maintenance intervals.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection quantity of spare part required for maintenance intervals.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CollectionQuantityOfSparePart
+  id: https://admin-shell.io/idta/maintenanceinstructions/collectionquantityofsparepart/1/0
+  idShort: CollectionQuantityOfSparePart
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Kollektion ben\xF6tige Anzahl der Ersatzteile f\xFCr ein spezifisches Wartungsintervall"
+  - language: en
+    text: Collection quantity of spare parts required for a specific maintenance interval
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Collection quantity of spare parts required for a specific maintenance
+          interval
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CollectionQuantityOfSparepartForSpecificInterval_00
+  id: https://admin-shell.io/idta/maintenanceinstructions/collectionquantityofsparepartforspecificinterval/1/0
+  idShort: CollectionQuantityOfSparepartForSpecificInterval_00
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Ben\xF6tigte Menge des Ersatzteils f\xFCr einen spezifischen Wartungsintervall"
+  - language: en
+    text: Quantity of spare part required for specific maintenance interval
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Quantity of spare part required for specific maintenance interval
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: QuantityOfSparePart
+  id: https://admin-shell.io/idta/maintenanceinstructions/quantityofsparepart/1/0
+  idShort: QuantityOfSparePart
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Hersteller des Ersatzteils
+  - language: en
+    text: Spare part manufacturer
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Spare part manufacturer
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CompanyNameSupplierSparePart
+  id: https://admin-shell.io/idta/maintenanceinstructions/companynamesuppliersparepart/1/0
+  idShort: CompanyNameSupplierSparePart
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Bestellnummer des Ersatzteils
+  - language: en
+    text: Order number of the spare part
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: unique combination of numbers and letters issued by the manufacturer
+          that is used to identify the spare part for ordering
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PartnumberOrdernumberSparePart
+  id: https://admin-shell.io/idta/maintenanceinstructions/partnumberordernumbersparepart/1/0
+  idShort: PartnumberOrdernumberSparePart
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: "Beschreibung des Ersatzteils. Beispiel: Abdeckscheibe 30x30 mm, geh\xE4\
+      rtetes Glas, ..."
+  - language: en
+    text: 'Description of the spare part. Example: Cover pane 30x30 mm, tempered glass,
+      ...'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Description of the spare part. Example: Cover pane 30x30 mm, tempered
+          glass, ...'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SparePartDescription
+  id: https://admin-shell.io/idta/maintenanceinstructions/sparepartdescription/1/0
+  idShort: SparePartDescription
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Angabe zur fachgerechten Entsorgung des Ersatzteils.
+  - language: en
+    text: Information on the proper disposal of the spare part.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information on the proper disposal of the spare part.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DisposalInstructionsForSparePart
+  id: https://admin-shell.io/idta/maintenanceinstructions/disposalinstructionsforsparepart/1/0
+  idShort: DisposalInstructionsForSparePart
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: function of a contact person in a process
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RoleOfContactPerson
+  id: 0173-1#02-AAO204#003
+  idShort: RoleOfContactPerson
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: code of a country
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NationalCode
+  id: 0173-1#02-AAO134#002
+  idShort: NationalCode
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Available language
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Language
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Language
+  idShort: Language
+  isCaseOf:
+  - keys:
+    - type: Submodel
+      value: 0173-1#02-AAO895#003
+    type: ModelReference
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: town or city
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CityTown
+  id: 0173-1#02-AAO132#002
+  idShort: CityTown
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: name of the company
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Company
+  id: 0173-1#02-AAW001#001
+  idShort: Company
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: administrative section within an organisation where a business partner
+          is located
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Department
+  id: 0173-1#02-AAO127#003
+  idShort: Department
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Phone number including type
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Phone
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Phone
+  idShort: Phone
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Fax number including type
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Fax
+  id: 0173-1#02-AAQ834#005
+  idShort: Fax
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: E-mail address and encryption method
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Email
+  id: 0173-1#02-AAQ836#005
+  idShort: Email
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: street name and house number
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Street
+  id: 0173-1#02-AAO128#002
+  idShort: Street
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ZIP code of address
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Zipcode
+  id: 0173-1#02-AAO129#002
+  idShort: Zipcode
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: P.O. box number
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: POBox
+  id: 0173-1#02-AAO130#002
+  idShort: POBox
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: ZIP code of P.O. box address
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ZipCodeOfPOBox
+  id: 0173-1#02-AAO131#002
+  idShort: ZipCodeOfPOBox
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: federal state a part of a state
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: StateCounty
+  id: 0173-1#02-AAO133#002
+  idShort: StateCounty
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: surname of a contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: NameOfContact
+  id: 0173-1#02-AAO205#002
+  idShort: NameOfContact
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: first name of a contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FirstName
+  id: 0173-1#02-AAO206#002
+  idShort: FirstName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: middle names of contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MiddleNames
+  id: 0173-1#02-AAO207#002
+  idShort: MiddleNames
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: common, formal, religious, or other title preceding a contact person's
+          name
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Title
+  id: 0173-1#02-AAO208#003
+  idShort: Title
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: academic title preceding a contact person's name
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AcademicTitle
+  id: 0173-1#02-AAO209#003
+  idShort: AcademicTitle
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: additional information of the contact person
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FurtherDetailsOfContact
+  id: 0173-1#02-AAO210#002
+  idShort: FurtherDetailsOfContact
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: web site address where information about the product or contact is given
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AddressOfAdditionalLink
+  id: 0173-1#02-AAQ326#002
+  idShort: AddressOfAdditionalLink
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: complete telephone number to be called to reach a business partner
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TelephoneNumber
+  id: 0173-1#02-AAO136#002
+  idShort: TelephoneNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of a telephone according to its location or usage
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfTelephone
+  id: 0173-1#02-AAO137#003
+  idShort: TypeOfTelephone
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Specification of the available time window
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AvailableTime
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/AvailableTime/
+  idShort: AvailableTime
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: complete telephone number to be called to reach a business partner's
+          fax machine
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FaxNumber
+  id: 0173-1#02-AAO195#002
+  idShort: FaxNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of the fax according its location or usage
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfFaxNumber
+  id: 0173-1#02-AAO196#003
+  idShort: TypeOfFaxNumber
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: electronic mail address of a business partner
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: EmailAddress
+  id: 0173-1#02-AAO198#002
+  idShort: EmailAddress
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: public part of an unsymmetrical key pair to sign or encrypt text or
+          messages
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PublicKey
+  id: 0173-1#02-AAO200#002
+  idShort: PublicKey
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of an e-mail address according to its location or usage
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfEmailAddress
+  id: 0173-1#02-AAO199#003
+  idShort: TypeOfEmailAddress
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of a public key according to its encryption process
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfPublicKey
+  id: 0173-1#02-AAO201#002
+  idShort: TypeOfPublicKey
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: characterization of an IP-based communication channel
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfCommunication
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/IPCommunication/TypeOfCommunication
+  idShort: TypeOfCommunication
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: offsets from Coordinated Universal Time (UTC)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TimeZone
+  id: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/TimeZone
+  idShort: TimeZone
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell-io/idta-02018
+    version: '1'
+  description:
+  - language: de
+    text: "Submodell zur \xDCbermittlung aller wartungsrelevanten Informatationen"
+  - language: en
+    text: The Submodel defines a set of maintenance instructions and additional details,
+      files or documents related to the maintenance of an asset
+  id: https://admin-shell.io/idta/SubmodelTemplate/MaintenanceInstructions/1/0
+  idShort: MaintenanceInstructions
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/MaintenanceInstructions/1/0
+    type: ModelReference
+  submodelElements:
+  - category: CONSTANT
+    description:
+    - language: de
+      text: "Festlegung, ob ein Asset wartungsfrei ist, oder eine Wartung ben\xF6\
+        tigt. Bei einem wartungsfreien Asset Wert =True . Wird eine Wartung ben\xF6\
+        tig Wert = False. Somit kann ausgeschlossen werden, dass ein Hersteller vergessen\
+        \ hat das SM Maintenance zu erstellen und der Anwender hat die Sicherheit,\
+        \ dass das Asset wartungsfrei ist. "
+    - language: en
+      text: 'Determines whether an asset is maintenance-free or requires maintenance.
+        If an asset is maintenance-free, value = true. If maintenance is required,
+        value = false. This excludes the possibility that a manufacturer has forgotten
+        to create the SM Maintenance and the user has the certainty that the asset
+        is maintenance-free. '
+    idShort: MaintenanceFreeAsset
+    modelType: Property
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/maintenanceinstructions/maintenancefreeasset/1/0
+      type: ExternalReference
+    valueType: xs:boolean
+  - category: CONSTANT
+    description:
+    - language: de
+      text: "Wartungsdetails f\xFCr eine spezifischen Zeitinterval - Beispiel Wartung\
+        \ nach 6 Monaten"
+    - language: en
+      text: 'Collection that includes all the details of a maintenance interval. '
+    idShort: MaintenanceInstructionsForSpecificInterval__00__
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToMany
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/maintenanceinstructions/maintenanceinstructionsforspecificinterval/1/0
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      description:
+      - language: de
+        text: "Grundlegende Informationen f\xFCr dieses Wartungsinterval"
+      - language: en
+        text: Basic information for this maintenance interval
+      idShort: BasicMaintenanceInformation
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: Identifiable
+          value: https://admin-shell.io/idta/maintenanceinstructions/basicmaintenanceinformation/1/0
+        type: ModelReference
+      value:
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "ID f\xFCr diese Wartung "
+        - language: en
+          text: ID for this maintenance
+        idShort: MaintenanceID
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/maintenanceid/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Name f\xFCr diesen Wartung"
+        - language: en
+          text: 'Name for this maintenance '
+        idShort: NameOfMaintenance
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/nameofmaintenance/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Herkunft der Wartungsinformationen - Beispiele: Komponentenhersteller,\
+            \ Maschinenbauer oder Anlagenbauer, \xDCberwachungsbeh\xF6rden"
+        - language: en
+          text: 'Origin of maintenance information - examples: Component manufacturers,
+            machine or plant manufacturers, monitoring authorities'
+        idShort: SourceOfMaintenanceInstructions
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/sourceofmaintenanceinstructions/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Spezifikation des Wartungsintervals
+        - language: en
+          text: Specification of the maintenance interval
+        idShort: IntervalSpecification
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAN911#001
+          type: ExternalReference
+        value:
+        - category: CONSTANT
+          description:
+          - language: de
+            text: Wert des Wartungsintervalls
+          - language: en
+            text: Value of the maintenance interval
+          idShort: MaintenanceIntervalValue
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/maintenanceintervalvalue/1/0
+            type: ExternalReference
+          valueType: xs:decimal
+        - category: CONSTANT
+          description:
+          - language: de
+            text: Interval Einheit
+          - language: en
+            text: Interval Unit
+          idShort: MaintenanceIntervalUnit
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZerotToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/maintenanceintervalunit/1/0
+            type: ExternalReference
+          valueType: xs:string
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Definition von Alarmen bei Erreichen von Grenzwerten Maintenance Limits
+        - language: en
+          text: Alarm at reaching the maintenance limit
+        idShort: AlarmValues
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/alarmvalues/1/0
+          type: ExternalReference
+        value:
+        - category: CONSTANT
+          description:
+          - language: de
+            text: Collection zur Definition eines Alarms
+          - language: en
+            text: Collection for the definition of an alarm
+          idShort: Alarm__00__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/alarm/1/0
+            type: ExternalReference
+          value:
+          - category: CONSTANT
+            description:
+            - language: en
+              text: Designation of the alarm.
+            - language: de
+              text: 'Benennung des Alarms. '
+            idShort: AlarmName
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/alarmname/1/0
+              type: ExternalReference
+          - category: CONSTANT
+            description:
+            - language: de
+              text: 'Zur eindeutigen Definition des Alarmwertes wird der Alarmwert
+                in % des Wartungsintervalls angegeben. '
+            - language: en
+              text: 'For a clear definition of the alarm value, the alarm value is
+                entered as a % of the maintenance interval. '
+            idShort: WarningLimitRelativeValue
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/warninglimitrelativevalue/1/0
+              type: ExternalReference
+            valueType: xs:decimal
+          - category: CONSTANT
+            description:
+            - language: de
+              text: Definition (Schweregrad) dessen, was der Alarm bedeutet oder welche
+                Auswirkungen er haben soll. Info, Warnung, Alarm, Abschaltung
+            - language: en
+              text: Definition (severity) of what the alarm means or what effects
+                it should have. Info, warning, alarm, shutdown
+            idShort: WarningLimitSeverity
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/warninglimitseverity/1/0
+              type: ExternalReference
+            valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        description:
+        - language: de
+          text: Flowchart einer Wartung z.B. als PDF Datei
+        - language: en
+          text: Flowchart of a maintenance e.g. as a PDF file
+        idShort: FlowChartOfMaintenanceSteps
+        modelType: File
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/flowchartofmaintenancesteps/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Normen, Gesetze und Verordnungen die bei der Wartung beachtet werden\
+            \ m\xFCssen"
+        - language: en
+          text: Standards, laws and regulations that must be observed during maintenance
+        idShort: RelatedStandardsLawsRegulations
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/relatedstandardslawsregulations/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Sammlung der Kontaktdaten, zwecks Freigabe welche vor einer Wartung  -
+            Beispiel eine Leitwarte in einem Werk
+        - language: en
+          text: Collection of contact details for authorization before maintenance
+            - example of a control room in a factory
+        idShort: ContactForMaintenanceAuthorization
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZerotoMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: name of the company
+          idShort: Company
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAW001#001
+            type: ExternalReference
+          value:
+          - language: en
+            text: ABC Company
+        - description:
+          - language: en
+            text: Administrative section within an organisation where a business partner
+              is located
+          idShort: Department
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO127#003
+            type: ExternalReference
+          value:
+          - language: de
+            text: Vertrieb
+        - description:
+          - language: en
+            text: function of a contact person in a process
+          idShort: RoleOfContactPerson
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO204#003
+            type: ExternalReference
+          value: 0173-1#07-AAS931#001
+          valueType: xs:string
+        - description:
+          - language: en
+            text: common, formal, religious, or other title preceding a contact person's
+              name
+          idShort: Title
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO208#003
+            type: ExternalReference
+        - description:
+          - language: en
+            text: academic title preceding a contact person's name
+          idShort: AcademicTitle
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO209#003
+            type: ExternalReference
+        - description:
+          - language: en
+            text: surname of a contact person
+          idShort: NameOfContact
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO205#002
+            type: ExternalReference
+        - description:
+          - language: en
+            text: first name of a contact person
+          idShort: FirstName
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO206#002
+            type: ExternalReference
+        - description:
+          - language: en
+            text: middle names of contact person
+          idShort: MiddleNames
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO207#002
+            type: ExternalReference
+        - description:
+          - language: en
+            text: E-mail address and encryption method
+          idShort: Email
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAQ836#005
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: electronic mail address of a business partner
+            idShort: EmailAddress
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO198#002
+              type: ExternalReference
+            value: email@muster-ag.de
+            valueType: xs:string
+          - description:
+            - language: en
+              text: public part of an unsymmetrical key pair to sign or encrypt text
+                or messages
+            idShort: PublicKey
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO200#002
+              type: ExternalReference
+          - description:
+            - language: en
+              text: characterization of an e-mail address according to its location
+                or usage
+            idShort: TypeOfEmailAddress
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO199#003
+              type: ExternalReference
+            value: 0173-1#07-AAS754#001
+            valueType: xs:string
+          - description:
+            - language: en
+              text: characterization of a public key according to its encryption process
+            idShort: TypeOfPublicKey
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO201#002
+              type: ExternalReference
+        - description:
+          - language: en
+            text: Phone number including type
+          idShort: Phone
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/Phone
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: complete telephone number to be called to reach a business partner
+            idShort: TelephoneNumber
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO136#002
+              type: ExternalReference
+            value:
+            - language: en
+              text: '+491234567890'
+          - description:
+            - language: en
+              text: characterization of a telephone according to its location or usage
+            idShort: TypeOfTelephone
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO137#003
+              type: ExternalReference
+            value: 0173-1#07-AAS754#001
+            valueType: xs:string
+          - description:
+            - language: en
+              text: Specification of the available time window
+            idShort: AvailableTime
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/zvei/nameplate/1/0/ContactInformations/ContactInformation/AvailableTime/
+              type: ExternalReference
+            value:
+            - language: de
+              text: "Montag \u2013 Freitag 08:00 bis 16:00"
+        - description:
+          - language: en
+            text: Fax number including type
+          idShort: Fax
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAQ834#005
+            type: ExternalReference
+          value:
+          - description:
+            - language: en
+              text: complete telephone number to be called to reach a business partner's
+                fax machine
+            idShort: FaxNumber
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO195#002
+              type: ExternalReference
+            value:
+            - language: en
+              text: '+491234567890'
+          - description:
+            - language: en
+              text: characterization of the fax according its location or usage
+            idShort: TypeOfFaxNumber
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO196#003
+              type: ExternalReference
+            value: ' 0173-1#07-AAS754#001'
+            valueType: xs:string
+        - description:
+          - language: en
+            text: street name and house number
+          idShort: Street
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO128#002
+            type: ExternalReference
+          value:
+          - language: de
+            text: "Musterstra\xDFe 1"
+        - description:
+          - language: en
+            text: ZIP code of address
+          idShort: Zipcode
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO129#002
+            type: ExternalReference
+          value:
+          - language: de
+            text: '12345'
+        - description:
+          - language: en
+            text: town or city
+          idShort: CityTown
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO132#002
+            type: ExternalReference
+          value:
+          - language: de
+            text: Musterstadt
+        - description:
+          - language: en
+            text: " Note: country codes defined accord. to ISO 3166-1. Recommendation:\
+              \ property declaration as MLP is required by its semantic definition.\
+              \ As the property value is language independent, users are recommended\
+              \ to provide maximal 1 string in any language of the user\u2019s choice."
+          idShort: NationalCode
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO134#002
+            type: ExternalReference
+          value:
+          - language: en
+            text: DE
+        - description:
+          - language: en
+            text: federal state a part of a state
+          idShort: StateCounty
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO133#002
+            type: ExternalReference
+          value:
+          - language: de
+            text: Muster-Bundesland
+        - description:
+          - language: en
+            text: additional information of the contact person
+          idShort: FurtherDetailsOfContact
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAO210#002
+            type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Sicherheitshinweise und Vorschriften, die bei der Wartung beachtet\
+            \ werden m\xFCssen"
+        - language: en
+          text: Safety instructions and regulations that must be observed during maintenance
+        idShort: SafetyRegulationsToBeObserved
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/safetyregulationstobeobserved/1/0
+          type: ExternalReference
+    - category: CONSTANT
+      description:
+      - language: de
+        text: "Details zu den f\xFCr die Wartung ben\xF6tigten Technikern"
+      - language: en
+        text: Details of the technicians required for maintenance
+      idShort: MaintenanceTechnicians
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/maintenanceinstructions/maintenancetechnicians/1/0
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Anzahl der f\xFCr die Wartung ben\xF6tigten Techniker"
+        - language: en
+          text: Number of technicians needed for maintenance
+        idShort: NumberOfRequiredTechnicians
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/numberofrequiredtechnicians/1/0
+          type: ExternalReference
+        valueType: xs:decimal
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Anforderung an die Mindestqualifikation der Techniker
+        - language: en
+          text: Requirement for the minimum qualification of technicians
+        idShort: RequiredQualification
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-BAF831#002
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Sammlung, um den voraussichtlichen Zeitaufwand f\xFCr die Durchf\xFC\
+            hrung der Wartung zu definieren"
+        - language: en
+          text: Collection to define the expected time needed to perform the maintenance
+        idShort: EstimatedTotalWorkingTime
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/estimatedtotalworkingtime/1/0
+          type: ExternalReference
+        value:
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Wert f\xFCr die Dauer der gesamten Wartung"
+          - language: en
+            text: Value for the duration of the entire maintenance
+          idShort: ValueTotalEstimatedWorkingTime
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/valuetotalestimatedworkingtime/1/0
+            type: ExternalReference
+          valueType: xs:decimal
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Einheit f\xFCr die Dauer der gesamten Wartung - Beispiel Stunden,\
+              \ Tage, Wochen"
+          - language: en
+            text: Unit for the duration of the entire maintenance - example hours,
+              days, weeks
+          idShort: UnitValueTotalEstimatedWorkingTime
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/unitvaluetotalestimatedworkingtime/1/0
+            type: ExternalReference
+          valueType: xs:string
+    - category: CONSTANT
+      description:
+      - language: de
+        text: "Auflistung der einzelnen Wartungsschritte inkl. aller ben\xF6tigten\
+          \ Details je Wartungsschritt"
+      - language: en
+        text: Listing of the individual maintenance steps incl. all required details
+          per maintenance step
+      idShort: ListMaintenanceSteps
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/maintenanceinstructions/listmaintenancesteps/1/0
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        description:
+        - language: de
+          text: 'Sammlung aller Details und Informationen zu einem Wartungsschritt '
+        - language: en
+          text: Collection of all details and information about a maintenance site
+        idShort: MaintenanceStep__00__
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/maintenancestep/1/0
+          type: ExternalReference
+        value:
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "ID oder Nummer des Wartungsschritts f\xFCr eine klare Strukturierung\
+              \ der Wartung"
+          - language: en
+            text: ID or number of the maintenance step for a clear structuring of
+              the maintenance
+          idShort: MaintenanceStepID
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/maintenancestepid/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - category: CONSTANT
+          description:
+          - language: de
+            text: Benennung des Wartungsschritt - Beispiel Wartungsstart
+          - language: en
+            text: Naming of the maintenance step - example maintenance start
+          idShort: MaintenanceStepName
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/maintenancestepname/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: Angabe zur Lokalisierung des Wartungsschritts
+          - language: en
+            text: Indication of the localization of the maintenance.
+          idShort: LocalizationDescription
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/localizationdescription/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: Link zu einem anderen SM Maintenance. Beispiel Link zum SM Maintenance
+              eines Sensors in einer Maschine. Von hier kann somit in eine Wartungsinformation
+              einer unterlagerten Komponente gesprungen werden.
+          - language: en
+            text: Link to another SM Maintenance. Example Link to the SM Maintenance
+              of a sensor in a machine. From here, it is possible to jump to the maintenance
+              information of a subordinate component.
+          idShort: LinkSMMaintenanceComponentModuleMachine
+          modelType: ReferenceElement
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/linksmmaintenancecomponentmodulemachine/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: Link zu einer unterlagerten AAS. Beispiel Link zur Sensors in einer
+              Maschine. Von hier kann somit zu den Inforamtionen einer unterlagerten
+              Komponente gesprungen werden.
+          - language: en
+            text: Link to a subordinate AAS. Example Link to the sensors in a machine.
+              From here you can jump to the information of a subordinate component.
+          idShort: LinkAASComponentModuleMachine
+          modelType: ReferenceElement
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/linkaascomponentmodulemachine/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: Arbeitsanweisung/ Beschreibung eines Wartungsschritts als Alternative
+              zu dem Sprung in eine Wartungsinformation von unterlagerten Komponenten.
+          - language: en
+            text: Work instruction/ description of a maintenance step as an alternative
+              to jumping to a maintenance information of subordinate components.
+          idShort: InstructionMaintenanceStep
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/instructionmaintenancestep/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          contentType: application/pdf
+          description:
+          - language: de
+            text: "Verkn\xFCpfung von unterst\xFCtzenden Dokumenten die zu diesem\
+              \ Wartungsschritt geh\xF6ren"
+          - language: en
+            text: Linking of supporting documents that belong to this maintenance
+              step.
+          idShort: RelatedDocumentOrFileMaintenanceStep
+          modelType: File
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/relateddocumentorfilemaintenancestep/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Link auf ein in diesem Wartungsschritt ben\xF6tigtes Ersatzteils.\
+              \ Eine Liste aller ben\xF6tigten Ersatzteile f\xFCr eine Wartung befindet\
+              \ sich in der SMC SparePartList des SM Maintenance"
+          - language: en
+            text: Link to a spare part required in this maintenance step. A list of
+              all the spare parts required for maintenance can be found in the SMC
+              SparePartList of the SM Maintenance
+          idShort: SparePartForMaintenanceStep
+          modelType: ReferenceElement
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/sparepartformaintenancestep/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Nummer des in diesem Wartungsschritt ben\xF6tigten Ersatzteils."
+          - language: en
+            text: Number of spare part required in this maintenance step.
+          idShort: QuantityOfSparePartForMaintenanceStep
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/quantityofsparepartformaintenancestep/1/0
+            type: ExternalReference
+          valueType: xs:decimal
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Link auf ein ben\xF6tigtes Verbrauchsmaterial."
+          - language: en
+            text: Link to a required consumable.
+          idShort: ConsumablesForMaintenanceStep
+          modelType: ReferenceElement
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/consumablesformaintenancestep/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Angabe zur ben\xF6tigten Menge des unter ConsumablesForMaintenanceStep\
+              \ referenzierten Verbrauchmaterials f\xFCr diesen Wartungsschritt"
+          - language: en
+            text: Indication of the required number of consumables referenced under
+              ConsumablesForMaintenanceStep for this maintenance step.
+          idShort: QuantityOfConsumablesForMaintenanceStep
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/quantityofconsumablesformaintenancestep/1/0
+            type: ExternalReference
+          valueType: xs:decimal
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Einheit der ben\xF6tigten Anzahl des unter ConsumablesForMaintenanceStep\
+              \ referenzierten Verbrauchmaterials f\xFCr diesen Wartungsschritt. Beispiele:\
+              \ Blatt, Gramm, Milliliter"
+          - language: en
+            text: 'Unit of the required number of consumables referenced under ConsumablesForMaintenanceStep
+              for this maintenance step. Examples: Sheet, gram, millilitre'
+          idShort: UnitForQuantityOfConsumablesForMaintenanceStep
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/unitforquantityofconsumablesformaintenancestep/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Verweis auf ein ben\xF6tigtes Werkzeug. Eine Liste aller ben\xF6\
+              tigten Ersatzteile f\xFCr eine Wartung befindet sich in der SMC MaintenanceToolList\
+              \ des SM Maintenance"
+          - language: en
+            text: Reference to a required tool. A list of all required spare parts
+              for a maintenance can be found in the SMC MaintenanceToolList of the
+              SM Maintenance
+          idShort: ToolsForMaintenanceStep
+          modelType: ReferenceElement
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/toolsformaintenancestep/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Angabe zur ben\xF6tigten Anzahl des unter ToolsForMaintenanceStep\
+              \ referenzierten Werkzeugs f\xFCr diesen Wartungsschritt"
+          - language: en
+            text: Indication of the required number of the tool referenced under ToolsForMaintenanceStep
+              for this maintenance step.
+          idShort: QuantityOfToolsForMaintenanceStep
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/quantityoftoolsformaintenancestep/1/0
+            type: ExternalReference
+          valueType: xs:decimal
+        - category: CONSTANT
+          description:
+          - language: de
+            text: Vorgabe, ob dieser Wartungsschritt dokumentiert werden muss. O entspricht
+              keine Dokumentation notwendig, 1 entspricht Dokumentation notwendig
+          - language: en
+            text: Specifies whether this maintenance step must be documented. O corresponds
+              to no documentation necessary, 1 corresponds to documentation necessary
+          idShort: DocumentationSignatureMandatory
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/documentationsignaturemandatory/1/0
+            type: ExternalReference
+          valueType: xs:boolean
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Gesch\xE4tzte Dauer f\xFCr diesen Wartungsschritt"
+          - language: de
+            text: Estimated duration for this maintenance step
+          idShort: EstimatedDurationTimeMaintenanceStep
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/estimateddurationtimemaintenancestep/1/0
+            type: ExternalReference
+          value:
+          - category: CONSTANT
+            description:
+            - language: de
+              text: "Angabe der Dauer f\xFCr diesen Wartungsschritt (Wert)"
+            - language: en
+              text: Indication of the duration for this maintenance step (value)
+            idShort: ValueEstimatedDurationTimeMaintenanceStep
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/valueestimateddurationtimemaintenancestep/1/0
+              type: ExternalReference
+            valueType: xs:decimal
+          - category: CONSTANT
+            description:
+            - language: de
+              text: "Zeiteinheit f\xFCr den Wert der Dauer f\xFCr diesen wArtungsschritt\
+                \ - Beispiel Stunden, Tage, Wochen"
+            - language: en
+              text: Time unit for the value of the duration for this wArting step
+                - example hours, days, weeks
+            idShort: UnitEstimatedDurationTimeMaintenanceStep
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/unitestimateddurationtimemaintenancestep/1/0
+              type: ExternalReference
+            valueType: xs:string
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Bedinung f\xFCr den n\xE4chsten Wartungsschritt "
+          - language: en
+            text: 'Condition for the next maintenance step '
+          idShort: ConditionForNextMaintenanceStep
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/conditionfornextmaintenancestep/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Referenz auf den folgenden Wartungsschritt, wenn die Bedingung\
+              \ erf\xFCllt ist."
+          - language: en
+            text: Reference to the following maintenance step if the condition is
+              fulfilled.
+          idShort: NextMaintenanceStep
+          modelType: ReferenceElement
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/nextmaintenancestep/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Alternativer n\xE4chster Schritt, wenn die vorherige Bedingung\
+              \ nicht erf\xFCllt ist. "
+          - language: en
+            text: 'Alternative next step if the previous condition is not fulfilled. '
+          idShort: ConditionForAlternativeNextStep
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/conditionforalternativenextstep/1/0
+            type: ExternalReference
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Referenz auf den folgenden Wartungsschritt, wenn die Bedingung\
+              \ nicht erf\xFCllt ist."
+          - language: en
+            text: Reference to the following maintenance step if the condition is
+              not fulfilled.
+          idShort: AlternativeNextMaintenanceStep
+          modelType: ReferenceElement
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/alternativenextmaintenancestep/1/0
+            type: ExternalReference
+        - category: PARAMETER
+          description:
+          - language: de
+            text: Beendigung der Wartung, wenn dies der letzte Wartungsschritt war.
+              1 = Ende der Wartung erreicht
+          - language: en
+            text: End of maintenance if this was the last maintenance step. 1 = End
+              of maintenance reached
+          idShort: EndOfMaintenance
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/endofmaintenance/1/0
+            type: ExternalReference
+          valueType: xs:boolean
+  - category: CONSTANT
+    description:
+    - language: de
+      text: "Gesamtliste der ben\xF6tigten Werkzeuge f\xFCr alle Wartungsintervalle\
+        \ eines Assets"
+    - language: en
+      text: Total list of tools required for all maintenance intervals of an asset
+    idShort: MaintenanceToolList
+    modelType: SubmodelElementList
+    orderRelevant: true
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/maintenanceinstructions/maintenancetoollist/1/0
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - category: CONSTANT
+      description:
+      - language: de
+        text: "Die Sammlung enth\xE4lt alle Informationen und Details zu einem Werkzeug,\
+          \ das f\xFCr die Wartung ben\xF6tigt wird. Dazu geh\xF6ren der Name, die\
+          \ Bestellnummer, der Hersteller und eine Beschreibung."
+      - language: en
+        text: The collection contains all the information and details about a tool
+          needed for maintenance. This includes the name, order number, manufacturer
+          and a description.
+      idShort: MaintenanceTool
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/maintenanceinstructions/maintenancetool/1/0
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        description:
+        - language: de
+          text: ID des Werkzeugs
+        - language: en
+          text: An ID can be assigned to uniquely identify a tool.
+        idShort: ToolID
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/toolid/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Ein Name f\xFCr das Werkzeug kann gespeichert werden, um das Werkzeug\
+            \ f\xFCr Menschen verst\xE4ndlicher zu machen."
+        - language: en
+          text: A name for the tool can be stored to make the tool more understandable
+            for humans.
+        idShort: ToolName
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/toolname/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Liste der Werkzeuge, die f\xFCr alle Wartungsintervalle einer Anlage\
+            \ ben\xF6tigt werden. Die Menge richtet sich nach den verschiedenen Wartungsintervallen.\
+            \ Jede Menge pro Wartungsintervall wird in einer eigenen SMC beschrieben/definiert."
+        - language: en
+          text: List of tools required for all maintenance intervals of an asset.
+            The quantity is devied by the different maintenance intervals. Each quantity
+            per maintenance interval is described/ defined in an own SMC.
+        idShort: CollectionMaxQuantityOfTool
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZerotToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/collectionmaxquantityoftool/1/0
+          type: ExternalReference
+        value:
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Kollektion Ben\xF6tige Anzahl des Werkzeugs f\xFCr ein spezifisches\
+              \ Wartungsintervall."
+          - language: en
+            text: Collection Total quantity of tools required for one specific maintenance
+              intervals.
+          idShort: CollectionMaxQuantityOfToolForSpecificInterval__00__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZerotToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/collectionmaxquantityoftoolforspecificinterval/1/0
+            type: ExternalReference
+          value:
+          - category: CONSTANT
+            description:
+            - language: de
+              text: "Ben\xF6tigte Gesamtanzahl des Werkzeugs f\xFCr einen Wartungsinterval"
+            - language: en
+              text: Total number of tools required for specific maintenance interval
+            idShort: MaxQuantityOfTool
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/maxquantityoftool/1/0
+              type: ExternalReference
+            valueType: xs:decimal
+          - category: CONSTANT
+            description:
+            - language: de
+              text: Referenz zur ID eines spezifischen Wartungsintervals
+            - language: en
+              text: Reference to ID of specific maintenance interval
+            idShort: ReferenceNameOfMaintenance
+            modelType: ReferenceElement
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/referencenameofmaintenance/1/0
+              type: ExternalReference
+          - category: CONSTANT
+            description:
+            - language: de
+              text: Referenz zur ID eines spezifischen Wartungsintervals
+            - language: en
+              text: Reference to ID of specific maintenance interval
+            idShort: ReferenceToMaintenanceID
+            modelType: ReferenceElement
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/referencenameofmaintenance/1/0
+              type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Name des Werkzeugherstellers
+        - language: en
+          text: Name of the tool manufacturer
+        idShort: CompanyNameToolSupplier
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/companynametoolsupplier/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Eine vom Hersteller vergebene eindeutige Kombination aus Zahlen und
+            Buchstaben, die zur Identifizierung des Werkzeugs bei der Bestellung verwendet
+            wird
+        - language: en
+          text: unique combination of numbers and letters issued by the manufacturer
+            that is used to identify the tool for ordering
+        idShort: OrderCodeToolOfManufacturer
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///61987#ABA950#008
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO227#004
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Detaillierte Beschreibung des Werkzeugs
+        - language: en
+          text: Detailed description of the tool
+        idShort: ToolDescription
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/tooldescription/1/0
+          type: ExternalReference
+      - description:
+        - language: en
+          text: Web site address where information about the tool is given, e.g. link
+            to shop
+        idShort: AddressOfAdditionalLinkTool
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ326#004
+          type: ExternalReference
+        valueType: xs:string
+  - category: CONSTANT
+    description:
+    - language: de
+      text: "Gesamtliste der ben\xF6tigten Verbrauchsmaterialien f\xFCr alle Wartungsintervalle"
+    - language: en
+      text: "Total list of consumables required for all maintenance intervals of an\
+        \ asset. Each consumable is described/defined in its own SMC\u2019s"
+    idShort: MaintenanceConsumablesList
+    modelType: SubmodelElementList
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/maintenanceinstructions/maintenanceconsumableslist/1/0
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - category: CONSTANT
+      description:
+      - language: de
+        text: "Die Sammlung enth\xE4lt alle Informationen und Details zu einem Verbrauchsmaterial,\
+          \ das f\xFCr die Wartung ben\xF6tigt wird. Dazu geh\xF6ren die Bezeichnung,\
+          \ die Bestellnummer, der Hersteller und eine Beschreibung."
+      - language: en
+        text: The collection contains all information and details about a consumable
+          required for maintenance. This includes the designation, order number, manufacturer
+          and a description.
+      idShort: MaintenanceConsumable
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/maintenanceinstructions/maintenanceconsumable/1/0
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        description:
+        - language: en
+          text: An ID can be assigned to uniquely identify a consumable, e.g. the
+            globalAssetId of the tool.
+        idShort: ConsumableID
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/consumableid/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        description:
+        - language: en
+          text: A name for the consumable can be stored to name the consumable more
+            understandable for humans.
+        idShort: ConsumableName
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/consumablename/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Sammelmenge des f\xFCr die Wartungsintervalle ben\xF6tigten Verbrauchsmaterials."
+        - language: en
+          text: Collection quantity of consumable required for maintenance intervals.
+        idShort: CollectionQuantityOfConsumable
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZerotToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/collectionquantityofconsumables/1/0
+          type: ExternalReference
+        value:
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Kollektion ben\xF6tige Anzahl des Verbrauchmaterials f\xFCr ein\
+              \ spezifisches Wartungsintervall"
+          - language: en
+            text: Collection total quantity of consumable required for a specific
+              maintenance intervals
+          idShort: QuantityOfConsumableForSpecificInterval__00__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZerotToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/quantityofconsumableforspecificinterval/1/0
+            type: ExternalReference
+          value:
+          - category: CONSTANT
+            description:
+            - language: de
+              text: "Ben\xF6tigte Gesamtanzahl des Verbrauchsmaterials f\xFCr einen\
+                \ Wartungsinterval"
+            - language: en
+              text: Total number of consumble required for specific maintenance interval
+            idShort: QuantityOfConsumable
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/quantityofconsumable/1/0
+              type: ExternalReference
+            valueType: xs:decimal
+          - category: CONSTANT
+            description:
+            - language: de
+              text: Referenz zu Namen eines spezifischen Wartungsintervals
+            - language: en
+              text: Referenceto name of specific maintenance interval
+            idShort: ReferenceNameOfMaintenance
+            modelType: ReferenceElement
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/referencenameofmanintainance/1/0
+              type: ExternalReference
+          - category: CONSTANT
+            description:
+            - language: de
+              text: Referenz zur ID eines spezifischen Wartungsintervals
+            - language: en
+              text: Reference to ID of specific maintenance interval
+            idShort: ReferenceToMaintenanceID
+            modelType: ReferenceElement
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/referencenameofmaintenance/1/0
+              type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Einheit zur ben\xF6tigten Gesamtmenge des Verbauchsmaterials. Beispiel:\
+            \ Blatt, Milliliter, Gramm, ..."
+        - language: en
+          text: 'Unit for the total quantity of consumable material required. Example:
+            sheet, millilitre, gram, ...'
+        idShort: UnitMaxQuantityOfConsumable
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZerotToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/unitmaxquantityofconsumable/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Name des Verbrauchsmaterialherstellers z.B. Max Mustermann GmbH
+        - language: en
+          text: Name of the consumables manufacturer e.g. Max Mustermann GmbH
+        idShort: CompanyNameSupplierConsumable
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/companynamesupplierconsumable/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: unique combination of numbers and letters issued by the manufacturer
+            that is used to identify the consumable for ordering
+        idShort: OrderCodeConsumableOfManufacturer
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///61987#ABA950#008
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO227#004
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Beschreibung des Verbauchsmaterials. Beispiel: Reinigungspapier;\
+            \ Farbe blau; Blattgr\xF6\xDFe 380x 380 mm doppellagig."
+        - language: en
+          text: 'Description of the consumables. Example: Cleaning paper; colour blue;
+            sheet size 380x 380 mm double-ply.'
+        idShort: ConsumableDescription
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/consumabledescription/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Angabe zur fachgerechten Entsorgung des Verbauchsmaterials.
+        - language: en
+          text: Information on the proper disposal of the consumables.
+        idShort: DisposalInstructionsForConsumable
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/disposalinstructionsforconsumable/1/0
+          type: ExternalReference
+      - description:
+        - language: en
+          text: Web site address where information about the consumable is given,
+            e.g. link to shop
+        idShort: AddressOfAdditionalLinkConsumable
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ326#004
+          type: ExternalReference
+        valueType: xs:string
+  - category: CONSTANT
+    description:
+    - language: de
+      text: "Gesamtliste der ben\xF6tigten Ersatzteile f\xFCr alle Wartungsintervalle"
+    - language: en
+      text: Total list of required spare parts for all maintenance intervals of an
+        asset. Each spare part is described/ defined in its own SMC.
+    idShort: MaintenanceSparePartList
+    modelType: SubmodelElementList
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/maintenanceinstructions/maintenancesparepartlist/1/0
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - category: CONSTANT
+      description:
+      - language: de
+        text: "Die Sammlung enth\xE4lt alle Informationen und Details zu einem Verbrauchsmaterial,\
+          \ das f\xFCr die Wartung ben\xF6tigt wird. Dazu geh\xF6ren die Bezeichnung,\
+          \ die Bestellnummer, der Hersteller und eine Beschreibung."
+      - language: en
+        text: The collection contains all information and details about a consumable
+          required for maintenance. This includes the designation, order number, manufacturer
+          and a description.
+      idShort: MaintenanceSparePart
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: htthttps://admin-shell.io/idta/maintenanceinstructions/maintenancesparepart/1/0
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        description:
+        - language: en
+          text: An ID can be assigned to uniquely identify a spare part, e.g. the
+            globalAssetId of the spare part.
+        idShort: SparePartID
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/sparepartid/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Eine Bezeichnung des Ersatzteils kann gespeichert werden, um das\
+            \ Ersatzteil f\xFCr den Menschen verst\xE4ndlicher zu benennen."
+        - language: en
+          text: A designation of the spare part can be stored to name the spare part
+            more understandable for people.
+        idShort: SparePartName
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZerotToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/sparepartname/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: "Kollektion ben\xF6tige Anzahl des Ersatzteils f\xFCr die Wartungsintervalle."
+        - language: en
+          text: Collection quantity of spare part required for maintenance intervals.
+        idShort: CollectionQuantityOfSparePart
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZerotToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/collectionquantityofsparepart/1/0
+          type: ExternalReference
+        value:
+        - category: CONSTANT
+          description:
+          - language: de
+            text: "Kollektion ben\xF6tige Anzahl der Ersatzteile f\xFCr ein spezifisches\
+              \ Wartungsintervall"
+          - language: en
+            text: Collection quantity of spare parts required for a specific maintenance
+              interval
+          idShort: CollectionQuantityOfSparepartForSpecificInterval__00__
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZerotToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/maintenanceinstructions/collectionquantityofsparepartforspecificinterval/1/0
+            type: ExternalReference
+          value:
+          - category: CONSTANT
+            description:
+            - language: de
+              text: "Ben\xF6tigte Menge des Ersatzteils f\xFCr einen spezifischen\
+                \ Wartungsintervall"
+            - language: en
+              text: Quantity of spare part required for specific maintenance interval
+            idShort: QuantityOfSparePart
+            modelType: Property
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZerotToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/quantityofsparepart/1/0
+              type: ExternalReference
+            valueType: xs:decimal
+          - category: CONSTANT
+            description:
+            - language: de
+              text: Referenz zu Namen eines spezifischen Wartungsintervals
+            - language: en
+              text: Referenceto name of specific maintenance interval
+            idShort: ReferenceNameOfMaintenance
+            modelType: ReferenceElement
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/referencenameofmaintenance/1/0
+              type: ExternalReference
+          - category: CONSTANT
+            description:
+            - language: de
+              text: Referenz zur ID eines spezifischen Wartungsintervals
+            - language: en
+              text: Reference to ID of specific maintenance interval
+            idShort: ReferenceNameOfMaintenance
+            modelType: ReferenceElement
+            qualifiers:
+            - type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/maintenanceinstructions/referencenameofmaintenance/1/0
+              type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Name des Ersatzteilherstellers z.B. Max Mustermann GmbH
+        - language: en
+          text: Name of the spare parts manufacturer e.g. Max Mustermann GmbH
+        idShort: CompanyNameSupplierSparePart
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/companynamesuppliersparepart/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: en
+          text: unique combination of numbers and letters issued by the manufacturer
+            that is used to identify the spare part for ordering
+        idShort: OrderCodeSparePartOfManufacturer
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZerotToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///61987#ABA950#008
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Beschreibung des Ersatzteils.
+        - language: en
+          text: Description of the spare part.
+        idShort: SparePartDescription
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/sparepartdescription/1/0
+          type: ExternalReference
+      - category: CONSTANT
+        description:
+        - language: de
+          text: Angabe zur fachgerechten Entsorgung des Ersatzteils.
+        - language: en
+          text: Information on the proper disposal of the spare part.
+        idShort: DisposalInstructionsForSparePart
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/maintenanceinstructions/disposalinstructionsforsparepart/1/0
+          type: ExternalReference
+      - description:
+        - language: en
+          text: Web site address where information about the consumable is given,
+            e.g. link to shop
+        idShort: AddressOfAdditionalLinkSparePart
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ326#004
+          type: ExternalReference
+        valueType: xs:string

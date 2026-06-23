@@ -1,0 +1,756 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    defaultThumbnail:
+      contentType: image/png
+      path: /IM0082877_jpgBig.jpg
+    globalAssetId: https://admin-shell.io/idta/asset/measurementvalue/1/0
+  id: https://admin-shell.io/idta/aas/measurementvalue/1/0
+  idShort: MeasurementValueAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/measurementValue/1/0
+    type: ModelReference
+conceptDescriptions:
+- description:
+  - language: en
+    text: The Submodel Template for Measurement Value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The Submodel Template for Measurement Value
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MeasurementValue
+  id: https://admin-shell.io/idta/SubmodelTemplate/measurementValue/1/0
+  idShort: MeasurementValue
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is the measured value of the sensor output
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is the measured value of the sensor output
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MeasuredValue
+  id: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+  idShort: MeasuredValue
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The value of the of measured sensor output
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The value of the of measured sensor output
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Value
+  id: https://admin-shell.io/idta/measurementvalue/value/1/0
+  idShort: Value
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The unit of the measured value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The unit of the measured value
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Unit
+  id: 0112/2///62720#UBA000
+  idShort: Unit
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Kind of measured value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Kind of measured value
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Kind
+  id: 0112/2///62683#ACI144
+  idShort: Kind
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The predefined measured value of the sensor
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The predefined measured value of the sensor
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MeasuredValuePreDefined
+  id: https://admin-shell.io/idta/measurementvalue/measuredvaluepredefined/1/0
+  idShort: MeasuredValuePreDefined
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The measured length between two points.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The measured length between two points.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Distance
+  id: 0112/2///61987#ABN718#001
+  idShort: Distance
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Date and time when the measurement was taken.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Date and time when the measurement was taken.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MeasurementTimestamp
+  id: 0112/2///61360_7#CBA007
+  idShort: MeasurementTimestamp
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This collection defines which semantic definition is used for measuredvalue
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This collection defines which semantic definition is used for measuredvalue
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Concept
+  id: https://admin-shell.io/idta/measurementvalue/concept/1/0
+  idShort: Concept
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The origin of the semantic description
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The origin of the semantic description
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Origin
+  id: https://admin-shell.io/idta/measurementvalue/origin/1/0
+  idShort: Origin
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The version of the semantic defintion used
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The version of the semantic defintion used
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Version
+  id: https://admin-shell.io/idta/measurementvalue/version/1/0
+  idShort: Version
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The identifier of the semantic definition used
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The identifier of the semantic definition used
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Identifier
+  id: https://admin-shell.io/idta/measurementvalue/identifier/1/0
+  idShort: Identifier
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The Qualifier of the measurement
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The Qualifier of the measurement
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MeasurementQualifier
+  id: https://admin-shell.io/idta/measurementvalue/measurementqualifier/1/0
+  idShort: MeasurementQualifier
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Quality of the measured value (e.g., Good, Bad, Uncertain and others like
+      out of range).
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Quality of the measured value (e.g., Good, Bad, Uncertain and others
+          like out of range).
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Quality
+  id: 0112/2///61360_7#CBA006
+  idShort: Quality
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Allowed minimum and maximum measurement limits.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Allowed minimum and maximum measurement limits.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Range
+  id: https://admin-shell.io/idta/meaurementvalue/range/1/0
+  idShort: Range
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Factor used to convert or adjust the measured value.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Factor used to convert or adjust the measured value.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Scale
+  id: https://admin-shell.io/idta/measurementvalue/scale/1/0
+  idShort: Scale
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Identifier linking the measurement to its source or device.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Identifier linking the measurement to its source or device.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Tag
+  id: 0112/2///61987#ABB271
+  idShort: Tag
+  modelType: ConceptDescription
+submodels:
+- description:
+  - language: en
+    text: The Submodel Template for Measurement Value
+  displayName:
+  - language: en
+    text: Measurement Value
+  id: https://admin-shell.io/idta/SubmodelTemplate/measurementValue/1/0
+  idShort: MeasurementValue
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: https://admin-shell.io/idta/SubmodelTemplate/measurementValue/1/0
+    type: ExternalReference
+  submodelElements:
+  - description:
+    - language: en
+      text: This is the measured value of the sensor output
+    displayName:
+    - language: en
+      text: Measured Value
+    idShort: MeasuredValue
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+      type: ExternalReference
+    value:
+    - category: VARIABLE
+      description:
+      - language: en
+        text: The value of the of measured sensor output
+      displayName:
+      - language: en
+        text: Value
+      idShort: Value
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/measurementvalue/value/1/0
+        type: ExternalReference
+      value: '17.356'
+      valueType: xs:float
+    - category: PARAMETER
+      description:
+      - language: en
+        text: The unit of the measured value
+      displayName:
+      - language: en
+        text: Unit
+      idShort: Unit
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UBA000
+        type: ExternalReference
+      value: m
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Kind of measured value
+      displayName:
+      - language: en
+        text: Kind
+      idShort: Kind
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62683#ACI144
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0112/2///62683#ACI144
+        type: ExternalReference
+      value: Distance
+      valueType: xs:string
+  - description:
+    - language: en
+      text: The predefined measured value of the sensor
+    displayName:
+    - language: en
+      text: Measured Value Pre Defined
+    idShort: MeasuredValuePreDefined
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/measurementvalue/measuredvaluepredefined/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: The measured length between two points.
+      displayName:
+      - language: en
+        text: Distance
+      idShort: Distance
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///61987#ABN718#001
+        type: ExternalReference
+      value: '17.356'
+      valueType: xs:float
+  - category: VARIABLE
+    description:
+    - language: en
+      text: Date and time when the measurement was taken.
+    displayName:
+    - language: en
+      text: Measurement Timestamp
+    idShort: MeasurementTimestamp
+    modelType: Property
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0112/2///61360_7#CBA007
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: 0112/2///61360_7#CBA008
+      type: ExternalReference
+    value: '2024-09-29T09:05:00'
+    valueType: xs:dateTime
+  - description:
+    - language: en
+      text: This collection defines which semantic definition is used for measuredvalue
+    displayName:
+    - language: en
+      text: Concept
+    idShort: Concept
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/measurementvalue/concept/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: The origin of the semantic description
+      displayName:
+      - language: en
+        text: Origin
+      idShort: Origin
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/measurementvalue/origin/1/0
+        type: ExternalReference
+      value: IEC-CDD / ECLASS / Other
+      valueType: xs:string
+    - description:
+      - language: en
+        text: The version of the semantic defintion used
+      displayName:
+      - language: en
+        text: Version
+      idShort: Version
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/measurementvalue/version/1/0
+        type: ExternalReference
+      value: '001'
+      valueType: xs:string
+    - description:
+      - language: en
+        text: The identifier of the semantic definition used
+      displayName:
+      - language: en
+        text: Identifier
+      idShort: Identifier
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/measurementvalue/identifier/1/0
+        type: ExternalReference
+      value: iec:62683:ACH695:Distance
+      valueType: xs:string
+  - description:
+    - language: en
+      text: The Qualifier of the measurement
+    displayName:
+    - language: en
+      text: Measurement Qualifier
+    idShort: MeasurementQualifier
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/measurementvalue/measurementqualifier/1/0
+      type: ExternalReference
+    value:
+    - category: VARIABLE
+      description:
+      - language: en
+        text: Quality of the measured value (e.g., Good, Bad, Uncertain and others
+          like out of range).
+      displayName:
+      - language: en
+        text: Quality
+      idShort: Quality
+      modelType: Property
+      qualifiers:
+      - kind: ValueQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/AllowedValue/1/0
+          type: ExternalReference
+        type: SMT/AllowedValue
+        value: good | bad | uncertain | others
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///61360_7#CTA052
+          type: ExternalReference
+        valueType: xs:string
+      - kind: TemplateQualifier
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///61360_7#CBA006
+        type: ExternalReference
+      value: good
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Allowed minimum and maximum measurement limits.
+      displayName:
+      - language: en
+        text: Range
+      idShort: Range
+      max: '100.00'
+      min: '-10.00'
+      modelType: Range
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/meaurementvalue/range/1/0
+        type: ExternalReference
+      valueType: xs:float
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Factor used to convert or adjust the measured value.
+      displayName:
+      - language: en
+        text: Scale
+      idShort: Scale
+      modelType: Property
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/measurementvalue/scale/1/0
+        type: ExternalReference
+      value: '1'
+      valueType: xs:integer
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Identifier linking the measurement to its source or device.
+      displayName:
+      - language: en
+        text: Tag
+      idShort: Tag
+      modelType: Property
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/sensor/measurementTag/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///61987#ABB271
+        type: ExternalReference
+      value: Device @ Station 1
+      valueType: xs:string

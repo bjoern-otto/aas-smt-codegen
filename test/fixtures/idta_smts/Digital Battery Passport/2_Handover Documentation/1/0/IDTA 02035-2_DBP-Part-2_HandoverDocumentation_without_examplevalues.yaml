@@ -1,0 +1,1577 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/HandoverDocumentation/2/0
+  displayName:
+  - language: en
+    text: handover documentation aas
+  id: https://admin-shell.io/idta/aas/HandoverDocumentation/2/0
+  idShort: HandoverDocumentationAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/DigitalBatteryPassport/HandoverDocumentation/1/0
+    type: ModelReference
+conceptDescriptions:
+- description:
+  - language: en
+    text: The Submodel defines a set meta data for the handover of documentation from
+      the manufacturer to the operator for industrial equipment
+  displayName:
+  - language: en
+    text: handover documentation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The Submodel defines a set meta data for the handover of documentation
+          from the manufacturer to the operator for industrial equipment
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: HandoverDocumentation
+  id: 0173-1#01-AHF578#003
+  idShort: HandoverDocumentation
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Documents
+  - language: de
+    text: "Dokumente (\xDCbergabedokumentation)"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information for a document identity
+      - language: de
+        text: "Informationen f\xFCr eine Dokumententit\xE4t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Documents (handover documentation)
+      - language: de
+        text: "Dokumente (\xDCbergabedokumentation)"
+      shortName:
+      - language: en
+        text: Documents
+      - language: de
+        text: Dokumente
+  id: 0173-1#02-ABI500#003
+  idShort: Documents
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SubmodelElementCollection holds the information for a VDI 2770 Document
+      entity
+  displayName:
+  - language: en
+    text: Document
+  - language: de
+    text: Dokument
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Each SubmodelElementCollection describes a document by standard, which
+          is associated to the particular Asset Administration Shell
+      - language: de
+        text: Jede SubmodelElementCollection beschreibt ein Dokument (siehe IEC 82045-1
+          und IEC 8245-2), das der jeweiligen Asset Administration Shell zugeordnet
+          ist
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document (handover documentation)
+      - language: de
+        text: "Dokument (\xDCbergabedokumentation)"
+      shortName:
+      - language: en
+        text: Document
+      - language: en
+        text: Dokument
+  id: 0173-1#02-ABI500#003/0173-1#01-AHF579#003
+  idShort: Document
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document IDs
+  - language: de
+    text: Dokumentidentifikatoren
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Set of document identifiers for the document. One ID in this collection
+          should be used as a preferred ID
+      - language: de
+        text: "Satz von Dokument-IDs f\xFCr das Dokument. Eine ID in dieser Sammlung\
+          \ sollte als bevorzugte ID verwendet werden "
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document identifiers
+      - language: en
+        text: Dokumentidentifikatoren
+      shortName:
+      - language: en
+        text: DocumentIds
+      - language: de
+        text: DokumentIds
+  id: 0173-1#02-ABI501#003
+  idShort: DocumentIds
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document ID
+  - language: de
+    text: Dokumentidentifikator
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about a document identification entity
+      - language: de
+        text: "Information f\xFCr eine Dokumentenidentifikations-Entit\xE4t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document identificator
+      - language: de
+        text: Dokumentidentifikator
+      shortName:
+      - language: en
+        text: DocuId
+      - language: de
+        text: DokuId
+  id: 0173-1#02-ABI501#003/0173-1#01-AHF580#003
+  idShort: DocumentId
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document domain ID
+  - language: de
+    text: Document Domain Identifikator
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of the domain in which the given DocumentId is unique.
+          The domain ID can e.g., be the name or acronym of the providing organisation
+      - language: de
+        text: "Identifikation der Dom\xE4ne, in der die angegebene DocumentId eindeutig\
+          \ ist. Die Domain-ID kann z. B. der Name oder das Akronym der bereitstellenden\
+          \ Organisation sein "
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document domain id
+      - language: de
+        text: Dokument Domain Identifikator
+      shortName:
+      - language: en
+        text: DocDomainId
+      - language: de
+        text: DokDomainId
+  id: 0173-1#02-ABH994#003
+  idShort: DocumentDomainId
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document identifier
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: alphanumeric character sequence uniquely identifying a document
+      - language: de
+        text: 'alphanumerische Zeichenfolge, die ein Dokument eindeutig identifiziert '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DocumentIdentifier
+      - language: be
+        text: Dokumentennummer
+      shortName:
+      - language: en
+        text: DocNumber
+      - language: de
+        text: DokNummer
+  id: 0173-1#02-AAO099#004
+  idShort: DocumentIdentifier
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document is primary
+  - language: de
+    text: "Dokument ist prim\xE4r"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: BOOLEAN
+      definition:
+      - language: en
+        text: "Flag indicating that a DocumentId within a collection of at least two\
+          \ DocumentId`s is the \u2018primary\u2019 identifier for the document. This\
+          \ is the preferred ID of the document (commonly from the point of view of\
+          \ the owner of the asset)"
+      - language: de
+        text: "Flag, das angibt, dass eine DocumentId innerhalb einer Sammlung von\
+          \ mindestens zwei DocumentIds die \u201Eprim\xE4re\u201C Kennung f\xFCr\
+          \ das Dokument ist. Dies ist die bevorzugte ID des Dokuments (\xFCblicherweise\
+          \ aus Sicht des Eigent\xFCmers des Assets) "
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DocumentIsPrimary
+      - language: de
+        text: "Dokument ist prim\xE4r"
+      shortName:
+      - language: en
+        text: DocPrimary
+      - language: de
+        text: "DokPrim\xE4r"
+  id: 0173-1#02-ABH995#003
+  idShort: DocumentIsPrimary
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document classifications
+  - language: de
+    text: Dokumentenklassifizierungen
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Set of information for describing the classification of the Document
+          according to ClassificationSystems
+      - language: de
+        text: "Satz von Informationen zur Beschreibung der Klassifizierung des Dokuments\
+          \ gem\xE4\xDF Klassifizierungssystemen "
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document classifications
+      - language: en
+        text: Dokumentenklassifizierungen
+      shortName:
+      - language: en
+        text: DocuClasses
+      - language: de
+        text: DokuKlassen
+  id: 0173-1#02-ABI502#003
+  idShort: DocumentClassifications
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document classification
+  - language: de
+    text: Dokumentklassifikation
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about a document classification entity
+      - language: de
+        text: "Information f\xFCr eine Dokumentenklassifikations-Entit\xE4t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document classification
+      - language: en
+        text: Dokumentklassifikation
+      shortName:
+      - language: en
+        text: DocuClass
+      - language: en
+        text: DokuKlass
+  id: 0173-1#02-ABI502#003/0173-1#01-AHF581#003
+  idShort: DocumentClassification
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: See also Section 2.2.
+  displayName:
+  - language: en
+    text: class ID
+  - language: de
+    text: Klassenidentifikator
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Unique ID of the document class within a classficationsystem
+      - language: de
+        text: Eindeutige ID der Dokumentenklasse innerhalb eines Klassifikationsystems
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Class identifyer
+      - language: de
+        text: Klassenidentifikator
+      shortName:
+      - language: en
+        text: ClassId
+      - language: de
+        text: KlassenId
+  id: 0173-1#02-ABH996#003
+  idShort: ClassId
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: See also Section 2.2.
+  displayName:
+  - language: en
+    text: class name
+  - language: de
+    text: Klassenname
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of the class in the classification system
+      - language: de
+        text: Name der Klasse im Klassifikationssystem
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Class name
+      - language: de
+        text: Klassenname
+      shortName:
+      - language: en
+        text: ClassName
+      - language: en
+        text: KlassName
+  id: 0173-1#02-ABJ219#002
+  idShort: ClassName
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'The default value "VDI2770:2020" should be used. '
+  displayName:
+  - language: en
+    text: classification system
+  - language: en
+    text: Klassifizierungssystem
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of the classification system
+      - language: en
+        text: 'Identifikation des Klassifikationssystems '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Classification system
+      - language: de
+        text: Klassifizierungssystem
+      shortName:
+      - language: en
+        text: ClassSystem
+      - language: de
+        text: KlassSystem
+  id: 0173-1#02-ABH997#003
+  idShort: ClassificationSystem
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document versions
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information elements of individual Document Version entities
+      - language: de
+        text: "Informationselemente einzelner VDI 2770 DocumentVersion Entit\xE4ten "
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DocumentVersions
+      shortName:
+      - language: en
+        text: DocuVersions
+      - language: en
+        text: DokuVersions
+  id: 0173-1#02-ABI503#003
+  idShort: DocumentVersions
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document version
+  - language: de
+    text: Document version
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about a document version entity
+      - language: en
+        text: "Information f\xFCr eine Dokumentenversdions-Entit\xE4t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document version
+      - language: en
+        text: Document version
+      shortName:
+      - language: en
+        text: DocuVersion
+      - language: en
+        text: DokuVersion
+  id: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+  idShort: DocumentVersion
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Language
+  - language: de
+    text: Sprache
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Language style of the document
+      - language: de
+        text: Sprachstil des Dokuments
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Language of document
+      - language: de
+        text: Sprache des Dokuments
+      shortName:
+      - language: en
+        text: DocLang
+      - language: de
+        text: DokSprache
+      valueList:
+        valueReferencePairs:
+        - value: en
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-AAN468#008
+            type: ExternalReference
+  id: 0173-1#02-AAN468#008
+  idShort: Language
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Version
+  - language: de
+    text: Dokumentenversion
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Design that partly deviates from the previous
+      - language: de
+        text: "Ausf\xFChrung, die in einigen Punkten von der vorhergehenden abweicht"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document version
+      - language: de
+        text: Dokumentenversion
+      shortName:
+      - language: en
+        text: DocVersion
+      - language: de
+        text: DokVersion
+  id: 0173-1#02-AAP003#005
+  idShort: Version
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Title
+  - language: de
+    text: Dokumententitel
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Name of the document
+      - language: de
+        text: Name des Dokuments
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document name
+      - language: de
+        text: Dokumentenname
+      shortName:
+      - language: en
+        text: DocName
+      - language: de
+        text: DokName
+  id: 0173-1#02-ABG940#003
+  idShort: Title
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Subtitle
+  - language: de
+    text: Untertitel
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: List of language-dependent subtitles of the document
+      - language: de
+        text: "Liste der sprachabh\xE4ngigen Untertitel des Dokuments"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Subtitle
+      - language: de
+        text: Untertitel
+      shortName:
+      - language: en
+        text: Subtitle
+      - language: de
+        text: Untertitel
+  id: 0173-1#02-ABH998#003
+  idShort: Subtitle
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Description
+  - language: de
+    text: Dokumentenbeschreibung
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Plain text characterizing the content of the document
+      - language: de
+        text: Klartext, der den Inhalt des Dokuments kennzeichnet
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document description
+      - language: de
+        text: Dokumentenbeschreibung
+      shortName:
+      - language: en
+        text: DocDescr
+      - language: de
+        text: DokBeschreib
+  id: 0173-1#02-AAN466#004
+  idShort: Description
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: digital file
+  - language: de
+    text: Digitale Datei
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: MIME-Type, file name and file contents given by the file SubmodelElement
+      - language: de
+        text: MIME-Typ, Dateiname und Dateiinhalt, die von der Datei SubmodelElement
+          vorgegeben werden
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Digital file
+      - language: de
+        text: Digitale Datei
+      shortName:
+      - language: en
+        text: DigitalFile
+      - language: de
+        text: DigitaleDatei
+      valueList:
+        valueReferencePairs:
+        - value: File
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABK126#002
+            type: ExternalReference
+  id: 0173-1#02-ABK126#002
+  idShort: DigitalFile
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta-02035-2
+    version: '1'
+  description:
+  - language: en
+    text: The Submodel defines a set meta data for the handover of documentation from
+      the manufacturer to the operator for industrial equipment
+  displayName:
+  - language: en
+    text: handover documentation
+  id: https://admin-shell.io/idta/SubmodelTemplate/DigitalBatteryPassport/HandoverDocumentation/1/0
+  idShort: HandoverDocumentation
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: 0173-1#01-AHF578#003
+    type: ModelReference
+  submodelElements:
+  - displayName:
+    - language: en
+      text: Documents
+    - language: de
+      text: "Dokumente (\xDCbergabedokumentation)"
+    idShort: Documents
+    modelType: SubmodelElementList
+    qualifiers:
+    - semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI500#003
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABI500#003/0173-1#01-AHF579#003
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/0173-1-02-ABI500-003
+      type: ExternalReference
+    - keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.handover_documentation:1.0.0#documents
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: This SubmodelElementCollection holds the information for a VDI 2770
+          Document entity
+      displayName:
+      - language: en
+        text: document
+      idShort: Document
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: OneToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI500#003/0173-1#01-AHF579#003
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI500#003~0/0173-1#01-AHF579#003
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABI500-003/0173-1-01-AHF579-003
+        type: ExternalReference
+      - keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.handover_documentation:1.0.0#Document
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: document classifications
+        - language: de
+          text: Dokumentklassifikationen
+        idShort: DocumentClassifications
+        modelType: SubmodelElementList
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI502#003
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI502#003/0173-1#01-AHF581#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI502-003
+          type: ExternalReference
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#documentClassifications
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: Set of information for describing the classification of the Document
+              according to a ClassificationSystem
+          displayName:
+          - language: en
+            text: document classification
+          - language: de
+            text: Dokumentklassifikation
+          idShort: DocumentClassification
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI502#003/0173-1#01-AHF581#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI502#003~0/0173-1#01-AHF581#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI502-003/0173-1-01-AHF581-003
+            type: ExternalReference
+          - keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentClassification
+            type: ExternalReference
+          value:
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: class name
+            - language: de
+              text: Klassenname
+            idShort: ClassName
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: Certificates, declarations
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABJ219#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABJ219-002
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#className
+              type: ExternalReference
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: class ID
+            - language: de
+              text: Klassenidentifikator
+            idShort: ClassId
+            modelType: Property
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: 02-04
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH996#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH996-003
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#classId
+              type: ExternalReference
+            valueType: xs:string
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: classification system
+            - language: de
+              text: Klassifizierungssystem
+            idShort: ClassificationSystem
+            modelType: Property
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: VDI2770:2020
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH997#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH997-003
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#classificationSystem
+              type: ExternalReference
+            valueType: xs:string
+      - displayName:
+        - language: en
+          text: document IDs
+        - language: de
+          text: Dokumentidentifikatoren
+        idShort: DocumentIds
+        modelType: SubmodelElementList
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI501#003
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI501#003/0173-1#01-AHF580#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI501-003
+          type: ExternalReference
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#documentIds
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: This SubmodelElementCollection holds the information for a VDI 2770
+              Document entity
+          displayName:
+          - language: en
+            text: document ID
+          - language: de
+            text: Dokumentidentifikator
+          idShort: DocumentId
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI501#003/0173-1#01-AHF580#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI501#003~0/0173-1#01-AHF580#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI501-003/0173-1-01-AHF580-003
+            type: ExternalReference
+          - keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentId
+            type: ExternalReference
+          value:
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: document domain ID
+            - language: de
+              text: Document Domain Identifikator
+            idShort: DocumentDomainId
+            modelType: Property
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: https://domain.com/...
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH994#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH994-003
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#documentDomainId
+              type: ExternalReference
+            valueType: xs:string
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: document identifier
+            - language: de
+              text: Dokumentennummer
+            idShort: DocumentIdentifier
+            modelType: Property
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: XF90-884
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAO099#004
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAO099-004
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#documentIdentifier
+              type: ExternalReference
+            valueType: xs:string
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: document is primary
+            - language: de
+              text: "Dokument ist prim\xE4r"
+            idShort: DocumentIsPrimary
+            modelType: Property
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: 'true'
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH995#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH995-003
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#documentIsPrimary
+              type: ExternalReference
+            valueType: xs:boolean
+      - displayName:
+        - language: en
+          text: document versions
+        - language: de
+          text: Dokumentenversionen
+        idShort: DocumentVersions
+        modelType: SubmodelElementList
+        qualifiers:
+        - semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI503#003
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABI503-003
+          type: ExternalReference
+        - keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.handover_documentation:1.0.0#documentVersions
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - displayName:
+          - language: en
+            text: document version
+          - language: de
+            text: Document version
+          idShort: DocumentVersion
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003/0173-1#01-AHF582#003
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI503#003~0/0173-1#01-AHF582#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABI503-003/0173-1-01-AHF582-003
+            type: ExternalReference
+          - keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.handover_documentation:1.0.0#DocumentVersion
+            type: ExternalReference
+          value:
+          - displayName:
+            - language: en
+              text: Language
+            - language: de
+              text: Sprache
+            idShort: Language
+            modelType: SubmodelElementList
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN468#008
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN468-008
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.shared:3.1.0#languages
+              type: ExternalReference
+            typeValueListElement: Property
+            value:
+            - displayName:
+              - language: en
+                text: language
+              - language: de
+                text: en (Englisch)
+              modelType: Property
+              qualifiers:
+              - semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: OneToMany
+                valueType: xs:string
+              - semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                  type: ExternalReference
+                type: ExampleValue
+                value: en
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-AAN468#008
+                type: ExternalReference
+              supplementalSemanticIds:
+              - keys:
+                - type: GlobalReference
+                  value: urn:samm:org.eclipse.esmf.samm:characteristic:2.1.0#Locale
+                type: ExternalReference
+              valueId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#07-AAS045#003
+                type: ExternalReference
+              valueType: xs:string
+            valueTypeListElement: xs:string
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: Version
+            - language: de
+              text: Dokumentenversion
+            idShort: Version
+            modelType: Property
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: V1.2
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAP003#005
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAP003-005
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#version
+              type: ExternalReference
+            valueType: xs:string
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: Title
+            - language: de
+              text: Dokumententitel
+            idShort: Title
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: Examplary title@en
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG940#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABG940-003
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#title
+              type: ExternalReference
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: Subtitle
+            - language: de
+              text: Untertitel
+            idShort: Subtitle
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: Examplary subtitle@en
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABH998#003
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABH998-003
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#subtitle
+              type: ExternalReference
+          - category: PARAMETER
+            displayName:
+            - language: en
+              text: Description
+            - language: de
+              text: Dokumentenbeschreibung
+            idShort: Description
+            modelType: MultiLanguageProperty
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: ZeroToOne
+              valueType: xs:string
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: ExampleValue
+              value: Abstract@en
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-AAN466#004
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-AAN466-004
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#description
+              type: ExternalReference
+          - displayName:
+            - language: en
+              text: digital files
+            - language: de
+              text: Digitale Dateien
+            idShort: DigitalFiles
+            modelType: SubmodelElementList
+            qualifiers:
+            - semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABK126#002
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: https://api.eclass-cdp.com/0173-1-02-ABK126-002
+              type: ExternalReference
+            - keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#digtialFiles
+              type: ExternalReference
+            typeValueListElement: File
+            value:
+            - contentType: application/pdf
+              displayName:
+              - language: en
+                text: digital files
+              - language: de
+                text: Name der spezifischen digitalen Datei@de
+              modelType: File
+              qualifiers:
+              - semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: OneToMany
+                valueType: xs:string
+              - semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/ExampleValue/1/0
+                  type: ExternalReference
+                type: ExampleValue
+                value: docu_cecc_fullmanual_DE.PDF
+                valueType: xs:string
+              - semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/AllowedIdShort/1/0
+                  type: ExternalReference
+                type: AllowedIdShort
+                value: DigitalFile[\d{2,3}]
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: 0173-1#02-ABK126#002
+                type: ExternalReference
+              supplementalSemanticIds:
+              - keys:
+                - type: GlobalReference
+                  value: urn:samm:io.admin-shell.idta.shared:3.1.0#ResourceWithContentType
+                type: ExternalReference
+  supplementalSemanticIds:
+  - keys:
+    - type: GlobalReference
+      value: https://api.eclass-cdp.com/0173-1-01-AHF578-003
+    type: ExternalReference
+  - keys:
+    - type: GlobalReference
+      value: urn:samm:io.admin-shell.idta.batterypass.handover_documentation:1.0.0#HandoverDocumentation
+    type: ExternalReference

@@ -1,0 +1,4465 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/ModuleTypePackage/1/0
+  description:
+  - language: en
+    text: AAS oft MTP type type32
+  id: https://admin-shell.io/idta/aas/ModuleTypePackage/1/0
+  idShort: ModuleTypePackageAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: www.vendor.com/ids/sm/5324_9041_1002_7612
+    type: ModelReference
+  - keys:
+    - type: Submodel
+      value: https://example.com/ids/sm/0455_7003_3012_9891
+    type: ModelReference
+  - keys:
+    - type: Submodel
+      value: www.vendor.com/ids/sm/4594_9041_1002_9069
+    type: ModelReference
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/ModuleTypePackage/1/0
+    type: ModelReference
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/ModuleTypePackageInstance/1/0
+    type: ModelReference
+  - keys:
+    - type: Submodel
+      value: http://example.com/id/instance/99920200206160529000012810
+    type: ModelReference
+- assetInformation:
+    assetKind: Instance
+    assetType: Instance
+    globalAssetId: https://admin-shell.io/idta/asset/ModuleTypePackageInstance/1/0
+  derivedFrom:
+    keys:
+    - type: AssetAdministrationShell
+      value: www.vendor.com/ids/sm/6233_9041_1002_7102
+    type: ModelReference
+  id: https://admin-shell.io/idta/aas/ModuleTypePackageInstance/1/0
+  idShort: ModuleTypePackageInstanceAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: www.vendor.com/ids/sm/4594_9041_1002_9069
+    type: ModelReference
+  - keys:
+    - type: Submodel
+      value: https://example.com/ids/sm/0455_7003_3012_9891
+    type: ModelReference
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/ModuleTypePackageInstance/1/0
+    type: ModelReference
+conceptDescriptions:
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer name
+      - language: de
+        text: Herstellername
+      shortName:
+      - language: en
+        text: Vendor
+  id: 0173-1#02-AAO677#002
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Feste und geordnete Menge von f\xFCr die Verwendung durch Personen\
+          \ bestimmte Informationen, die verwaltet und als Einheit zwischen Benutzern\
+          \ und System ausgetauscht werden kann."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Document
+      shortName:
+      - language: en
+        text: Document
+      sourceOfDefinition: '[ISO 15519-1:2010]'
+  id: http://admin-shell.io/vdi/2770/1/0/Document
+  idShort: Document
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: die eigentliche Identifikationsnummer
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DocumentId
+      shortName:
+      - language: en
+        text: DocumentId
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+  idShort: DocumentId
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Default is "false"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: is the primary document id of the document
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: IsPrimaryDocuId
+      shortName:
+      - language: en
+        text: IsPrimaryDocuId
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+  idShort: IsPrimaryDocumentId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: Eindeutige ID der Klasse in einer Klassifikation.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DocumentClassId
+      shortName:
+      - language: en
+        text: DocumentClassId
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+  idShort: DocumentClassId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Liste von sprachabh\xE4ngigen Namen zur ClassId. "
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DocumentClassName
+      shortName:
+      - language: en
+        text: DocumentClassName
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+  idShort: DocumentClassName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Eindeutige Kennung f\xFCr ein Klassifikationssystem. F\xFCr Klassifikationen\
+          \ nach VDI 2770 muss \"VDI2770:2018\" verwenden werden."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Classification System
+      - language: de
+        text: Klassifikationssystem
+      shortName:
+      - language: en
+        text: DocuClassifSystem
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+  idShort: DocumentClassificationSystem
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Zu jedem Dokument muss eine Menge von mindestens einer Dokumentenversion\
+          \ existieren. Es k\xF6nnen auch mehrere Dokumentenversionen ausgeliefert\
+          \ werden."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: Version des Dokuments
+      shortName:
+      - language: en
+        text: DocumentVersion
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+  idShort: DocumentVersion
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: Eine Liste der im Dokument verwendeten Sprachen.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Language
+      - language: de
+        text: Sprache
+      shortName:
+      - language: en
+        text: Language
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+  idShort: Language
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Verschiedene Versionen eines Dokuments m\xFCssen eindeutig identifizierbar\
+          \ sein. Die DocumentVersionId stellt eine innerhalb einer Dom\xE4ne eindeutige\
+          \ Versionsidentifikationsnummer dar."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DocumentVersionId
+      shortName:
+      - language: en
+        text: DocumentVersionId
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+  idShort: DocumentVersionId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Sprachabh\xE4ngiger Titel des Dokuments."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Title
+      - language: de
+        text: Titel
+      shortName:
+      - language: en
+        text: Title
+  id: http://admin-shell.io/vdi/2770/1/0/Description/Title
+  idShort: Title
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Sprachabh\xE4ngige, aussagekr\xE4ftige Zusammenfassung des Dokumenteninhalts."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Summary
+      shortName:
+      - language: en
+        text: Summary
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+  idShort: Summary
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: KeyWords
+      shortName:
+      - language: en
+        text: KeyWords
+  id: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+  idShort: KeyWords
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Datum und Uhrzeit, an dem der Status festgelegt wurde. Es muss das\
+          \ Datumsformat \u201EYYYY-MM-dd\u201C verwendet werden (Y = Jahr, M = Monat,\
+          \ d = Tag, siehe ISO 8601)."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SetDate
+      shortName:
+      - language: en
+        text: SetDate
+  id: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+  idShort: Date
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Jede Dokumentenversion stellt einen Zeitpunkt im Dokumentenlebenszyklus\
+          \ dar. Dieser Statuswert bezieht sich auf die Meilensteine im Dokumentenlebenszyklus.\
+          \ F\xFCr die Anwendung dieser Richtlinie sind die beiden folgenden Status\
+          \ zu verwenden: InReview (in Pr\xFCfung), Released (freigegeben)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: StatusValue
+      shortName:
+      - language: en
+        text: StatusValue
+  id: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+  idShort: LifeCycleStatusValue
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Festlegung einer Rolle f\xFCr die Organisation gem\xE4\xDF der folgenden\
+          \ Auswahlliste. Author (Autor), Customer (Kunde), Supplier (Zulieferer,\
+          \ Anbieter), Manufacturer (Hersteller), Responsible (Verantwortlicher)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Role
+      - language: de
+        text: Rolle
+      shortName:
+      - language: en
+        text: Role
+  id: http://admin-shell.io/vdi/2770/1/0/Party/Role
+  idShort: Role
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Die gebr\xE4uchliche Bezeichnung f\xFCr die Organisation."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: "gebr\xE4uchliche Bezeichnung f\xFCr Organisation"
+      - language: en
+        text: organization name
+      shortName:
+      - language: en
+        text: OrganizationName
+  id: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+  idShort: OrganizationName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: Der offizielle Namen der Organisation.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: offizieller Name der Organisation
+      - language: en
+        text: official name of the organization
+      shortName:
+      - language: en
+        text: OrgaOffName
+  id: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+  idShort: OrganizationOfficialName
+  isCaseOf:
+  - keys:
+    - type: GlobalReference
+      value: 0173-1#02-AAO677#002
+    type: ExternalReference
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: de
+        text: "Eine Datei, die die DocumentVersion repr\xE4sentiert. Neben der obligatorischen\
+          \ PDF/A Datei k\xF6nnen weitere Dateien angegeben werden."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DigitalFile
+      shortName:
+      - language: en
+        text: DigitalFile
+  id: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+  idShort: DigitalFile
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Operator-specific module name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DisplayName
+  id: https://admin-shell.io/vdi/2658/1/0/PEASubmodel/displayName
+  idShort: DisplayName
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: "ModuleTypePackage file included as a zipped package with ending \u201C\
+      .mtp\u201D"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MTPFile
+  id: https://admin-shell.io/vdi/2658/1/0/MTPSUCLib/ModuleTypePackage
+  idShort: MTPFile
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Collection containing references to documentation documents which are associated
+      with TagNames within the MTP file
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MTPReferences
+  id: https://admin-shell.io/vdi/2658/1/0/MTPReferences
+  idShort: MTPReferences
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Reference between (first) an element within the MTP file and (second) an
+      element within another submodel (e.g. a documentation element within a documentation
+      submodel)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MTPReference
+  id: https://admin-shell.io/vdi/2658/1/0/MTPReference
+  idShort: MTPReference
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SourceList
+  id: https://admin-shell.io/vdi/2658/1/0/MTPSUCLib/CommunicationSet/SourceList
+  idShort: SourceList
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: OPCUAServer
+  id: https://admin-shell.io/vdi/2658/1/0/MTPCommunicationSUCLib/ServerAssembly/OPCUAServer
+  idShort: OPCUAServer
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Operator-specific module description
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Description
+  id: https://admin-shell.io/vdi/2658/1/0/PEASubmodel/Description
+  idShort: Description
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    version: '1'
+  id: https://admin-shell.io/idta/SubmodelTemplate/ModuleTypePackage/1/0
+  idShort: ModuleTypePackage
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: https://admin-shell.io/vdi/2658/1/0/MTPSubmodel
+    type: ModelReference
+  submodelElements:
+  - category: CONSTANT
+    contentType: application/mtp
+    idShort: MTPFile
+    modelType: File
+    qualifiers:
+    - kind: ConceptQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/vdi/2658/1/0/MTPSUCLib/ModuleTypePackage
+      type: ExternalReference
+    value: /aasx/Example.aml
+  - idShort: DocumentationReferences
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: ZeroToMany
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/vdi/2658/1/0/MTPReferences
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      first:
+        keys:
+        - type: Submodel
+          value: www.vendor.com/ids/sm/6233_9041_1002_7102
+        - type: File
+          value: MTPFile
+        - type: FragmentReference
+          value: CAEX@ModuleTypePackage/BPXX_Freelance/CommunicationSet/InstanceList/M0013
+        type: ModelReference
+      idShort: M0013_Datasheet
+      modelType: RelationshipElement
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: OneToMany
+        valueType: xs:string
+      second:
+        keys:
+        - type: Submodel
+          value: http://example.com/id/instance/99920200206160529000012810
+        - type: SubmodelElementCollection
+          value: Document01
+        type: ModelReference
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/vdi/2658/1/0/MTPReference
+        type: ExternalReference
+  - idShort: BOMReferences
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: ZeroToMany
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/vdi/2658/1/0/MTPReferences
+      type: ExternalReference
+- id: www.vendor.com/ids/sm/5324_9041_1002_7612
+  idShort: AssetIdentification
+  kind: Instance
+  modelType: Submodel
+  submodelElements:
+  - category: CONSTANT
+    idShort: Manufacturer
+    modelType: Property
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-AAO677#002
+      type: ExternalReference
+    value: vendor.com
+    valueType: xs:string
+- id: www.vendor.com/ids/sm/4594_9041_1002_9069
+  idShort: AssetIdentification
+  kind: Instance
+  modelType: Submodel
+  submodelElements:
+  - idShort: SerialNumber
+    modelType: Property
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://opcfoundation.org/UA/DI/1.1/DeviceType/Serialnumber
+      type: ExternalReference
+    value: '4711'
+    valueType: xs:string
+  - category: CONSTANT
+    idShort: Manufacturer
+    modelType: Property
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-AAO677#002
+      type: ExternalReference
+    value: vendor.com
+    valueType: xs:string
+- administration:
+    revision: '0'
+    version: '1'
+  id: https://admin-shell.io/idta/SubmodelTemplate/ModuleTypePackageInstance/1/0
+  idShort: ProcessEquipmentAssembly
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: https://admin-shell.io/vdi/2658/1/0/PEASubmodel
+    type: ModelReference
+  submodelElements:
+  - category: CONSTANT
+    contentType: application/mtp
+    idShort: MTPFile
+    modelType: File
+    qualifiers:
+    - kind: ConceptQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/vdi/2658/1/0/MTPSUCLib/ModuleTypePackage
+      type: ExternalReference
+    value: /aasx/Example.aml
+  - idShort: SourceList
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/vdi/2658/1/0/MTPSUCLib/CommunicationSet/SourceList
+      type: ExternalReference
+    value:
+    - idShort: FreelanceOPCUA
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: OneToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/vdi/2658/1/0/MTPCommunicationSUCLib/ServerAssembly/OPCUAServer
+        type: ExternalReference
+      value:
+      - category: VARIABLE
+        idShort: DiscoveryUrl01
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/AllowedIdShort/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: OneToMany
+          valueType: xs:string
+        - kind: ConceptQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/AllowedIdShort/1/0
+            type: ExternalReference
+          type: AllowedIdShort
+          value: DiscoveryUrl[\d{2}]
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/opcua-server-datasheet/1/0/discovery-url
+          type: ExternalReference
+        value: opc.tcp://localhost:4800/BP11
+        valueType: xs:string
+      - category: PARAMETER
+        idShort: ApplicationUri01
+        modelType: Property
+        qualifiers:
+        - kind: ConceptQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/AllowedIdShort/1/0
+            type: ExternalReference
+          type: Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        - kind: ConceptQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/AllowedIdShort/1/0
+            type: ExternalReference
+          type: AllowedIdShort
+          value: ApplicationUri[\d{2}]
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/opcua-server-datasheet/1/0/application-uri
+          type: ExternalReference
+        value: urn:org.com:PEA1:UA Server
+        valueType: xs:string
+  - category: PARAMETER
+    idShort: DisplayName
+    modelType: MultiLanguageProperty
+    qualifiers:
+    - kind: ConceptQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/vdi/2658/1/0/PEASubmodel/DisplayName
+      type: ExternalReference
+    value:
+    - language: en
+      text: Operator-specific module name
+  - category: PARAMETER
+    idShort: Description
+    modelType: MultiLanguageProperty
+    qualifiers:
+    - kind: ConceptQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/vdi/2658/1/0/PEASubmodel/Description
+      type: ExternalReference
+    value:
+    - language: en
+      text: Operator-specific description
+  - idShort: DocumentationReferences
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: ConceptQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/vdi/2658/1/0/MTPReferences
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      first:
+        keys:
+        - type: Submodel
+          value: www.vendor.com/ids/sm/6233_9041_1002_7102
+        - type: File
+          value: MTPFile
+        - type: FragmentReference
+          value: CAEX@ModuleTypePackage/BPXX_Freelance/CommunicationSet/InstanceList/M0013
+        type: ModelReference
+      idShort: M0013_FAT_Protocol
+      modelType: RelationshipElement
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: Cardinality
+        value: OneToMany
+        valueType: xs:string
+      second:
+        keys:
+        - type: Submodel
+          value: https://example.com/ids/sm/0455_7003_3012_9891
+        - type: SubmodelElementCollection
+          value: Document03
+        type: ModelReference
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/vdi/2658/1/0/MTPReference
+        type: ExternalReference
+- id: http://example.com/id/instance/99920200206160529000012810
+  idShort: Documentation
+  kind: Instance
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: http://admin-shell.io/vdi/2770/1/0/Documentation
+    type: ModelReference
+  submodelElements:
+  - category: CONSTANT
+    idShort: Document01
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '64879470'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 02-02
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Drawings, plans
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V1.2
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Overview picture
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Overview picture"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Overview picture"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Overview picture'
+        - language: de
+          text: 'Zusammenfassung von: Overview picture'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Overview picture"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Overview picture'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Overview picture"
+        - language: fr
+          text: "Rep\xE8rs par: Overview picture"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: image/jpeg
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/praxis-projekte.jpg
+  - category: CONSTANT
+    idShort: Document02
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '47044325'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 02-01
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Technical specification
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: de
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V2.1.3
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: "VWSiD Pr\xE4sentation"
+        - language: de
+          text: "Deutsche \xDCbersetzung von: VWSiD Pr\xE4sentation"
+        - language: fr
+          text: "Traduction fran\xE7aise de: VWSiD Pr\xE4sentation"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: "Summary for: VWSiD Pr\xE4sentation"
+        - language: de
+          text: "Zusammenfassung von: VWSiD Pr\xE4sentation"
+        - language: fr
+          text: "R\xE9sum\xE9 de: VWSiD Pr\xE4sentation"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: "Keywords for: VWSiD Pr\xE4sentation"
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: VWSiD Pr\xE4sentation"
+        - language: fr
+          text: "Rep\xE8rs par: VWSiD Pr\xE4sentation"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/vws-im-detail-praesentation_DE.pdf
+  - category: CONSTANT
+    idShort: Document03
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '20745743'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 02-01
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Technical specification
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V2.1.4
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: AAS in details Presentation
+        - language: de
+          text: "Deutsche \xDCbersetzung von: AAS in details Presentation"
+        - language: fr
+          text: "Traduction fran\xE7aise de: AAS in details Presentation"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: AAS in details Presentation'
+        - language: de
+          text: 'Zusammenfassung von: AAS in details Presentation'
+        - language: fr
+          text: "R\xE9sum\xE9 de: AAS in details Presentation"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: AAS in details Presentation'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: AAS in details Presentation"
+        - language: fr
+          text: "Rep\xE8rs par: AAS in details Presentation"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/vws-in-detail-presentation_EN.pdf
+  - category: CONSTANT
+    idShort: Document04
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '52493967'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 02-01
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Technical specification
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V1.0
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Starter kit AAS
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Starter kit AAS"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Starter kit AAS"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Starter kit AAS'
+        - language: de
+          text: 'Zusammenfassung von: Starter kit AAS'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Starter kit AAS"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Starter kit AAS'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Starter kit AAS"
+        - language: fr
+          text: "Rep\xE8rs par: Starter kit AAS"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/Starter_VWSiD20_EN.pdf
+  - category: CONSTANT
+    idShort: Document05
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '2683661'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-04
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Maintenance, Inspection
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: de
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V3.2a
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Sicherer Bezug von CAE Daten
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Sicherer Bezug von CAE Daten"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Sicherer Bezug von CAE Daten"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Sicherer Bezug von CAE Daten'
+        - language: de
+          text: 'Zusammenfassung von: Sicherer Bezug von CAE Daten'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Sicherer Bezug von CAE Daten"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Sicherer Bezug von CAE Daten'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Sicherer Bezug von CAE Daten"
+        - language: fr
+          text: "Rep\xE8rs par: Sicherer Bezug von CAE Daten"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/sicherer-bezug-von-cae-daten_DE.pdf
+  - category: CONSTANT
+    idShort: Document06
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '24152954'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-04
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Maintenance, Inspection
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V3.6b
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Secure retrieval of CAE data
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Secure retrieval of CAE data"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Secure retrieval of CAE data"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Secure retrieval of CAE data'
+        - language: de
+          text: 'Zusammenfassung von: Secure retrieval of CAE data'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Secure retrieval of CAE data"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Secure retrieval of CAE data'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Secure retrieval of CAE data"
+        - language: fr
+          text: "Rep\xE8rs par: Secure retrieval of CAE data"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/Secure-Retrieval-of-CAE-Data_EN.pdf
+  - category: CONSTANT
+    idShort: Document07
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '16049999'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-02
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Operation
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: de
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Language02
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: 1403a
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: VWS/ AAS in praxis
+        - language: de
+          text: "Deutsche \xDCbersetzung von: VWS/ AAS in praxis"
+        - language: fr
+          text: "Traduction fran\xE7aise de: VWS/ AAS in praxis"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: VWS/ AAS in praxis'
+        - language: de
+          text: 'Zusammenfassung von: VWS/ AAS in praxis'
+        - language: fr
+          text: "R\xE9sum\xE9 de: VWS/ AAS in praxis"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: VWS/ AAS in praxis'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: VWS/ AAS in praxis"
+        - language: fr
+          text: "Rep\xE8rs par: VWS/ AAS in praxis"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/verwaltungsschale-praxis-flyer_DE.pdf
+  - category: CONSTANT
+    idShort: Document08
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '10232270'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-04
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Maintenance, Inspection
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: 2013-05a
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: AAS in details V2.0 specification
+        - language: de
+          text: "Deutsche \xDCbersetzung von: AAS in details V2.0 specification"
+        - language: fr
+          text: "Traduction fran\xE7aise de: AAS in details V2.0 specification"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: AAS in details V2.0 specification'
+        - language: de
+          text: 'Zusammenfassung von: AAS in details V2.0 specification'
+        - language: fr
+          text: "R\xE9sum\xE9 de: AAS in details V2.0 specification"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: AAS in details V2.0 specification'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: AAS in details V2.0 specification"
+        - language: fr
+          text: "Rep\xE8rs par: AAS in details V2.0 specification"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: text/plain
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: https://www.plattform-i40.de/PI40/Redaktion/EN/Downloads/Publikation/Details-of-the-Asset-Administration-Shell-Part1.pdf?__blob=publicationFile&v=5
+  - category: CONSTANT
+    idShort: Document09
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '24981566'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-04
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Maintenance, Inspection
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: fr
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: 2013-05a
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Paris Declaration
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Paris Declaration"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Paris Declaration"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Paris Declaration'
+        - language: de
+          text: 'Zusammenfassung von: Paris Declaration'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Paris Declaration"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Paris Declaration'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Paris Declaration"
+        - language: fr
+          text: "Rep\xE8rs par: Paris Declaration"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: text/plain
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: https://www.plattform-i40.de/PI40/Redaktion/EN/Downloads/Publikation/wg3-trilaterale-coop.pdf?__blob=publicationFile&v=4
+- id: https://example.com/ids/sm/0455_7003_3012_9891
+  idShort: Documentation
+  kind: Instance
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: http://admin-shell.io/vdi/2770/1/0/Documentation
+    type: ModelReference
+  submodelElements:
+  - category: CONSTANT
+    idShort: Document01
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '64879470'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 02-02
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Drawings, plans
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V1.2
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Overview picture
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Overview picture"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Overview picture"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Overview picture'
+        - language: de
+          text: 'Zusammenfassung von: Overview picture'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Overview picture"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Overview picture'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Overview picture"
+        - language: fr
+          text: "Rep\xE8rs par: Overview picture"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: image/jpeg
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/praxis-projekte.jpg
+  - category: CONSTANT
+    idShort: Document02
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '47044325'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 02-01
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Technical specification
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: de
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V2.1.3
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: "VWSiD Pr\xE4sentation"
+        - language: de
+          text: "Deutsche \xDCbersetzung von: VWSiD Pr\xE4sentation"
+        - language: fr
+          text: "Traduction fran\xE7aise de: VWSiD Pr\xE4sentation"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: "Summary for: VWSiD Pr\xE4sentation"
+        - language: de
+          text: "Zusammenfassung von: VWSiD Pr\xE4sentation"
+        - language: fr
+          text: "R\xE9sum\xE9 de: VWSiD Pr\xE4sentation"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: "Keywords for: VWSiD Pr\xE4sentation"
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: VWSiD Pr\xE4sentation"
+        - language: fr
+          text: "Rep\xE8rs par: VWSiD Pr\xE4sentation"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/vws-im-detail-praesentation_DE.pdf
+  - category: CONSTANT
+    idShort: Document03
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '20745743'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 02-01
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Technical specification
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V2.1.4
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: AAS in details Presentation
+        - language: de
+          text: "Deutsche \xDCbersetzung von: AAS in details Presentation"
+        - language: fr
+          text: "Traduction fran\xE7aise de: AAS in details Presentation"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: AAS in details Presentation'
+        - language: de
+          text: 'Zusammenfassung von: AAS in details Presentation'
+        - language: fr
+          text: "R\xE9sum\xE9 de: AAS in details Presentation"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: AAS in details Presentation'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: AAS in details Presentation"
+        - language: fr
+          text: "Rep\xE8rs par: AAS in details Presentation"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/vws-in-detail-presentation_EN.pdf
+  - category: CONSTANT
+    idShort: Document04
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '52493967'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 02-01
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Technical specification
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V1.0
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Starter kit AAS
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Starter kit AAS"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Starter kit AAS"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Starter kit AAS'
+        - language: de
+          text: 'Zusammenfassung von: Starter kit AAS'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Starter kit AAS"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Starter kit AAS'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Starter kit AAS"
+        - language: fr
+          text: "Rep\xE8rs par: Starter kit AAS"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/Starter_VWSiD20_EN.pdf
+  - category: CONSTANT
+    idShort: Document05
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '2683661'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-04
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Maintenance, Inspection
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: de
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V3.2a
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Sicherer Bezug von CAE Daten
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Sicherer Bezug von CAE Daten"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Sicherer Bezug von CAE Daten"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Sicherer Bezug von CAE Daten'
+        - language: de
+          text: 'Zusammenfassung von: Sicherer Bezug von CAE Daten'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Sicherer Bezug von CAE Daten"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Sicherer Bezug von CAE Daten'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Sicherer Bezug von CAE Daten"
+        - language: fr
+          text: "Rep\xE8rs par: Sicherer Bezug von CAE Daten"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/sicherer-bezug-von-cae-daten_DE.pdf
+  - category: CONSTANT
+    idShort: Document06
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '24152954'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-04
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Maintenance, Inspection
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: V3.6b
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Secure retrieval of CAE data
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Secure retrieval of CAE data"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Secure retrieval of CAE data"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Secure retrieval of CAE data'
+        - language: de
+          text: 'Zusammenfassung von: Secure retrieval of CAE data'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Secure retrieval of CAE data"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Secure retrieval of CAE data'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Secure retrieval of CAE data"
+        - language: fr
+          text: "Rep\xE8rs par: Secure retrieval of CAE data"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/Secure-Retrieval-of-CAE-Data_EN.pdf
+  - category: CONSTANT
+    idShort: Document07
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '16049999'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-02
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Operation
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: de
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Language02
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: 1403a
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: VWS/ AAS in praxis
+        - language: de
+          text: "Deutsche \xDCbersetzung von: VWS/ AAS in praxis"
+        - language: fr
+          text: "Traduction fran\xE7aise de: VWS/ AAS in praxis"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: VWS/ AAS in praxis'
+        - language: de
+          text: 'Zusammenfassung von: VWS/ AAS in praxis'
+        - language: fr
+          text: "R\xE9sum\xE9 de: VWS/ AAS in praxis"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: VWS/ AAS in praxis'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: VWS/ AAS in praxis"
+        - language: fr
+          text: "Rep\xE8rs par: VWS/ AAS in praxis"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: application/pdf
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: /aasx/documentation/verwaltungsschale-praxis-flyer_DE.pdf
+  - category: CONSTANT
+    idShort: Document08
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '10232270'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-04
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Maintenance, Inspection
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: en
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: 2013-05a
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: AAS in details V2.0 specification
+        - language: de
+          text: "Deutsche \xDCbersetzung von: AAS in details V2.0 specification"
+        - language: fr
+          text: "Traduction fran\xE7aise de: AAS in details V2.0 specification"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: AAS in details V2.0 specification'
+        - language: de
+          text: 'Zusammenfassung von: AAS in details V2.0 specification'
+        - language: fr
+          text: "R\xE9sum\xE9 de: AAS in details V2.0 specification"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: AAS in details V2.0 specification'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: AAS in details V2.0 specification"
+        - language: fr
+          text: "Rep\xE8rs par: AAS in details V2.0 specification"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: text/plain
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: https://www.plattform-i40.de/PI40/Redaktion/EN/Downloads/Publikation/Details-of-the-Asset-Administration-Shell-Part1.pdf?__blob=publicationFile&v=5
+  - category: CONSTANT
+    idShort: Document09
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/vdi/2770/1/0/Document
+      type: ExternalReference
+    value:
+    - category: CONSTANT
+      idShort: DocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/Id
+        type: ExternalReference
+      value: '24981566'
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: IsPrimaryDocumentId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentId/isPrimary
+        type: ExternalReference
+      value: 'true'
+      valueType: xs:boolean
+    - category: CONSTANT
+      idShort: DocumentClassId
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassId
+        type: ExternalReference
+      value: 03-04
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassName
+        type: ExternalReference
+      value: Maintenance, Inspection
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentClassificationSystem
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentClassification/ClassificationSystem
+        type: ExternalReference
+      value: VDI2770:2018
+      valueType: xs:string
+    - category: CONSTANT
+      idShort: DocumentVersion01
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion
+        type: ExternalReference
+      value:
+      - category: CONSTANT
+        idShort: Language01
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/Language
+          type: ExternalReference
+        value: fr
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: DocumentVersionId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentVersion/DocumentVersionId
+          type: ExternalReference
+        value: 2013-05a
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Title
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Description/Title
+          type: ExternalReference
+        value:
+        - language: en
+          text: Paris Declaration
+        - language: de
+          text: "Deutsche \xDCbersetzung von: Paris Declaration"
+        - language: fr
+          text: "Traduction fran\xE7aise de: Paris Declaration"
+      - category: CONSTANT
+        idShort: Summary
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/Summary
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Summary for: Paris Declaration'
+        - language: de
+          text: 'Zusammenfassung von: Paris Declaration'
+        - language: fr
+          text: "R\xE9sum\xE9 de: Paris Declaration"
+      - category: CONSTANT
+        idShort: KeyWords
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/DocumentDescription/KeyWords
+          type: ExternalReference
+        value:
+        - language: en
+          text: 'Keywords for: Paris Declaration'
+        - language: de
+          text: "Stichw\xF6rter f\xFCr: Paris Declaration"
+        - language: fr
+          text: "Rep\xE8rs par: Paris Declaration"
+      - category: CONSTANT
+        idShort: SetDate
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/SetDate
+          type: ExternalReference
+        value: '2020-02-06'
+        valueType: xs:date
+      - category: CONSTANT
+        idShort: StatusValue
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/LifeCycleStatus/StatusValue
+          type: ExternalReference
+        value: Released
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: Role
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Party/Role
+          type: ExternalReference
+        value: Author
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationName
+          type: ExternalReference
+        value: Example company
+        valueType: xs:string
+      - category: CONSTANT
+        idShort: OrganizationOfficialName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/Organization/OrganizationOfficialName
+          type: ExternalReference
+        value: Example company Ltd.
+        valueType: xs:string
+      - category: CONSTANT
+        contentType: text/plain
+        idShort: DigitalFile
+        modelType: File
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/vdi/2770/1/0/StoredDocumentRepresentation/DigitalFile
+          type: ExternalReference
+        value: https://www.plattform-i40.de/PI40/Redaktion/EN/Downloads/Publikation/wg3-trilaterale-coop.pdf?__blob=publicationFile&v=4

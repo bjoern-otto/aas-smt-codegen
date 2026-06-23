@@ -1,0 +1,2511 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: NotApplicable
+    assetType: ''
+    defaultThumbnail:
+      contentType: image/jpeg
+      path: /aasx/files/TechDatExample.jpg
+    globalAssetId: https://admin-shell.io/idta/asset/TechnicalData/2/0/Example
+  id: https://admin-shell.io/idta/aas/TechnicalData/2/0/Example
+  idShort: TechnicalDataAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/TechnicalData/2/0
+    type: ModelReference
+conceptDescriptions:
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: General information, for example ordering and manufacturer information
+      - language: de
+        text: Generelle Informationen, zum Beispiel Bestell- und Herstellerinformationen
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: General information
+      - language: de
+        text: Allgemeine Informationen
+      shortName:
+      - language: en
+        text: General
+      - language: de
+        text: Allgemein
+  id: 0173-1#02-ABK161#002/0173-1#01-AHX838#002
+  idShort: GeneralInformation
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Legally valid designation of the natural or judicial person which is
+          directly responsible for the design, production, packaging and labeling
+          of a product in respect to its being brought into circulation
+      - language: de
+        text: "Bezeichnung f\xFCr eine nat\xFCrliche oder juristische Person, die\
+          \ f\xFCr die Auslegung, Herstellung und Verpackung sowie die Etikettierung\
+          \ eines Produkts im Hinblick auf das 'Inverkehrbringen' im eigenen Namen\
+          \ verantwortlich ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer name
+      - language: de
+        text: Herstellername
+      shortName:
+      - language: en
+        text: Manufacturer
+      - language: de
+        text: Hersteller
+  id: 0173-1#02-AAO677#004
+  idShort: ManufacturerName
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Imagefile for logo of the company provided in common format (.png, .jpg)
+      - language: de
+        text: "Bilddatei f\xFCr Logo der Firma im gebr\xE4uchlichen Format (.png,\
+          \ .jpg)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Company logo
+      - language: de
+        text: Firmenlogo
+      shortName:
+      - language: en
+        text: Logo
+      - language: de
+        text: Logo
+  id: 0173-1#02-ABI776#002
+  idShort: CompanyLogo
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Short description of the product (short text)
+      - language: de
+        text: Kurze Beschreibung des Produktes (Kurztext)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer product designation
+      - language: de
+        text: Herstellerproduktbezeichnung
+      shortName:
+      - language: en
+        text: Designation
+      - language: de
+        text: Bezeichnung
+  id: 0173-1#02-AAW338#003
+  idShort: ManufacturerProductDesignation
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: unique product identifier of the manufacturer
+      - language: de
+        text: eindeutiger Produktidentifikator des Herstellers
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer article number
+      - language: de
+        text: Herstellerartikelnummer
+      shortName:
+      - language: en
+        text: Articlenumber
+      - language: de
+        text: Artikelnummer
+  id: 0173-1#02-AAO676#005
+  idShort: ManufacturerArticleNumber
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: by manufactures issued unique combination of numbers and letters used
+          to identify the device for ordering
+      - language: de
+        text: "vom Hersteller vergebene eindeutige Zahlen- und Buchstabenkombination,\
+          \ mit der das Ger\xE4t f\xFCr die Bestellung identifiziert wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Manufacturer order code
+      - language: de
+        text: Bestellcode des Herstellers
+      shortName:
+      - language: en
+        text: Ordercode
+      - language: de
+        text: Bestellcode
+  id: 0173-1#02-AAO227#004
+  idShort: ManufacturerOrderCode
+  isCaseOf: []
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Product images
+  - language: de
+    text: Produktbilder
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Pictorial representations of the product also related to different applications
+      - language: de
+        text: "Bildliche Darstellungen des Produktes auch bezogen auf verschiedene\
+          \ Anwendungsf\xE4lle"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product images
+      - language: de
+        text: Produktbilder
+      shortName:
+      - language: en
+        text: Images
+      - language: de
+        text: Bilder
+  id: 0173-1#02-ABM220#001
+  idShort: ''
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Product image
+  - language: de
+    text: Produktbild
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Pictorial representation of the product related to an application
+      - language: de
+        text: Bildliche Darstellung des Produktes bezogen auf einen Anwendungsfall
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Produkt image
+      - language: de
+        text: Produktbild
+      shortName:
+      - language: en
+        text: Image
+      - language: de
+        text: Bild
+  id: 0173-1#02-ABM220#001/0173-1#01-AHY911#001
+  idShort: ProductImage
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Product image
+  - language: de
+    text: Bild Sachaufnahme
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Picture of the product (low resolution) 72 dpi / rgb (GIF or JPG)
+      - language: de
+        text: "Bild des Produkts (niedrige Aufl\xF6sung) 72 dpi / rgb (GIF oder JPG)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product image
+      - language: de
+        text: Bild Sachaufnahme
+      shortName:
+      - language: en
+        text: Productimage
+      - language: de
+        text: Produktbild
+  id: 0173-1#02-ABK291#002
+  idShort: ImageFile
+  isCaseOf: []
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Notes or explanations about the image provided
+  - language: de
+    text: "Hinweise oder Erkl\xE4rungen zum bereitgestellten Bild"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Notes or explanations about the image provided
+      - language: de
+        text: "Hinweise oder Erkl\xE4rungen zum bereitgestellten Bild"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Image note
+      - language: de
+        text: Bildbeschreibung
+      shortName:
+      - language: en
+        text: Imagenote
+      - language: de
+        text: Bildbeschreibung
+  id: 0173-1#02-ABL423#001
+  idShort: ImageNote
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Product classifications by association of product classes with common
+          classification systems
+      - language: de
+        text: "Produktklassifizierungen durch Zuordnung von Produktklassen zu g\xE4\
+          ngigen Klassifizierungssystemen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product classifications
+      - language: de
+        text: Produktklassifikationen
+      shortName:
+      - language: en
+        text: Classifications
+      - language: de
+        text: Klassifikationen
+  id: 0173-1#02-ABK162#002
+  idShort: ProductClassifications
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Single product classification item by association with product class
+          in a particular classification system or property dictionary
+      - language: de
+        text: "Einzelnes Produktklassifizierungselement durch Zuordnung zu einer Produktklasse\
+          \ in einem bestimmten Klassifizierungssystem oder Eigenschaftsw\xF6rterbuch"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product classification
+      - language: de
+        text: Produktklassifikation
+      shortName:
+      - language: en
+        text: Classification
+      - language: de
+        text: Klassifikation
+  id: 0173-1#02-ABK162#002/0173-1#01-AHX839#002
+  idShort: ProductClassification
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Reference to the scheduled collection of abstract concepts that are
+          used to distinguish and order objects
+      - language: de
+        text: "Referenz der planm\xE4\xDFige Sammlung von abstrakten Konzepten, die\
+          \ zur Abgrenzung und Ordnung von Objekten verwendet werden"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Classification system
+      - language: de
+        text: Klassifikationssystem
+      shortName:
+      - language: en
+        text: ClassSystem
+      - language: de
+        text: KlassenSystem
+  id: 0173-1#02-ABL424#001
+  idShort: ClassificationSystem
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Referenced state of the published classification system
+      - language: de
+        text: Referenziertes Stadium des publizierten Klassifikationssystems
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Version of the classification system
+      - language: de
+        text: Version des Klassifikationssystems
+      shortName:
+      - language: en
+        text: ClassVersion
+      - language: de
+        text: KlassenVersion
+  id: 0173-1#02-AAR710#003
+  idShort: ClassificationSystemVersion
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Classification system URL
+      - language: de
+        text: URL des Klassifikationssystems
+      shortName:
+      - language: en
+        text: ClassUrl
+      - language: de
+        text: KlassenURL
+  id: https://admin-shell.io/IDTA/TechnicalData/ProductClassifications/ProduktClassification/ClassificationSystemUrl/2/0
+  idShort: ClassificationSystemUrl
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Class of the associated product or industrial equipment in the classification
+          system. According to the notation of the system (IRDI)
+      - language: de
+        text: "Klasse des zugeh\xF6rigen Produkts oder der zugeh\xF6rigen Industrieausr\xFC\
+          stung im Klassifikationssystem. Entsprechend der Notation des Systems (IRDI)"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product class ID
+      - language: de
+        text: Produktklassen ID
+      shortName:
+      - language: en
+        text: ClassID
+      - language: de
+        text: KlassenID
+  id: 0173-1#02-ABG776#003
+  idShort: ProductClassId
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Unique class code in a classification hierarchy
+      - language: de
+        text: Eindeutige Kodierung einer Klasse in einer Klassifikationshierarchie
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product Class Coded Name
+      - language: de
+        text: Produktklasse Coded Name
+      shortName:
+      - language: en
+        text: ProductCCN
+      - language: de
+        text: ProduktCCN
+  id: 0173-1#02-ABK128#002
+  idShort: ProductClassCodedName
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of product class in the used classification system
+      - language: de
+        text: Name der Produktklasse im verwendeten Klassifikationssystem
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Product class name
+      - language: de
+        text: Produktklasse Name
+      shortName:
+      - language: en
+        text: ClassName
+      - language: de
+        text: Klassenname
+  id: 0173-1#02-ABK273#002
+  idShort: ProductClassName
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Reference to technical property area
+      - language: de
+        text: Referenz auf einen technsichen Merkmalsbereich
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Reference to technical property area
+      - language: de
+        text: Referenz auf einen technsichen Merkmalsbereich
+      shortName:
+      - language: en
+        text: RefPropArea
+      - language: de
+        text: RefMerkmBereich
+  id: 0173-1#02-ABL358#002
+  idShort: ReferenceToTechnicalPropertyArea
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: List of all technical property areas
+      - language: de
+        text: Liste aller technischen Merkmalsbereiche
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Technical property areas
+      - language: de
+        text: Technsiche Merkmalsbereiche
+      shortName:
+      - language: en
+        text: PropAreas
+      - language: de
+        text: Merkmalsbereiche
+  id: 0173-1#02-ABK163#002
+  idShort: ''
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Specific property area referenced by a product classification
+      - language: de
+        text: Spezifischer Merkmalsbereich referenziert von einer Produktklassifikation
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Technical property area
+      - language: de
+        text: Technischer Merkmalsbereich
+      shortName:
+      - language: en
+        text: PropArea
+      - language: de
+        text: MerkmalsBereich
+  id: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+  idShort: TechnicalPropertyArea
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Arbitrary SubmodelElement with semanticId possibly referring to a ConceptDescription
+          can be used within the Technical Properties.
+      - language: de
+        text: "Ein beliebiges SubmodelElement mit semanticId, das m\xF6glicherweise\
+          \ auf eine ConceptDescription verweist, kann innerhalb der technischen Eigenschaften\
+          \ verwendet werden."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Arbitrary element
+      - language: de
+        text: beliebiges Element
+      shortName:
+      - language: en
+        text: Arbitrary
+      - language: de
+        text: Beliebig
+  id: https://admin-shell.io/IDTA/TechnicalData/{arbitrary}/2/0
+  idShort: '{arbitrary}'
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Further information on the product, the validity of the information
+          provided and this data record
+      - language: de
+        text: "Weitere Informationen \xFCber das Produkt, die G\xFCltigkeit der bereitgestellten\
+          \ Informationen und diesen Datensatz"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Further information
+      - language: de
+        text: Weitere Informationen
+      shortName:
+      - language: en
+        text: FurtherInfo
+      - language: de
+        text: WeitereInfo
+  id: 0173-1#02-ABK164#002
+  idShort: FurtherInformation
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Statement by the manufacturer in text form, e.g. scope of validity of
+          the statements, scopes of application, conditions of operation.
+      - language: de
+        text: "Erkl\xE4rung des Herstellers in Textform, z.B. G\xFCltigkeitsbereich\
+          \ der Aussagen, Anwendungsbereiche, Einsatzbedingungen"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Text statement
+      - language: de
+        text: Anweisung im Text
+      shortName:
+      - language: en
+        text: TextStatement
+      - language: de
+        text: TextAnweisung
+  id: 0173-1#02-ABK134#002
+  idShort: TextStatement
+  isCaseOf: []
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: DATE
+      definition:
+      - language: en
+        text: Date at which a product, process, norm or similar becomes invalid
+      - language: de
+        text: "Datum, bis zu dem ein Produkt, ein Verfahren, eine Norm o.\xE4. g\xFC\
+          ltig ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Validity date
+      - language: de
+        text: Verfallsdatum
+      shortName:
+      - language: en
+        text: ValidDate
+      - language: en
+        text: Verfallsdatum
+  id: 0173-1#02-ABL775#001
+  idShort: ValidDate
+  isCaseOf: []
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Subdivision possibility for properties, which has no specific (machine-readable)
+      semanticId
+  - language: en
+    text: 'Note: The idShort is arbitrary.'
+  - language: en
+    text: 'Note: Using displayName is recommended.'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Subdivision possibility for properties, which has no specific (machine-readable)
+          semanticId
+      - language: de
+        text: "Unterteilungsm\xF6glichkeit f\xFCr Eigenschaften, die keine spezifische\
+          \ (maschinenlesbare) semantische ID haben"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Section
+      - language: de
+        text: Sektion
+      shortName:
+      - language: en
+        text: Section
+      - language: de
+        text: Sektion
+  id: https://admin-shell.io//IDTA/TechnicalData/Section/1/0
+  idShort: Section
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "Specific description areas for multiple use cases or areas of \u200B\
+          \u200Bapplication"
+      - language: de
+        text: "Spezifische Beschreibungsbereiche f\xFCr mehrere Anwendungsf\xE4lle\
+          \ oder Anwendungsbereiche"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Specific descriptions
+      - language: de
+        text: Spezifiche Beschreibungen
+      shortName:
+      - language: en
+        text: SpecDescrisptions
+      - language: de
+        text: SpezBeschreibungen
+  id: 0173-1#02-ABM221#001
+  idShort: ''
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Note: The idShort is arbitrary.'
+  - language: en
+    text: 'Note: Using displayName is recommended for the titel of the specific description.'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "Specific description for a use case or area of \u200B\u200Bapplication"
+      - language: de
+        text: "Spezifische Beschreibung f\xFCr einen Anwendungsfall oder ein Einsatzgebiet"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Specific description
+      - language: de
+        text: Spezifiche Beschreibung
+      shortName:
+      - language: en
+        text: SpecDescription
+      - language: de
+        text: SpezBeschreibung
+  id: 0173-1#02-ABM221#001/0173-1#01-AHY912#001
+  idShort: SpecificDescription
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ECLASS
+      - language: de
+        text: ECLASS
+      value: ECLASS
+  id: 0173-1#07-ABB367#003
+  idShort: ECLASS
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: IEC CDD
+      - language: de
+        text: IEC CDD
+      value: IEC CDD
+  id: 0173-1#07-ACB994#001
+  idShort: IEC CDD
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: customer specific
+      - language: de
+        text: kundenspezifisch
+      value: customer specific
+  id: 0173-1#07-ACB894#001
+  idShort: customer specific
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: Material of the housing
+  - language: de
+    text: "Werkstoff des Geh\xE4uses"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: material from which the housing is made
+      - language: de
+        text: "Werkstoff, aus dem das Geh\xE4use hergestellt ist"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Material of the housing
+      - language: de
+        text: "Werkstoff des Geh\xE4uses"
+      valueList:
+        valueReferencePairs:
+        - value: plastic
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-WAA113#006
+            type: ExternalReference
+        - value: brass nickel-plated
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-AAV190#003
+            type: ExternalReference
+  id: 0173-1#02-BAC461#018
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: plastic
+      - language: de
+        text: Kunststoff
+      value: plastic
+  id: 0173-1#07-WAA113#006
+  idShort: plastic
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: brass nickel-plated
+      - language: de
+        text: Messing vernickelt
+      value: brass nickel-plated
+  id: 0173-1#07-AAV190#003
+  idShort: brass_nickel_plated
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: extension, measured as spacing through the middle line (rotary axis)
+          between two points on the circumference
+      - language: de
+        text: "Ausdehnung, gemessen als Abstand durch die Mittellinie (Rotationsachse)\
+          \ zwischen zwei Punkten auf dem Umfang\xDCbersetzung-Qualit\xE4tsstufe"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: diameter
+      - language: de
+        text: Durchmesser
+      unit: mm
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAC895#009
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-AAC895-009
+        type: ExternalReference
+  id: 0173-1#02-AAC895#009
+  idShort: diameter
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: upper limit of the temperature range of the surrounding space in which
+          the component, the pipework or the system can be operated
+      - language: de
+        text: oberer Grenzwert des Temperaturbereichs des umgebenden Raumes in dem
+          das Bauteil, das Leitungssystem oder die Anlage betrieben werden darf
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: max. ambient temperature
+      - language: de
+        text: max. Umgebungstemperatur
+      unit: "\xB0C"
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#05-AAA567#006
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-05-AAA567-006
+        type: ExternalReference
+  id: 0173-1#02-BAA039#012
+  idShort: max_ambient_temperature
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Type of voltage required for operation of the device
+      - language: de
+        text: bestimmte Form der Spannung, die angibt, ob das Betriebsmittel mit Wechselspannung
+          (AC), Gleichspannung (DC), Wechsel-/Gleichstrom (AC/DC) oder modulierter
+          Gleichspannung (UC) betrieben werden kann
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Operating voltage type
+      - language: de
+        text: Art der Betriebsspannung
+      symbol: ''
+      value: ''
+      valueList:
+        valueReferencePairs:
+        - value: DC
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-BAA318#005
+            type: ExternalReference
+  id: 0173-1#02-BAC064#011
+  idShort: Operating_voltage_type
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DC
+      - language: de
+        text: DC
+      value: DC
+  id: 0173-1#07-BAA318#005
+  idShort: DC
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: housing or body material
+      - language: de
+        text: "Geh\xE4usewerkstoff"
+      valueList:
+        valueReferencePairs:
+        - value: plastic
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACH235#001
+            type: ExternalReference
+        - value: metal
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACH236#001
+            type: ExternalReference
+  id: 0112/2///62683#ACE260#001
+  idShort: housing_or_body_material
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: plastic
+      - language: de
+        text: Kunststoff
+      value: plastic
+  id: 0112/2///62683#ACH235#001
+  idShort: plastic
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: metal
+      - language: de
+        text: Metall
+      value: metal
+  id: 0112/2///62683#ACH236#001
+  idShort: metal
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: diameter of circular cross section of the device
+      - language: de
+        text: "Durchmesser des kreisf\xF6rmigen Querschnitts des Ger\xE4ts"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: diameter of the device
+      - language: de
+        text: "Ger\xE4tedurchmesser"
+      unit: mm
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA862
+        type: ExternalReference
+  id: 0112/2///62683#ACE810#001
+  idShort: diameter_of_the_device
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: operating temperature limits, determined under prescribed conditions,
+          of the air surrounding the complete switching device
+      - language: de
+        text: "Betriebstemperaturgrenzen, festgelegt unter den vorgeschriebenen Bedingungen\
+          \ f\xFCr die Umgebungsluft, die das Schaltger\xE4t umgibt"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ambient air temperature
+      - language: de
+        text: Umgebungstemperatur
+      unit: "\xB0C"
+      unitId:
+        keys:
+        - type: GlobalReference
+          value: 0112/2///62720#UAA033#001
+        type: ExternalReference
+  id: 0112/2///62683#ACE440#001
+  idShort: ambient_air_temperature
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: kind of electric current supply
+      - language: de
+        text: Art der elektrischen Stromversorgung
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: kind of current
+      - language: de
+        text: Stromart
+      valueList:
+        valueReferencePairs:
+        - value: d.c.
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACH351#001
+            type: ExternalReference
+  id: 0112/2///62683#ACE601#001
+  idShort: kind_of_current
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: d.c.
+      - language: de
+        text: DC
+      value: d.c.
+  id: 0112/2///62683#ACH351#001
+  idShort: d.c.
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: definition of housing
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Housing
+      - language: de
+        text: "Geh\xE4use"
+  id: customerId001
+  idShort: Housing
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: definition of diameter of sensor
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Diameter of sensor
+      - language: de
+        text: Durchmesser des Sensors
+      unit: mm
+  id: customerId002
+  idShort: Diameter_of_sensor
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: definition of sensor range
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Sensor range
+      - language: de
+        text: Sensorreichweite
+  id: customerId003
+  idShort: Sensor_range
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta-02003-2-0
+    version: '2'
+  description:
+  - language: en
+    text: Submodel containing technical data of the asset and associated product classificatons
+  - language: de
+    text: "Teilmodell, das die technischen Daten des Assets und die zugeh\xF6rigen\
+      \ Produktklassifizierungen enth\xE4lt"
+  id: https://admin-shell.io/idta/SubmodelTemplate/TechnicalData/2/0
+  idShort: TechnicalData
+  kind: Instance
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: 0173-1#01-AHX837#002
+    type: ModelReference
+  submodelElements:
+  - displayName:
+    - language: en
+      text: General information
+    - language: de
+      text: Allgemeine Informationen
+    idShort: GeneralInformation
+    modelType: SubmodelElementCollection
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABK161#002/0173-1#01-AHX838#002
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/ 0173-1-02-ABK161-002/0173-1-01-AHX838-002
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      displayName:
+      - language: en
+        text: Manufacturer name
+      - language: de
+        text: Herstellername
+      idShort: ManufacturerName
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO677#004
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-AAO677-004
+        type: ExternalReference
+      value: Manufacturer AG
+      valueType: xs:string
+    - contentType: image/jpeg
+      displayName:
+      - language: en
+        text: Company logo
+      - language: de
+        text: Firmenlogo
+      idShort: CompanyLogo
+      modelType: File
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABI776#002
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABI776-002
+        type: ExternalReference
+      value: /aasx/files/companyLogo.jpg
+    - category: PARAMETER
+      displayName:
+      - language: en
+        text: Manufacturer product designation
+      - language: de
+        text: Herstellerproduktbezeichnung
+      idShort: ManufacturerProductDesignation
+      modelType: MultiLanguageProperty
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAW338#003
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-AAW338-003
+        type: ExternalReference
+      value:
+      - language: en
+        text: IPS001
+    - category: PARAMETER
+      displayName:
+      - language: en
+        text: Manufacturer article number
+      - language: de
+        text: Herstellerartikelnummer
+      idShort: ManufacturerArticleNumber
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO676#005
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-AAO676-005
+        type: ExternalReference
+      value: '12345'
+      valueType: xs:string
+    - category: PARAMETER
+      displayName:
+      - language: en
+        text: Manufacturer order code
+      - language: de
+        text: Bestellcode des Herstellers
+      idShort: ManufacturerOrderCode
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-AAO227#004
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-AAO227-004
+        type: ExternalReference
+      value: '12345'
+      valueType: xs:string
+    - displayName:
+      - language: en
+        text: Product images
+      - language: de
+        text: Produktbilder
+      idShort: ProductImages
+      modelType: SubmodelElementList
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABM220#001
+        type: ExternalReference
+      semanticIdListElement:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABM220#001/0173-1#01-AHY911#001
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABM220-001
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - displayName:
+        - language: en
+          text: Product image
+        - language: de
+          text: Produktbild
+        idShort: ''
+        modelType: SubmodelElementCollection
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABM220#001/0173-1#01-AHY911#001
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABM220#001~0/0173-1#01-AHY911#001
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABM220-001/0173-1-01-AHY911-001
+          type: ExternalReference
+        value:
+        - contentType: image/jpeg
+          displayName:
+          - language: en
+            text: Product image
+          - language: de
+            text: Bildname Sachaufnahme
+          idShort: ImageFile
+          modelType: File
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABK291#002
+            type: ExternalReference
+          value: /aasx/files/product_front.jpg
+        - displayName:
+          - language: en
+            text: Image note
+          - language: de
+            text: Bildhinweis
+          idShort: ImageNote
+          modelType: MultiLanguageProperty
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABL423#001
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABL423-001
+            type: ExternalReference
+          value:
+          - language: en
+            text: Front view of product
+          - language: de
+            text: Vorderansicht des Produktes
+      - displayName:
+        - language: en
+          text: Product image
+        - language: de
+          text: Produktbild
+        idShort: ''
+        modelType: SubmodelElementCollection
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABM220#001/0173-1#01-AHY911#001
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABM220#001~1/0173-1#01-AHY911#001
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABM220-001/0173-1-01-AHY911-001
+          type: ExternalReference
+        value:
+        - contentType: image/jpeg
+          displayName:
+          - language: en
+            text: Product image
+          - language: de
+            text: Bildname Sachaufnahme
+          idShort: ImageFile
+          modelType: File
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABK291#002
+            type: ExternalReference
+          value: /aasx/files/product_back.jpg
+        - displayName:
+          - language: en
+            text: Image note
+          - language: de
+            text: Bildhinweis
+          idShort: ImageNote
+          modelType: MultiLanguageProperty
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABL423#001
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-02-ABL423-001
+            type: ExternalReference
+          value:
+          - language: en
+            text: Back view of product
+          - language: de
+            text: "R\xFCckansicht des Produktes"
+  - displayName:
+    - language: en
+      text: Product classifications
+    - language: de
+      text: Produktklassifikationen
+    idShort: ProductClassifications
+    modelType: SubmodelElementList
+    orderRelevant: false
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABK162#002
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABK162#002/0173-1#01-AHX839#002
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/0173-1-02-ABK162-002
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - displayName:
+      - language: en
+        text: Produkt classification
+      - language: de
+        text: Produktklassifikation
+      idShort: ECLASS
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABK162#002/0173-1#01-AHX839#002
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABK162#002~0/0173-1#01-AHX839#002
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABK162-002/0173-1-01-AHX839-002
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Classification system
+        - language: de
+          text: Klassifikationssystem
+        idShort: ClassificationSystem
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL424#001
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABL424-001
+          type: ExternalReference
+        value: ECLASS
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#07-ABB367#003
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-07-ABB367-003
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Classification system version
+        - language: de
+          text: Version der Klassifikationssystem
+        idShort: ClassificationSystemVersion
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAR710#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-AAR710-003
+          type: ExternalReference
+        value: '15.0'
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: Classification system URL
+        - language: de
+          text: URL des Klassifikationssystems
+        idShort: ClassificationSystemUrl
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/IDTA/TechnicalData/ProductClassifications/ProduktClassification/ClassificationSystemUrl/2/0
+          type: ExternalReference
+        value: http://www.eclass.eu
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Product class ID
+        - language: de
+          text: Produktklassen ID
+        idShort: ProductClassId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABG776#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABG776-003
+          type: ExternalReference
+        value: 0173-1#01-AGZ376#021
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1---ADVANCED_1_1-01ADN934-013
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Product Class Coded Name
+        - language: de
+          text: Produktklasse Coded Name
+        idShort: ProductClassCodedName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK128#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK128-002
+          type: ExternalReference
+        value: '27274001'
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: Product class name
+        - language: de
+          text: Produktklasse Name
+        idShort: ProductClassName
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK273#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK273-002
+          type: ExternalReference
+        value:
+        - language: en
+          text: Inductive proximity switch
+        - language: de
+          text: "Induktiver N\xE4herungsschalter"
+      - displayName:
+        - language: en
+          text: Reference to technical property area
+        - language: de
+          text: Referenz auf einen technsichen Merkmalsbereich
+        idShort: ReferenceToTechnicalPropertyArea
+        modelType: ReferenceElement
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL358#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABL358-002
+          type: ExternalReference
+        value:
+          keys:
+          - type: Submodel
+            value: https://admin-shell.io/idta/SubmodelTemplate/TechnicalData/2/0
+          - type: SubmodelElementList
+            value: TechnicalPropertyAreas
+          - type: SubmodelElementCollection
+            value: '0'
+          type: ModelReference
+    - displayName:
+      - language: en
+        text: Produkt classification
+      - language: de
+        text: Produktklassifikation
+      idShort: IEC CDD
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABK162#002/0173-1#01-AHX839#002
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABK162#002~1/0173-1#01-AHX839#002
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABK162-002/0173-1-01-AHX839-002
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Classification system
+        - language: de
+          text: Klassifikationssystem
+        idShort: ClassificationSystem
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL424#001
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABL424-001
+          type: ExternalReference
+        value: IEC CDD
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#07-ACB994#001
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-07-ACB994-001
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Classification system version
+        - language: de
+          text: Version der Klassifikationssystem
+        idShort: ClassificationSystemVersion
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAR710#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-AAR710-003
+          type: ExternalReference
+        value: 60947-5-2:2007
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: Classification system URL
+        - language: de
+          text: URL des Klassifikationssystems
+        idShort: ClassificationSystemUrl
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/IDTA/TechnicalData/ProductClassifications/ProduktClassification/ClassificationSystemUrl/2/0
+          type: ExternalReference
+        value: https://cdd.iec.ch/cdd/
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Product class ID
+        - language: de
+          text: Produktklassen ID
+        idShort: ProductClassId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABG776#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABG776-003
+          type: ExternalReference
+        value: 0112/2///62683#ACC501#002
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Product Class Coded Name
+        - language: de
+          text: Produktklasse Coded Name
+        idShort: ProductClassCodedName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK128#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK128-002
+          type: ExternalReference
+        value: ACC501
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: Product class name
+        - language: de
+          text: Produktklasse Name
+        idShort: ProductClassName
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK273#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK273-002
+          type: ExternalReference
+        value:
+        - language: en
+          text: Inductive proximity switch
+      - displayName:
+        - language: en
+          text: Reference to technical property area
+        - language: de
+          text: Referenz auf einen technsichen Merkmalsbereich
+        idShort: ReferenceToTechnicalPropertyArea
+        modelType: ReferenceElement
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL358#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABL358-002
+          type: ExternalReference
+        value:
+          keys:
+          - type: Submodel
+            value: https://admin-shell.io/idta/SubmodelTemplate/TechnicalData/2/0
+          - type: SubmodelElementList
+            value: TechnicalPropertyAreas
+          - type: SubmodelElementCollection
+            value: '1'
+          type: ModelReference
+    - displayName:
+      - language: en
+        text: Produkt classification
+      - language: de
+        text: Produktklassifikation
+      idShort: CUSTOMER
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABK162#002/0173-1#01-AHX839#002
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABK162#002~2/0173-1#01-AHX839#002
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABK162-002/0173-1-01-AHX839-002
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Classification system
+        - language: de
+          text: Klassifikationssystem
+        idShort: ClassificationSystem
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL424#001
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABL424-001
+          type: ExternalReference
+        value: customer specific
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#07-ACB894#001
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Classification system version
+        - language: de
+          text: Version der Klassifikationssystem
+        idShort: ClassificationSystemVersion
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAR710#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-AAR710-003
+          type: ExternalReference
+        value: '1.0'
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: Classification system URL
+        - language: de
+          text: URL des Klassifikationssystems
+        idShort: ClassificationSystemUrl
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/IDTA/TechnicalData/ProductClassifications/ProduktClassification/ClassificationSystemUrl/2/0
+          type: ExternalReference
+        value: https://www.manufacturer-ag.com/
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Product class ID
+        - language: de
+          text: Produktklassen ID
+        idShort: ProductClassId
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABG776#003
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABG776-003
+          type: ExternalReference
+        value: '1234321'
+        valueType: xs:string
+      - category: PARAMETER
+        displayName:
+        - language: en
+          text: Product Class Coded Name
+        - language: de
+          text: Produktklasse Coded Name
+        idShort: ProductClassCodedName
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK128#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK128-002
+          type: ExternalReference
+        value: '1234321'
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: Product class name
+        - language: de
+          text: Produktklasse Name
+        idShort: ProductClassName
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABK273#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABK273-002
+          type: ExternalReference
+        value:
+        - language: en
+          text: Prox. Switch (inductive)
+      - displayName:
+        - language: en
+          text: Reference to technical property area
+        - language: de
+          text: Referenz auf einen technsichen Merkmalsbereich
+        idShort: ReferenceToTechnicalPropertyArea
+        modelType: ReferenceElement
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABL358#002
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-ABL358-002
+          type: ExternalReference
+        value:
+          keys:
+          - type: Submodel
+            value: https://admin-shell.io/idta/SubmodelTemplate/TechnicalData/2/0
+          - type: SubmodelElementList
+            value: TechnicalPropertyAreas
+          - type: SubmodelElementCollection
+            value: '2'
+          type: ModelReference
+  - displayName:
+    - language: en
+      text: Technical property areas
+    - language: de
+      text: Technsiche Merkmalsbereiche
+    idShort: TechnicalPropertyAreas
+    modelType: SubmodelElementList
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABK163#002
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/0173-1-02-ABK163-002
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - displayName:
+      - language: en
+        text: Technical property area
+      - language: de
+        text: Technischer Merkmalsbereich
+      idShort: ECLASS
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002~0/0173-1#01-AHX773#002
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABL358-002/0173-1-01-AHX773-002
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: Material of the housing
+        - language: de
+          text: "Werkstoff des Geh\xE4uses"
+        idShort: Material_of_the_housing
+        modelType: SubmodelElementList
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-BAC461#018
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-BAC461-018
+          type: ExternalReference
+        typeValueListElement: Property
+        value:
+        - idShort: ''
+          modelType: Property
+          value: plastic
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-WAA113#006
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-07-WAA113-006
+            type: ExternalReference
+          valueType: xs:string
+        - idShort: ''
+          modelType: Property
+          value: brass nickel-plated
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#07-AAV190#003
+            - type: GlobalReference
+              value: https://api.eclass-cdp.com/0173-1-07-AAV190-003
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: en
+          text: diameter
+        - language: de
+          text: Durchmesser
+        idShort: diameter
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAC895#009
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-AAC895-009
+          type: ExternalReference
+        value: '30'
+        valueType: xs:long
+      - displayName:
+        - language: en
+          text: max. ambient temperature
+        - language: de
+          text: max. Umgebungstemperatur
+        idShort: max_ambient_temperature
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-BAA039#012
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-BAA039-012
+          type: ExternalReference
+        value: '70'
+        valueType: xs:long
+      - displayName:
+        - language: en
+          text: Operating voltage type
+        - language: de
+          text: Art der Betriebsspannung
+        idShort: Operating_voltage_type
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-BAC064#011
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-02-BAC064-011
+          type: ExternalReference
+        value: DC
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#07-BAA318#005
+          - type: GlobalReference
+            value: https://api.eclass-cdp.com/0173-1-07-BAA318-005
+          type: ExternalReference
+        valueType: xs:string
+    - displayName:
+      - language: en
+        text: Technical property area
+      - language: de
+        text: Technischer Merkmalsbereich
+      idShort: IEC CDD
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002~1/0173-1#01-AHX773#002
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABL358-002/0173-1-01-AHX773-002
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: housing or body material
+        - language: de
+          text: "Geh\xE4usewerkstoff"
+        idShort: housing_or_body_material
+        modelType: SubmodelElementList
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///62683#ACE260#001
+          type: ExternalReference
+        typeValueListElement: Property
+        value:
+        - idShort: ''
+          modelType: Property
+          value: plastic
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACH235#001
+            type: ExternalReference
+          valueType: xs:string
+        - idShort: ''
+          modelType: Property
+          value: metal
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACH236#001
+            type: ExternalReference
+          valueType: xs:string
+      - displayName:
+        - language: en
+          text: diameter
+        - language: de
+          text: Durchmesser
+        idShort: diameter
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///62683#ACE810#001
+          type: ExternalReference
+        value: '30'
+        valueType: xs:long
+      - displayName:
+        - language: en
+          text: max. ambient temperature
+        - language: de
+          text: max. Umgebungstemperatur
+        idShort: max_ambient_temperature
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///62683#ACE440#001
+          type: ExternalReference
+        value: '70'
+        valueType: xs:long
+      - displayName:
+        - language: en
+          text: Operating voltage type
+        - language: de
+          text: Art der Betriebsspannung
+        idShort: Operating_voltage_type
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///62683#ACE601#001
+          type: ExternalReference
+        value: d.c.
+        valueId:
+          keys:
+          - type: GlobalReference
+            value: 0112/2///62683#ACH351#001
+          type: ExternalReference
+        valueType: xs:string
+    - displayName:
+      - language: en
+        text: Technical property area
+      - language: de
+        text: Technischer Merkmalsbereich
+      idShort: CUSTOMER
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002/0173-1#01-AHX773#002
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL358#002~2/0173-1#01-AHX773#002
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABL358-002/0173-1-01-AHX773-002
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: Housing
+        - language: de
+          text: "Geh\xE4use"
+        idShort: Housing
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: customerId001
+          type: ExternalReference
+        value:
+        - language: en
+          text: plastic and metal
+        - language: de
+          text: Kunststoff und Metall
+      - displayName:
+        - language: en
+          text: Diameter of sensor
+        - language: de
+          text: Durchmesser des Sensors
+        idShort: Diameter_of_sensor
+        modelType: Property
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: customerId002
+          type: ExternalReference
+        value: '25'
+        valueType: xs:long
+      - displayName:
+        - language: en
+          text: Sensor range
+        - language: en
+          text: Sensor Reichweite
+        idShort: Sensor_range
+        modelType: MultiLanguageProperty
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: customerId003
+          type: ExternalReference
+        value:
+        - language: en
+          text: 12 mm to 25 mm in all areas of application
+        - language: de
+          text: 12 mm bis 25 mm in allen Anwendungsbereichen
+  - displayName:
+    - language: en
+      text: Further information
+    - language: de
+      text: Weitere Informationen
+    idShort: FurtherInformation
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-ABK164#002
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: https://api.eclass-cdp.com/0173-1-02-ABK164-002
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      displayName:
+      - language: en
+        text: Text statement
+      - language: de
+        text: Anweisung im Text
+      idShort: TextStatement
+      modelType: MultiLanguageProperty
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABK134#002
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1-02-ABK134-002
+        type: ExternalReference
+      value:
+      - language: en
+        text: active
+    - category: PARAMETER
+      displayName:
+      - language: en
+        text: Validity date
+      - language: de
+        text: Verfallsdatum
+      idShort: ValidDate
+      modelType: Property
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#02-ABL775#001
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: https://api.eclass-cdp.com/0173-1#02-ABL775#001
+        type: ExternalReference
+      value: '2025-03-15'
+      valueType: xs:date
+  supplementalSemanticIds:
+  - keys:
+    - type: GlobalReference
+      value: https://api.eclass-cdp.com/0173-1-01-AHX837-002
+    type: ExternalReference

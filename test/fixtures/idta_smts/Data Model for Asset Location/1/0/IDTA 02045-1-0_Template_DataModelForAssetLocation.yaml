@@ -1,0 +1,2747 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/aas/DataModelforAssetLocation/1/0
+  id: https://admin-shell.io/idta/aas/DataModelforAssetLocation/1/0
+  idShort: DataModelforAssetLocationAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/DataModelforAssetLocation/1/0
+    type: ModelReference
+conceptDescriptions:
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: coordinate system name
+      - language: de
+        text: Koordinatensystenbezeichnung
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: coordinate system name
+      - language: de
+        text: Koordinatensystenbezeichnung
+  id: https://admin-shell.io/idta/prop/coordinatesystemname/1/0
+  idShort: CoordinateSystemName
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identification of a coordinate system
+      - language: de
+        text: Ident eines Koordinatensystems
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: coordinate system (ID)
+      - language: de
+        text: Koordinatensystem (ID)
+  id: https://admin-shell.io/idta/prop/coordinatesystemid/1/0
+  idShort: CoordinateSystemId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Z-coordinate (height) value within a coordinate system
+      - language: de
+        text: "Z-Koordinatenwert (H\xF6he) in einem Koordinatensystem"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Z-coordinate
+      - language: de
+        text: Z-Koordinate
+      shortName:
+      - language: en
+        text: Z-coordinate
+      unit: m
+  id: https://admin-shell.io/idta/prop/z/1/0
+  idShort: Z
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Type of a coordinate system with the allowed enumeration values "EPSG:4326"
+          or "LOCAL"
+      - language: de
+        text: Koordinatensystemtyp mit der erlaubten Enumeration "EPSG:4326" oder
+          "LOCAL"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: coordinate system type
+      - language: de
+        text: Koordinatensystemtyp
+      valueList:
+        valueReferencePairs:
+        - value: EPSG:4326
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/coordinatesystemtype/1/0
+            type: ExternalReference
+        - value: LOCAL
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/coordinatesystemtype/1/0
+            type: ExternalReference
+  id: https://admin-shell.io/idta/prop/coordinatesystemtype/1/0
+  idShort: CoordinateSystemType
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Reference of the elevation information in a coordinate system; with
+          the allowed enumeration values "SEALEVEL" or "LOCAL"
+      - language: de
+        text: "Referenz der H\xF6henangabe f\xFCr ein Koordinatensystem mit der erlaubten\
+          \ Enumeration \"SEALEVEL\" oder \"LOCAL\""
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: elevation reference
+      - language: de
+        text: "Referenz der H\xF6henangabe"
+      valueList:
+        valueReferencePairs:
+        - value: SEALEVEL
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/elevationreference/1/0
+            type: ExternalReference
+        - value: LOCAL
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/elevationreference/1/0
+            type: ExternalReference
+  id: https://admin-shell.io/idta/prop/elevationreference/1/0
+  idShort: ElevationReference
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: 'Sea level of the base height of a coordinate system; normally the base
+          height is at the origin of the coordinate system with Z=0,00 m '
+      - language: de
+        text: "Seeh\xF6he der Basish\xF6he; normal ist die Basish\xF6he in einem Koordinatensystem\
+          \ bei Z=0,00 m"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: sea level of base height
+      - language: de
+        text: "Seeh\xF6he der Basish\xF6he"
+      shortName:
+      - language: en
+        text: base height
+      unit: m
+  id: https://admin-shell.io/idta/prop/sealevelofbaseheight/1/0
+  idShort: SeaLevelOfBaseHeight
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: X-coordinate value within a coordinate system
+      - language: de
+        text: X-Koordinatenwert in einem Koordinatensystem
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: X-coordinate
+      - language: de
+        text: X-Koordinate
+      shortName:
+      - language: en
+        text: X-coordinate
+      unit: m
+  id: https://admin-shell.io/idta/prop/x/1/0
+  idShort: X
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Y-coordinate value within a coordinate system
+      - language: de
+        text: Y-Koordinatenwert in einem Koordinatensystem
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Y-coordinate
+      - language: de
+        text: Y-Koordinate
+      shortName:
+      - language: en
+        text: Y-coordinate
+      unit: m
+  id: https://admin-shell.io/idta/prop/y/1/0
+  idShort: Y
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Coordinates forming polygon that describes a region (e.g. a site or area
+      on a site) within the coordinate reference system of the region
+  - language: de
+    text: Koordinaten die ein Polygon formen, das die Grenzen einer Region (z.B. Standort
+      oder Area auf einem Standort) in dem Koordinatenrefernzsystem der Region beschreibt
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RegionCoordinates
+  id: https://admin-shell.io/idta/sml/regioncoordinates/1/0
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: List with geographic sites where an asset has been located or is located
+  - language: de
+    text: Liste mit geographischen Standorten an denen sich ein Asset befunden hat
+      oder sich befindet
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: VisitedSites
+  id: https://admin-shell.io/idta/sml/visitedsites/1/0
+  idShort: VisitedSites
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: List with geographic areas (includes buildings) where an asset has been
+      located or is located
+  - language: de
+    text: "Liste mit geographischen Arealen (schlie\xDFt Geb\xE4uden ein) an denen\
+      \ sich ein Asset befunden hat oder sich befindet"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: VisitedArea
+  id: https://admin-shell.io/idta/sml/visitedareas/1/0
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Arealart
+      - language: de
+        text: Arealart, die Enumeration "AREA_NOT_SPECIFIED", "BUILDING" und "SITE"
+          sollte verwendet werden
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: kind of area
+      - language: de
+        text: Arealart
+      valueList:
+        valueReferencePairs:
+        - value: BUILDING
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/kindofarea/1/0
+            type: ExternalReference
+        - value: AREA_NOT_SPECIFIED
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/kindofarea/1/0
+            type: ExternalReference
+        - value: SITE
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/kindofarea/1/0
+            type: ExternalReference
+  id: https://admin-shell.io/idta/prop/kindofarea/1/0
+  idShort: KindOfArea
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'List with fences (monitored localization zones) where an asset has entered/left '
+  - language: de
+    text: "Liste mit \xFCberwachten Schranken (Lokalisierungsbereichen) die ein Asset\
+      \ betreten/verlassen hat"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: VisitedFences
+  id: https://admin-shell.io/idta/sml/visitedlocalizationfences/1/0
+  idShort: VisitedFences
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: event type
+  - language: de
+    text: Eventtyp
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Type of an event that is triggered when an asset is located at a localization
+          fence
+      - language: de
+        text: "Eventtyp f\xFCr ein Ereignis, das ausgel\xF6st wird, wenn ein Asst\
+          \ an einer Lokalisierungsschranke geortet wird"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: event type
+      - language: de
+        text: Eventtyp
+      valueList:
+        valueReferencePairs:
+        - value: REGION_EXIT
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/eventtype/1/0
+            type: ExternalReference
+        - value: REGION_ENTRY
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/eventtype/1/0
+            type: ExternalReference
+  id: https://admin-shell.io/idta/prop/eventtype/1/0
+  idShort: EventType
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Type of the location information provider, e.g. "UWB tag"
+      - language: de
+        text: Typ des Elements eines Lokalisierungssystems, das die Lokalisierungsinformation
+          liefert, z.B. UWB-Tag
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: provider type
+      - language: de
+        text: Versorgertyp
+  id: https://admin-shell.io/idta/prop/providertype/1/0
+  idShort: ProviderType
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: The horizontal accuracy of the position data
+      - language: de
+        text: Die waagerechte Genauigkeit der Positionsdaten
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: accuracy
+      - language: de
+        text: Genauigkeit
+      shortName:
+      - language: en
+        text: accuracy
+      unit: m
+  id: https://admin-shell.io/idta/prop/accuracy/1/0
+  idShort: Accuracy
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: magnetic heading
+  - language: de
+    text: magnetische Ausrichtung
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: The magnetic heading direction of the Asset
+      - language: de
+        text: Die magnetische Ausrichtung des Assets
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: magnetic heading
+      - language: de
+        text: magnetische Ausrichtung
+      shortName:
+      - language: en
+        text: magnetic heading
+      unit: "\xB0"
+  id: https://admin-shell.io/idta/prop/magneticheading/1/0
+  idShort: MagneticHeading
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: The maximum deviation between the reported magnetic heading and the
+          true heading
+      - language: de
+        text: Die Maximale Abweichung zwischen dem angegebenen Steuerkurs und dem
+          wahren Steuerkurs
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: heading accuracy
+      - language: de
+        text: Steuerkursgenauigkeit
+      shortName:
+      - language: en
+        text: heading accuracy
+      unit: "\xB0"
+  id: https://admin-shell.io/idta/prop/headingaccuracy/1/0
+  idShort: HeadingAccuracy
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: The current course ("compass direction") where the asset is heading
+          to
+      - language: de
+        text: Die aktuelle Kompassrichtung, in die sich das Asset bewegt
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Course
+      - language: de
+        text: Kurz
+      shortName:
+      - language: en
+        text: Course
+      unit: "\xB0"
+  id: https://admin-shell.io/idta/prop/course/1/0
+  idShort: Course
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Identificator of a reference point at the Asset for which the position
+          has been submitted
+      - language: de
+        text: "Ident eines Referenzpunktes (Position) am Asset f\xFCr den die Positionsangabe\
+          \ \xFCbermittelt wurde"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: reference point (ID)
+      - language: de
+        text: Referenzpunkt (ID)
+  id: https://admin-shell.io/idta/prop/referencepointid/1/0
+  idShort: ReferencePointId
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Description of the extend and conditions for real time applications
+          of the AAS
+      - language: de
+        text: "Beschreibung, inwieweit und unter welchen Bedingungen eine Echtzeitf\xE4\
+          higkeit der AAS besteht"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Realtime capability description
+      - language: de
+        text: "Beschreibung der Echtzeitf\xE4higkeit"
+  id: https://admin-shell.io/idta/mlp/realtimecapabilityofaas/1/0
+  idShort: RealtimeCapabilityOfAAS
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING_TRANSLATABLE
+      definition:
+      - language: en
+        text: Information regarding a source for real time location data, e.g., URL
+          and API documentation for DeepHub
+      - language: de
+        text: "Informationen \xFCber eine Quelle f\xFCr Echtzeitpositionen, z.B. URL\
+          \ und API-Dokumentation f\xFCr DeepHub"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Real time location source
+      - language: de
+        text: "Quelle f\xFCr Echtzeitlokalisierung"
+  id: https://admin-shell.io/idta/mlp/realtimelocationsource/1/0
+  idShort: RealtimeLocationSource
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: BOOLEAN
+      definition:
+      - language: en
+        text: Information wether the position can be currently updated with the correct
+          position
+      - language: de
+        text: Information, ob derzeit die aktuelle Position korrekt in die AAS gespielt
+          werden kann
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: localizable
+      - language: de
+        text: lokalisierbar
+  id: https://admin-shell.io/idta/prop/localizable/1/0
+  idShort: Localizable
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Type or name of the source that delivers real time information for the
+          asset's location, e.g., OMLOX
+      - language: de
+        text: "Typ oder Name der Echtzeitquelle f\xFCr Lokationsinformationen des\
+          \ Assets, z.B. OMLOX"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: real time location source type
+      - language: de
+        text: "Typ der Quelle f\xFCr Echtzeitlokalisierung"
+  id: https://admin-shell.io/idta/prop/realtimelocationsourcetype/1/0
+  idShort: RealtimeLocationSourceType
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: true heading
+  - language: de
+    text: wahre Ausrichtung
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: INTEGER_COUNT
+      definition:
+      - language: en
+        text: The corrected magnetic heading direction of the Asset
+      - language: de
+        text: Die korrigierte magnetische Ausrichtung des Assets
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: true heading
+      - language: de
+        text: wahre Ausrichtung
+      shortName:
+      - language: en
+        text: true heading
+      unit: "\xB0"
+  id: https://admin-shell.io/idta/prop/trueheading/1/0
+  idShort: TrueHeading
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Time (timestemp) when the location information has been updated
+  - language: de
+    text: "Zeitpunkt (Zeitstempel) an dem die Lokalisierungsinformation zuletzt ge\xE4\
+      ndert wurde"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: TIMESTAMP
+      definition:
+      - language: en
+        text: Time (timestamp) when the location information has been updated
+      - language: de
+        text: "Zeitpunkt (Zeitstempel) an dem die Lokalisierungsinformation zuletzt\
+          \ ge\xE4ndert wurde"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: transmission time
+      - language: de
+        text: Sendezeitpunkt
+  id: https://admin-shell.io/idta/prop/transmissiontime/1/0
+  idShort: TransmissionTime
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: First element of the relation is spatially located in the second element
+      of the relation
+  - language: de
+    text: "Das erste Element der Relation liegt r\xE4umlich im zweiten Element der\
+      \ Relation"
+  displayName:
+  - language: en
+    text: is located in
+  - language: de
+    text: liegt in
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: isLocatedIn
+  id: https://admin-shell.io/idta/rel/islocatedin/1/0
+  idShort: isLocatedIn
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Identifikation of the location provider which triggered the event '
+  - language: de
+    text: "Ident des Lieferenten der Positionsinformation, der das Event ausgel\xF6\
+      st hat"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ProviderId
+  id: https://admin-shell.io/idta/prop/providerid/1/0
+  idShort: ProviderId
+  modelType: ConceptDescription
+submodels:
+- administration:
+    creator:
+      keys:
+      - type: Submodel
+        value: https://admin-shell.io/idta/smt/assetlocation/1/0
+      type: ModelReference
+    revision: '0'
+    templateId: AssetLocation
+    version: '1'
+  description:
+  - language: en
+    text: Submodel for tracking & tracing of the location of an assets
+  - language: de
+    text: "Teilmodell f\xFCr das Tracking & Tracing des Standortes eines Assets"
+  displayName:
+  - language: en
+    text: Submodel asset location
+  - language: de
+    text: Teilmodell Assetstandort
+  id: https://admin-shell.io/idta/SubmodelTemplate/DataModelforAssetLocation/1/0
+  idShort: AssetLocation
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/smt/assetlocation/1/0
+    type: ModelReference
+  submodelElements:
+  - description:
+    - language: en
+      text: List with postal addresses where an object has been located
+    - language: de
+      text: Liste mit Postadressen, an denen sich ein Asset aufgehalten hat
+    displayName:
+    - language: en
+      text: Addresses
+    - language: de
+      text: Adressen
+    idShort: Addresses
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/sml/addresses/1/0
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#01-ADR442#007
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: Postal addresses where an object has been located
+      - language: de
+        text: Postadresse an der ein Objekt lokalisiert wurde
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: 0173-1#01-ADR442#007
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: address line 1
+        - language: de
+          text: Adresszeile 1
+        displayName:
+        - language: en
+          text: address line 1
+        - language: de
+          text: Adresszeile 1
+        idShort: AddressLine1
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO124#004
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: address line 2
+        - language: de
+          text: Adresszeile 2
+        displayName:
+        - language: en
+          text: address line 2
+        - language: de
+          text: Adresszeile 2
+        idShort: AddressLine2
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO125#004
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: address line 3
+        - language: de
+          text: Adresszeile 3
+        displayName:
+        - language: en
+          text: address line 3
+        - language: de
+          text: Adresszeile 3
+        idShort: AddressLine3
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO126#004
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: address of additional link
+        - language: de
+          text: "zus\xE4tzlicher Online-Verweis"
+        displayName:
+        - language: en
+          text: address of additional link
+        - language: de
+          text: "zus\xE4tzlicher Online-Verweis"
+        idShort: AddressOfAdditionalLink
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAQ326#003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: address remarks
+        - language: de
+          text: Anmerkungen zur Adresse
+        displayName:
+        - language: en
+          text: address remarks
+        - language: de
+          text: Anmerkungen zur Adresse
+        idShort: AddressRemarks
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO202#004
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: national code
+        - language: de
+          text: "L\xE4ndercode"
+        displayName:
+        - language: en
+          text: national code
+        - language: de
+          text: "L\xE4ndercode"
+        idShort: NationalCode
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO134#003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: state/county
+        - language: de
+          text: Bundesland
+        displayName:
+        - language: en
+          text: state/county
+        - language: de
+          text: Bundesland
+        idShort: Statecounty
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO133#003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: city/town
+        - language: de
+          text: Ort
+        displayName:
+        - language: en
+          text: city/town
+        - language: de
+          text: Ort
+        idShort: Citytown
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO132#003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: street
+        - language: de
+          text: "Stra\xDFe"
+        displayName:
+        - language: en
+          text: street
+        - language: de
+          text: "Stra\xDFe"
+        idShort: Street
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO128#003
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: zip code
+        - language: de
+          text: Postleitzahl
+        displayName:
+        - language: en
+          text: zip code
+        - language: de
+          text: Postleitzahl
+        idShort: ZipCode
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-AAO129#003
+          type: ExternalReference
+        valueType: xs:string
+  - description:
+    - language: en
+      text: List with information about different coordinate systems that have been
+        used to determine the location of an asset
+    - language: de
+      text: Liste mit Informationen zu Koordinatensystemen die verwendet wurden, um
+        die Assetposition zu bestimmen
+    displayName:
+    - language: en
+      text: coordinate systems
+    - language: de
+      text: Koordinatensysteme
+    idShort: CoordinateSystems
+    modelType: SubmodelElementList
+    orderRelevant: true
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/sml/coordinatesystems/1/0
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/smc/coordinatesystemsrecord/1/0
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: Coordinate reference system (CRS) record
+      - language: de
+        text: "Listeneintrag f\xFCr ein Koordinatenreferenzsystem (CRS)"
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/smc/coordinatesystemsrecord/1/0
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: coordinate system name
+        - language: de
+          text: Koordinatensystenbezeichnung
+        idShort: CoordinateSystemName
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/coordinatesystemname/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: coordinate system (ID)
+        - language: de
+          text: Koordinatensystem (ID)
+        idShort: CoordinateSystemId
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/coordinatesystemid/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: coordinate system type
+        - language: de
+          text: Koordinatensystemtyp
+        idShort: CoordinateSystemType
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/coordinatesystemtype/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: elevation reference
+        - language: de
+          text: "Referenz der H\xF6henangabe"
+        idShort: ElevationReference
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/elevationreference/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: sea level of base height
+        - language: de
+          text: "Seeh\xF6he der Basish\xF6he"
+        idShort: SeaLevelOfBaseHeight
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/sealevelofbaseheight/1/0
+          type: ExternalReference
+        valueType: xs:float
+      - description:
+        - language: en
+          text: Arrays containing a mapping between geographic coordinates (longitude,
+            latitude) in WGS84 (EPSG:4326) and relative coordinates (x,y)
+        - language: de
+          text: "Arrays, die ein Mapping von geographischen Koordinaten (L\xE4ngengrad,\
+            \ Breitengrad) nach WGS84 (EPSG:4326) in relative Koordinaten (x,y) enthalten"
+        displayName:
+        - language: en
+          text: ground control points
+        - language: de
+          text: Bodenkontrollpunkte
+        idShort: GroundControlPoints
+        modelType: SubmodelElementList
+        orderRelevant: true
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/sml/groundcontrolpoints/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/smc/groundcontrolpointsentry/1/0
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: An array containing a mapping between geographic coordinates (longitude,
+              latitude) in WGS84 (EPSG:4326) and relative coordinates (x,y)
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/smc/groundcontrolpointsentry/1/0
+            type: ExternalReference
+          value:
+          - displayName:
+            - language: en
+              text: geographic coordinates
+            - language: de
+              text: Geographische Koordinaten
+            idShort: GeographicCoordinates
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: ' 0173-1#02-ABH934#002'
+              type: ExternalReference
+            value:
+            - displayName:
+              - language: en
+                text: longitude
+              - language: de
+                text: "L\xE4ngengrad"
+              idShort: Longitude
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: ' 0173-1#02-ABH961#002'
+                type: ExternalReference
+              valueType: xs:double
+            - displayName:
+              - language: en
+                text: latitude
+              - language: de
+                text: Breitengrad
+              idShort: Latitude
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: ' 0173-1#02-ABH960#002'
+                type: ExternalReference
+              valueType: xs:double
+          - description:
+            - language: en
+              text: Coordinates within a cartisian coordinate system
+            - language: de
+              text: Koordinaten in einem kartesischen Koordinatensystem
+            displayName:
+            - language: en
+              text: relative coordinates
+            - language: de
+              text: relative Koordinaten
+            idShort: RelativeCoordinates
+            modelType: SubmodelElementCollection
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0173-1#02-ABG741#001
+              type: ExternalReference
+            value:
+            - displayName:
+              - language: en
+                text: X-coordinate
+              - language: de
+                text: X-Koordinate
+              idShort: X
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/prop/x/1/0
+                type: ExternalReference
+              valueType: xs:float
+            - displayName:
+              - language: en
+                text: Y-coordinate
+              - language: de
+                text: Y-Koordinate
+              idShort: Y
+              modelType: Property
+              qualifiers:
+              - kind: TemplateQualifier
+                semanticId:
+                  keys:
+                  - type: GlobalReference
+                    value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                  type: ExternalReference
+                type: SMT/Cardinality
+                value: One
+                valueType: xs:string
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/idta/prop/y/1/0
+                type: ExternalReference
+              valueType: xs:float
+  - description:
+    - language: en
+      text: List with areas (e.g., sites, buildings, field warehouses) where an asset
+        has been located or is located
+    - language: de
+      text: "Liste mit Arealen (z.B. Standort, Geb\xE4ude, Freilagerfl\xE4che) an\
+        \ denen sich ein Asset befunden hat oder sich befindet"
+    displayName:
+    - language: en
+      text: visited areas
+    - language: de
+      text: besuchte Areale
+    idShort: VisitedAreas
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/sml/visitedareas/1/0
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/smc/visitedareasrecord/1/0
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - description:
+      - language: en
+        text: Areas (e.g., site, building, field warehouse) where an asset has been
+          located or is located
+      modelType: SubmodelElementCollection
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/smc/visitedareasrecord/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Reference to a local coordinate reference system for an area
+        - language: de
+          text: "Referenz auf ein lokales Koordinatenreferenzsystem f\xFCr ein Areal"
+        idShort: CoordinateSystemOfArea
+        modelType: ReferenceElement
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/ref/coordinatesystemreference/1/0
+          type: ExternalReference
+        value:
+          keys:
+          - type: Submodel
+            value: https://admin-shell.io/idta/smt/assetlocation
+          type: ModelReference
+      - description:
+        - language: en
+          text: List with references to addresses for the area (area addresses)
+        - language: de
+          text: "Liste mit Referenzen zu Adressen f\xFCr das Areal"
+        idShort: AddressReferences
+        modelType: SubmodelElementList
+        orderRelevant: true
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/sml/addressreferences/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/sml/addressreferences/1/0
+          type: ExternalReference
+        typeValueListElement: ReferenceElement
+        value:
+        - description:
+          - language: en
+            text: Reference to an address
+          - language: de
+            text: Referenz zu einer Adresse
+          modelType: ReferenceElement
+          value:
+            keys:
+            - type: Submodel
+              value: https://aas-connect.com/smt/data_model_for_asset_location
+            type: ModelReference
+      - description:
+        - language: en
+          text: Coordinates forming a polygon that describes the area within the coordinate
+            reference system of the area
+        - language: de
+          text: Koordinaten die ein Polygon formen, das die Grenzen eines Areals im
+            Koordinatenrefernzsystem des Areals beschreibt
+        displayName:
+        - language: en
+          text: area region coordinates
+        - language: de
+          text: Arealgrenzkoordinaten
+        idShort: AreaRegionCoordinates
+        modelType: SubmodelElementList
+        orderRelevant: true
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/sml/regioncoordinates/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/smc/regioncoordinateentry/1/0
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: One coordinate of coordinates forming a polygon that describes the
+              region of the area within the coordinate reference system of the area
+          modelType: SubmodelElementCollection
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/smc/regioncoordinateentry/1/0
+            type: ExternalReference
+          value:
+          - displayName:
+            - language: en
+              text: X-coordinate
+            - language: de
+              text: X-Koordinate
+            idShort: X
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/x/1/0
+              type: ExternalReference
+            valueType: xs:float
+          - displayName:
+            - language: en
+              text: Y-coordinate
+            - language: de
+              text: Y-Koordinate
+            idShort: Y
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/y/1/0
+              type: ExternalReference
+            valueType: xs:float
+      - displayName:
+        - language: en
+          text: kind of area
+        - language: de
+          text: Arealart
+        idShort: KindOfArea
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/kindofarea/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Name of the area or building
+        - language: de
+          text: "Name des Areals oder Geb\xE4udes"
+        displayName:
+        - language: en
+          text: Area name
+        - language: de
+          text: Arealname
+        idShort: AreaName
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/areaname/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: 'Identification of an area '
+        - language: de
+          text: 'Ident einer Area '
+        displayName:
+        - language: en
+          text: area (ID)
+        - language: de
+          text: Areal (ID)
+        idShort: AreaId
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/prop/areaid/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Description of an area
+        - language: de
+          text: Beschreibung eines Areals
+        displayName:
+        - language: en
+          text: area description
+        - language: de
+          text: Arealbeschreibung
+        embeddedDataSpecifications:
+        - dataSpecification:
+            keys:
+            - type: GlobalReference
+              value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+            type: ExternalReference
+          dataSpecificationContent:
+            modelType: DataSpecificationIec61360
+            preferredName:
+            - language: en
+              text: Description of an area
+        idShort: AreaDesciption
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/mlp/areadescription/1/0
+          type: ExternalReference
+        value:
+        - language: en
+          text: Description of an area
+      - contentType: application/pdf
+        description:
+        - language: en
+          text: File with a layout (map) of the area (e.g., hall plan)
+        - language: de
+          text: Datei mit einem Areallayout (z.B. Hallenplan)
+        displayName:
+        - language: en
+          text: area layout
+        - language: de
+          text: Areallayout
+        idShort: AreaLayout
+        modelType: File
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/file/arealayout/1/0
+          type: ExternalReference
+      - displayName:
+        - language: en
+          text: building level
+        - language: de
+          text: Stockwerk
+        idShort: BuildingLevel
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: 0173-1#02-ABJ094#001
+          type: ExternalReference
+        valueType: xs:string
+  - description:
+    - language: en
+      text: Collection of localization event records for sites, areas, fences and
+        locations
+    - language: de
+      text: "Sammlung von Lokalisierungsevents f\xFCr Standorte, Areale, Schranken\
+        \ und Positionen"
+    displayName:
+    - language: en
+      text: asset traces
+    - language: de
+      text: Assetverfolgung
+    idShort: AssetTraces
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/smc/assettraces/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: Reference to an AAS time series data Submodel instance of the same AAS
+          with AreaRecords
+      - language: de
+        text: "Referenz zu einer AAS Submodel-Instanz der gleichen AAS mit Zeitreihendaten\
+          \ f\xFCr AreaRecords"
+      idShort: AreaEventTimeSeriesData
+      modelType: ReferenceElement
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/ref/eventtimeseriesdata/1/0
+        type: ExternalReference
+      value:
+        keys:
+        - type: Submodel
+          value: https://admin-shell.io/idta/ref/eventtimeseriesdata/1/0
+        type: ModelReference
+    - description:
+      - language: en
+        text: Reference to an AAS time series data Submodel instance of the same AAS
+          with LocationRecords
+      - language: de
+        text: "Referenz zu einer AAS Submodel-Instanz der gleichen AAS mit Zeitreihendaten\
+          \ f\xFCr FenceRecords"
+      idShort: LocationEventTimeSeriesData
+      modelType: ReferenceElement
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/ref/eventtimeseriesdata/1/0
+        type: ExternalReference
+      value:
+        keys:
+        - type: Submodel
+          value: https://admin-shell.io/idta/ref/eventtimeseriesdata/1/0
+        type: ModelReference
+    - description:
+      - language: en
+        text: List with records for area localization events
+      - language: de
+        text: "Liste mit Datens\xE4tzen f\xFCr Areallokalisierungsereignisse"
+      idShort: AreaRecords
+      modelType: SubmodelElementList
+      orderRelevant: true
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/sml/arearecords/1/0
+        type: ExternalReference
+      semanticIdListElement:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/smc/arearecordsrecord/1/0
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - description:
+        - language: en
+          text: Record of an area localization event
+        modelType: SubmodelElementCollection
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/smc/arearecordsrecord/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Reference to the area where the event has been recorded for
+          - language: de
+            text: Referenz auf das Areal, zu dem das Event erfasst wurde
+          idShort: AreaRef
+          modelType: ReferenceElement
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/ref/areareference/1/0
+            type: ExternalReference
+          value:
+            keys:
+            - type: Submodel
+              value: https://admin-shell.io/idta/smt/assetlocation
+            type: ModelReference
+        - description:
+          - language: en
+            text: Time when the event occurred
+          - language: de
+            text: Zeitpunkt an dem das Ereignis aufgetreten ist
+          displayName:
+          - language: en
+            text: 'Time '
+          - language: de
+            text: Zeitpunkt
+          idShort: Time
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: ' 0173-1#02-ABF198#002'
+            type: ExternalReference
+          valueType: xs:dateTime
+        - description:
+          - language: en
+            text: Identification of an event
+          - language: de
+            text: Ident eines events
+          displayName:
+          - language: en
+            text: event (ID)
+          - language: de
+            text: Ereignis (ID)
+          idShort: EventId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/eventid/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - description:
+          - language: en
+            text: 'Identifikation of the location provider which triggered the event '
+          - language: de
+            text: "Ident des Lieferenten der Positionsinformation, der das Event ausgel\xF6\
+              st hat"
+          displayName:
+          - language: en
+            text: provider (ID)
+          - language: de
+            text: Lieferant (ID)
+          idShort: ProviderId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/providerid/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: event type
+          - language: de
+            text: Eventtyp
+          idShort: EventType
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/eventtype/1/0
+            type: ExternalReference
+          valueType: xs:string
+    - description:
+      - language: en
+        text: List with records for location (position) localization events
+      - language: de
+        text: "Liste mit Datens\xE4tzen f\xFCr Ereignisse betreffend der Lokalisierung\
+          \ (Positionsbestimmung)"
+      idShort: LocationRecords
+      modelType: SubmodelElementList
+      orderRelevant: true
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/sml/locationrecords/1/0
+        type: ExternalReference
+      semanticIdListElement:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/smc/locationrecordsrecord/1/0
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - description:
+        - language: en
+          text: Record of a location (position) localization event
+        modelType: SubmodelElementCollection
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/smc/locationrecordsrecord/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: 'Reference to a coordinate reference system for the position '
+          - language: de
+            text: "Referenz auf das Koordinatenreferenzsystem f\xFCr die Position"
+          idShort: CoordinateSystemReference
+          modelType: ReferenceElement
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/ref/coordinatesystemreference/1/0
+            type: ExternalReference
+          value:
+            keys:
+            - type: Submodel
+              value: https://aas-connect.com/smt/data_model_for_asset_location
+            type: ModelReference
+        - description:
+          - language: en
+            text: Position of the asset
+          displayName:
+          - language: en
+            text: position
+          - language: de
+            text: Position
+          idShort: Position
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABI783#001
+            type: ExternalReference
+          value:
+          - idShort: X
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/x/1/0
+              type: ExternalReference
+            valueType: xs:float
+          - idShort: Y
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/y/1/0
+              type: ExternalReference
+            valueType: xs:float
+          - idShort: Z
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/prop/z/1/0
+              type: ExternalReference
+            valueType: xs:float
+        - description:
+          - language: en
+            text: 'Identifikation of the location provider which triggered the event '
+          - language: de
+            text: "Ident des Lieferenten der Positionsinformation, der das Event ausgel\xF6\
+              st hat"
+          displayName:
+          - language: en
+            text: provider (ID)
+          - language: de
+            text: Lieferant (ID)
+          idShort: ProviderId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/providerid/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: provider type
+          - language: de
+            text: Versorgertyp
+          idShort: ProviderType
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/providertype/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: Accuracy
+          - language: de
+            text: Genauigkeit
+          idShort: Accuracy
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/accuracy/1/0
+            type: ExternalReference
+          valueType: xs:double
+        - displayName:
+          - language: en
+            text: magnetic heading
+          - language: de
+            text: magnetische Ausrichtung
+          idShort: MagneticHeading
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/magneticheading/1/0
+            type: ExternalReference
+          valueType: xs:integer
+        - displayName:
+          - language: en
+            text: heading
+          - language: de
+            text: Ausrichtung
+          idShort: TrueHeading
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/trueheading/1/0
+            type: ExternalReference
+          valueType: xs:integer
+        - displayName:
+          - language: en
+            text: heading accuracy
+          - language: de
+            text: Steuerkursgenauigkeit
+          idShort: HeadingAccuracy
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/headingaccuracy/1/0
+            type: ExternalReference
+          valueType: xs:integer
+        - description:
+          - language: en
+            text: 'The time (timestamp) when the location data was generated (e.g.,
+              by a RTLS) '
+          - language: de
+            text: Der Zeitpunkt (Zeitstempel) zu dem die Lokalisierung erfolgt ist
+              (z.B. durch ein RTLS)
+          displayName:
+          - language: en
+            text: time
+          - language: de
+            text: Zeitpunkt
+          idShort: Time
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#02-ABF198#002
+            type: ExternalReference
+          valueType: xs:dateTime
+        - description:
+          - language: en
+            text: Time (timestemp) when the location information has been updated
+          - language: de
+            text: "Zeitpunkt (Zeitstempel) an dem die Lokalisierungsinformation zuletzt\
+              \ ge\xE4ndert wurde"
+          displayName:
+          - language: en
+            text: transmission time
+          - language: de
+            text: Sendezeitpunkt
+          idShort: TransmissionTime
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/transmissiontime/1/0
+            type: ExternalReference
+          valueType: xs:dateTime
+        - description:
+          - language: en
+            text: Location description (meta information for the position) , it is
+              recommended to refer to the origin of the CRS
+          - language: de
+            text: Beschreibung des Orts (Metainformationen zur Position); es wird
+              empfohlen, auf den Ursprung des Koordinatenreferenzsystems Bezug zu
+              nehmen
+          displayName:
+          - language: en
+            text: location description
+          - language: de
+            text: Ortsbeschreibung
+          embeddedDataSpecifications:
+          - dataSpecification:
+              keys:
+              - type: GlobalReference
+                value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+              type: ExternalReference
+            dataSpecificationContent:
+              modelType: DataSpecificationIec61360
+              preferredName:
+              - language: en
+                text: locationdescription
+          idShort: LocationDescription
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/mlp/locationdescription/1/0
+            type: ExternalReference
+          value:
+          - language: en
+            text: Location description (meta information for the position) , it is
+              recommended to refer to the origin of the CRS
+        - description:
+          - language: en
+            text: Speed of the asset at the time where the position was determined
+          - language: de
+            text: Geschwindigkeit des Assets zum Zeitpunkt an dem die Position bestimmt
+              wurde
+          displayName:
+          - language: en
+            text: speed
+          - language: de
+            text: Geschwindigkeit
+          idShort: Speed
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: ' 0173-1#02-AAV544#004'
+            type: ExternalReference
+          valueType: xs:float
+        - displayName:
+          - language: en
+            text: course
+          - language: de
+            text: Kurs
+          idShort: Course
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/course/1/0
+            type: ExternalReference
+          valueType: xs:integer
+        - displayName:
+          - language: en
+            text: reference point (ID)
+          - language: de
+            text: Referenzpunkt (ID)
+          idShort: ReferencePointId
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/prop/referencepointid/1/0
+            type: ExternalReference
+          valueType: xs:string
+  - description:
+    - language: en
+      text: Collection with additional information concerning the localization of
+        an asset
+    - language: de
+      text: "Sammlung mit zus\xE4tzlichen Informationen betreffend die Lokalisierung\
+        \ eines Assets"
+    idShort: AssetLocatingInformation
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/sml/assetlocatinginformation/1/0
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: localizable
+      - language: de
+        text: lokalisierbar
+      idShort: Localizable
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/prop/localizable/1/0
+        type: ExternalReference
+      valueType: xs:boolean
+    - description:
+      - language: en
+        text: Description of the extend and conditions for real time applications
+          of the AAS
+      - language: de
+        text: "Beschreibung, inwieweit und unter welchen Bedingungen eine Echtzeitf\xE4\
+          higkeit der AAS besteht"
+      displayName:
+      - language: en
+        text: Realtime capability description
+      - language: de
+        text: "Beschreibung der Echtzeitf\xE4higkeit"
+      embeddedDataSpecifications:
+      - dataSpecification:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+          type: ExternalReference
+        dataSpecificationContent:
+          modelType: DataSpecificationIec61360
+          preferredName:
+          - language: en
+            text: Realtime capability description
+      idShort: AssetLocationServiceRealTimeCapability
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/mlp/realtimecapabilityofaas/1/0
+        type: ExternalReference
+      value:
+      - language: en
+        text: Description of the extend and conditions for real time applications
+          of the AAS
+    - displayName:
+      - language: en
+        text: real time location source type
+      - language: de
+        text: "Typ der Quelle f\xFCr Echtzeitlokalisierung"
+      idShort: RealtimeLocationSourceType
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/prop/realtimelocationsourcetype/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - displayName:
+      - language: en
+        text: Real time location source
+      - language: de
+        text: "Quelle f\xFCr Echtzeitlokalisierung"
+      embeddedDataSpecifications:
+      - dataSpecification:
+          keys:
+          - type: GlobalReference
+            value: http://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+          type: ExternalReference
+        dataSpecificationContent:
+          modelType: DataSpecificationIec61360
+          preferredName:
+          - language: en
+            text: Course
+      idShort: RealtimeLocationSource
+      modelType: MultiLanguageProperty
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/mlp/realtimelocationsource/1/0
+        type: ExternalReference
+      value:
+      - language: en
+        text: Information regarding a source for real time location data, e.g., URL
+          and API documentation for DeepHub

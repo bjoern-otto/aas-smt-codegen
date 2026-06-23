@@ -1,0 +1,1420 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/AIDeployment/1/0
+  id: https://admin-shell.io/idta/aas/AIDeployment/1/0
+  idShort: AIDeploymentAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/AIDeployment/1/0
+    type: ModelReference
+conceptDescriptions:
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: AIDeployment
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AIDeployment
+  id: https://admin-shell.io/idta/SubmodelTemplate/AIDeployment/1/0
+  idShort: AIDeployment
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: URI des Produkts
+  - language: en
+    text: URI of the product
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: URI of the product
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: URIOfTheProduct
+  id: '0112/2///61987#ABN590#002 '
+  idShort: URIOfTheProduct
+  modelType: ConceptDescription
+- description:
+  - language: de
+    text: Version des Deployments
+  - language: en
+    text: Version of the deployment
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Version
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Version
+  id: 0173-1#02-AAS354#002
+  idShort: Version
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Reference to the Contact Information IDTA Submodel to describe the responsible
+      person for the Submodel.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Reference to the Contact Information IDTA Submodel to describe the responsible
+          person for the Submodel.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ContactInformation
+  id: https://admin-shell.io/idta/AIDeployment/Contactinformation/1/0
+  idShort: ContactInformation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Reference to the Modelnameplate-submodel of the deployed model.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Reference to the Modelnameplate-submodel of the deployed model.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ModelNameplateRef
+  id: https://admin-shell.io/idta/AIDeployment/ModelNameplateRef/1/0
+  idShort: ModelNameplateRef
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC holds information about the storage of the deployed ai model.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC holds information about the storage of the deployed ai model.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Storage
+  id: https://admin-shell.io/idta/AIDeployment/Storage/1/0
+  idShort: Storage
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property describes the format the ai model is saved for deployment
+      (e.g. onnx, docker-image,...).
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property describes the format the ai model is saved for deployment
+          (e.g. onnx, docker-image,...).
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Format
+  id: https://admin-shell.io/idta/AIDeployment/Storage/Format/1/0
+  idShort: Format
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This File-Property can be used to store the deployed Model directly.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This File-Property can be used to store the deployed Model directly.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DeployedModel
+  id: https://admin-shell.io/idta/AIDeployment/Storage/DeployedModel/1/0
+  idShort: DeployedModel
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC holds information about the inputdata for the deployment.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC holds information about the inputdata for the deployment.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Input
+  id: https://admin-shell.io/idta/AIDeployment/Input/1/0
+  idShort: Input
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is an example inputinformation placeholder.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is an example inputinformation placeholder.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleInput
+  id: https://admin-shell.io/idta/AIDeployment/Input/InputProperty/1/0
+  idShort: ExampleInput
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC holds information about the outputdata for the deployment.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC holds information about the outputdata for the deployment.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Output
+  id: https://admin-shell.io/idta/AIDeployment/Output/1/0
+  idShort: Output
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is an example inputinformation placeholder.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is an example inputinformation placeholder.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleOutput
+  id: https://admin-shell.io/idta/AIDeployment/Output/OutputProperty/1/0
+  idShort: ExampleOutput
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC holds information about required software for deployment.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC holds information about required software for deployment.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: SoftwareRequirements
+  id: https://admin-shell.io/idta/AIDeployment/SoftwareRequirements/1/0
+  idShort: SoftwareRequirements
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: e.g. Requirements.txt
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: e.g. Requirements.txt
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleFile
+  id: https://admin-shell.io/idta/AIDeployment/SoftwareRequirements/RequirementsFile/1/0
+  idShort: ExampleFile
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC holds information about required hardware for deployment.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC holds information about required hardware for deployment.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: HardwareRequirements
+  id: https://admin-shell.io/idta/AIDeployment/HardwareRequirements/1/0
+  idShort: HardwareRequirements
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is an example requirement placeholder.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is an example requirement placeholder.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ExampleHardware
+  id: https://admin-shell.io/idta/AIDeployment/HardwareRequirements/HardwareDescription/1/0
+  idShort: ExampleHardware
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about performancemeasurements.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about performancemeasurements.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PerformanceInformation
+  id: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/1/0
+  idShort: PerformanceInformation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC holds the measured inferencetime and the used equipment.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC holds the measured inferencetime and the used equipment.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: InferenceTime
+  id: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/InferenceTime/1/0
+  idShort: InferenceTime
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is the measured inferencetime.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is the measured inferencetime.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Time
+  id: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/InferenceTime/Time/1/0
+  idShort: Time
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC holds the hardware the time got measured with.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC holds the hardware the time got measured with.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Hardware
+  id: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/InferenceTime/Hardware/1/0
+  idShort: Hardware
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about the CPU.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about the CPU.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CPU
+  id: 0173-1#01-ACL481#008
+  idShort: CPU
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about the GPU.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about the GPU.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: GPU
+  id: 0173-1#01-ACL476#008
+  idShort: GPU
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about the TPU.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about the TPU.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TPU
+  id: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/InferenceTime/Hardware/TPU/1/0
+  idShort: TPU
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about the RAM.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about the RAM.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RAM
+  id: 0173-1#01-ACL340#008
+  idShort: RAM
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC holds live values for monitoring.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC holds live values for monitoring.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: LiveMonitoring
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/1/0
+  idShort: LiveMonitoring
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property holds the live confidence.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property holds the live confidence.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Confidence
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/Confidence/1/0
+  idShort: Confidence
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property holds the average confidence over a specified timeintervall.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property holds the average confidence over a specified timeintervall.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AverageConfidenceOverTime
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/AverageConfidence/1/0
+  idShort: AverageConfidenceOverTime
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property contains information about the refresh rate.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property contains information about the refresh rate.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TimeIntervall
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/TimeIntervall/1/0
+  idShort: TimeIntervall
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property holds the time the deployment is running without a break or
+      downtime.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property holds the time the deployment is running without a break
+          or downtime.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RunTime
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/RunTime/1/0
+  idShort: RunTime
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC contains the live hardware workload.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC contains the live hardware workload.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: HardwareWorkload
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/1/0
+  idShort: HardwareWorkload
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property contains the live GPU workload.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property contains the live GPU workload.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: GPUWorkload
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/GPUWorkload/1/0
+  idShort: GPUWorkload
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property contains the live CPU workload.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property contains the live CPU workload.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CPUWorkload
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/CPUWorkload/1/0
+  idShort: CPUWorkload
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property contains the live TPU workload.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property contains the live TPU workload.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TPUWorkload
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/TPUWorkload/1/0
+  idShort: TPUWorkload
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property contains the live RAM workload.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property contains the live RAM workload.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RAMWorkload
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/RAMWorkload/1/0
+  idShort: RAMWorkload
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This SMC contains live monitoring of different drift metrics.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This SMC contains live monitoring of different drift metrics.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DriftMetrics
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/DriftMetrics/1/0
+  idShort: DriftMetrics
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property contains live data drift.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property contains live data drift.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DataDrift
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/DriftMetrics/DataDrift/1/0
+  idShort: DataDrift
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property contains live concept drift.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property contains live concept drift.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ConceptDrift
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/DriftMetrics/ConceptDrift/1/0
+  idShort: ConceptDrift
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This property contains live performance drift.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIEC61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This property contains live performance drift.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PerformanceDrift
+  id: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/DriftMetrics/PerformanceDrift/1/0
+  idShort: PerformanceDrift
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: risk assessment based on regulation(EU) 2024/1689 of the european parliament
+          and of the council
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RiskAssessment
+  id: https://admin-shell.io/idta/AIDeployment/RiskAssessment/1/0
+  idShort: RiskAssessment
+  modelType: ConceptDescription
+submodels:
+- description:
+  - language: en
+    text: 'Contains the information for AI deployment '
+  - language: de
+    text: "Enth\xE4lt die Informationen f\xFCr das AI-Deployment"
+  id: https://admin-shell.io/idta/SubmodelTemplate/AIDeployment/1/0
+  idShort: AIDeployment
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: https://admin-shell.io/idta/SubmodelTemplate/AIDeployment/1/0
+    type: ExternalReference
+  submodelElements:
+  - category: PARAMETER
+    description:
+    - language: de
+      text: eindeutige globale Identifizierung der Produktinstanz unter Verwendung
+        eines universellen Ressourcenbezeichners (URI)
+    - language: en
+      text: unique global identification of the product instance using an universal
+        resource identifier (URI)
+    idShort: URIOfTheProduct
+    modelType: Property
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: '0112/2///61987#ABN590#002 '
+      type: ExternalReference
+    valueType: xs:string
+  - category: PARAMETER
+    description:
+    - language: de
+      text: 'Version of the deployment '
+    - language: en
+      text: Version des Deployments
+    idShort: Version
+    modelType: Property
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: 0173-1#02-AAS354#002
+      type: ExternalReference
+    valueType: xs:string
+  - category: PARAMETER
+    description:
+    - language: en
+      text: Reference to the Contact Information IDTA Submodel to describe the responsible
+        person for the Submodel.
+    idShort: ContactInformation
+    modelType: ReferenceElement
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/Contactinformation/1/0
+      type: ExternalReference
+  - category: PARAMETER
+    description:
+    - language: en
+      text: Reference to the ModelNameplate-Submodel of the deployed model
+    idShort: ModelNameplateRef
+    modelType: ReferenceElement
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/ModelNameplateRef/1/0
+      type: ExternalReference
+  - description:
+    - language: en
+      text: Collection of storage information about the deployable AI-model
+    idShort: Storage
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/Storage/1/0
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Data format of the deployable model (e.g. onnx, docker-image ,...)
+      idShort: Format
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/Storage/Format/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - contentType: application/json
+      description:
+      - language: en
+        text: The deployable model
+      idShort: DeployedModel
+      modelType: File
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/Storage/DeployedModel/1/0
+        type: ExternalReference
+  - description:
+    - language: en
+      text: Collection of information about the input data for deployment
+    idShort: Input
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/Input/1/0
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      description:
+      - language: en
+        text: This is an example inputinformation placeholder
+      idShort: ExampleInput
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: OneToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/Input/InputProperty/1/0
+        type: ExternalReference
+      valueType: xs:string
+  - description:
+    - language: en
+      text: Collection of information about the output data for deployment
+    idShort: Output
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/Output/1/0
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      description:
+      - language: en
+        text: This is an example inputinformation placeholder
+      idShort: ExampleOutput
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: OneToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/Output/OutputProperty/1/0
+        type: ExternalReference
+      valueType: xs:string
+  - description:
+    - language: en
+      text: Collection about required software for deployment
+    idShort: SoftwareRequirements
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/SoftwareRequirements/1/0
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      contentType: text/plain
+      description:
+      - language: en
+        text: Requirement file for software requirements
+      idShort: ExampleFile
+      modelType: File
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/SoftwareRequirements/RequirementsFile/1/0
+        type: ExternalReference
+  - description:
+    - language: en
+      text: Collection about required hardware for deployment
+    idShort: HardwareRequirements
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/HardwareRequirements/1/0
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      contentType: text/plain
+      description:
+      - language: en
+        text: This is an example requirement placeholder
+      idShort: ExampleHardware
+      modelType: File
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/HardwareRequirements/HardwareDescription/1/0
+        type: ExternalReference
+  - category: PARAMETER
+    description:
+    - language: en
+      text: Collection of performance measurements
+    idShort: PerformanceInformation
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: Collection of information about the measured inference time and the
+          used equipment to achieve it
+      idShort: InferenceTime
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/InferenceTime/1/0
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Measured inference time
+        idShort: Time
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/InferenceTime/Time/1/0
+          type: ExternalReference
+      - description:
+        - language: en
+          text: Collection of hardware used for the measurement
+        idShort: Hardware
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/InferenceTime/Hardware/1/0
+          type: ExternalReference
+        value:
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Information about the CPU.
+          idShort: CPU
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#01-ACL481#008
+            type: ExternalReference
+          valueType: xs:string
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Information about the GPU.
+          idShort: GPU
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#01-ACL476#008
+            type: ExternalReference
+          valueType: xs:string
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Information about the TPU.
+          idShort: TPU
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/AIDeployment/PerformanceInformation/InferenceTime/Hardware/TPU/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Information about the RAM.
+          idShort: RAM
+          modelType: Property
+          qualifiers:
+          - type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0173-1#01-ACL340#008
+            type: ExternalReference
+          valueType: xs:string
+  - description:
+    - language: en
+      text: Collection containing live values for monitoring
+    idShort: LiveMonitoring
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/1/0
+      type: ExternalReference
+    value:
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Live confidence
+      idShort: Confidence
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/Confidence/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Time intervall for calculating the average confidence
+      idShort: TimeIntervall
+      modelType: Range
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/TimeIntervall/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: confidence over a definded time intervall
+      idShort: AverageConfidenceOverTime
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/AverageConfidence/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - category: PARAMETER
+      description:
+      - language: en
+        text: Time the deployed model is running without a break or downtime
+      idShort: RunTime
+      modelType: Property
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/RunTime/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Collection containing the live hardware workload
+      idShort: HardwareWorkload
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/1/0
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Live GPU workload.
+        idShort: GPUWorkload
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/GPUWorkload/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Llive CPU workload.
+        idShort: CPUWorkload
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/CPUWorkload/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Live TPU workload.
+        idShort: TPUWorkload
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/TPUWorkload/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Live RAM workload.
+        idShort: RAMWorkload
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/HardwareWorkload/RAMWorkload/1/0
+          type: ExternalReference
+        valueType: xs:string
+    - description:
+      - language: en
+        text: Collection of live monitoring of different drift metrics
+      idShort: DriftMetrics
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/DriftMetrics/1/0
+        type: ExternalReference
+      value:
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Live data drift
+        idShort: DataDrift
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/DriftMetrics/DataDrift/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Live concept drift
+        idShort: ConceptDrift
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/DriftMetrics/ConceptDrift/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - category: PARAMETER
+        description:
+        - language: en
+          text: Live performance drift
+        idShort: PerformanceDrift
+        modelType: Property
+        qualifiers:
+        - type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/AIDeployment/LiveMonitoring/DriftMetrics/PerformanceDrift/1/0
+          type: ExternalReference
+        valueType: xs:string
+  - description:
+    - language: en
+      text: risk assessment based on regulation(EU) 2024/1689 of the european parliament
+        and of the council
+    - language: de
+      text: "Risikobewertung auf der Grundlage der Verordnung (EU) 2024/1689 des Europ\xE4\
+        ischen Parlaments und des Rates"
+    idShort: RiskAssessment
+    modelType: ReferenceElement
+    qualifiers:
+    - kind: TemplateQualifier
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/AIDeployment/RiskAssessment/1/0
+      type: ExternalReference

@@ -1,0 +1,1849 @@
+assetAdministrationShells:
+- administration:
+    revision: '0'
+    version: '1'
+  assetInformation:
+    assetKind: Type
+    assetType: Type
+    globalAssetId: https://admin-shell.io/idta/asset/CircularityForDBPAAS/1/0
+  displayName:
+  - language: en
+    text: circularity for dbpaas
+  id: https://admin-shell.io/idta/aas/CircularityForDBPAAS/1/0
+  idShort: CircularityForDBPAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#Circularity/submodel
+    type: ModelReference
+conceptDescriptions:
+- category: APPLICATION_CLASS
+  description:
+  - language: en
+    text: "Dismantling information (including at least: exploded diagrams of the battery\
+      \ system/pack showing the location of battery cells; disassembly sequences;\
+      \ type and number of fastening techniques to be unlocked; tools required for\
+      \ disassembly; warnings if risk of damaging parts exists; amount of cells used\
+      \ and layout); part numbers for components and contact details of sources for\
+      \ replacement spares; safety measures \n   \n   (Annex XIII (2b-d)); usable\
+      \ extinguishing agent (Annex VI, Part A(9))."
+  displayName:
+  - language: en
+    text: Circularity
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: "Dismantling information (including at least: exploded diagrams of the\
+          \ battery system/pack showing the location of battery cells; disassembly\
+          \ sequences; type and number of fastening techniques to be unlocked; tools\
+          \ required for disassembly; warnings if risk of damaging parts exists; amount\
+          \ of cells used and layout); part numbers for components and contact details\
+          \ of sources for replacement spares; safety measures \n   \n   (Annex XIII\
+          \ (2b-d)); usable extinguishing agent (Annex VI, Part A(9))."
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Circularity
+      shortName:
+      - language: en
+        text: Circularity
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#Circularity
+  idShort: Circularity
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: renewable content
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: "Share of renewable material content. A renewable material is a material\
+          \ made of natural resources that can be replenished. \n\nDIN DKE Spec 99100\
+          \ chapter reference: 6.6.2.11"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: renewable content
+      shortName:
+      - language: en
+        text: renewableContent
+      unit: percent
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#renewableContent
+  idShort: renewableContent
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: dismantling and removal information
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: "\n   Dismantling and Removal information, including at least:\n   *\
+          \ Exploded diagrams of the battery system/pack showing the location of battery\
+          \ cells\n   * Disassembly sequences\n   * Type and number of fastening techniques\
+          \ to be unlocked\n   * Tools required for disassembly\n   * Warnings if\
+          \ risk of damaging parts exists\n   * Amount of cells used and layout. \n\
+          \   \n   BR Annex XIII (2c)\n\nDIN DKE Spec 99100 chapter reference: 6.6.1.2\n\
+          \   \n    > NOTE: For more information on the document identified by its\
+          \ document ID please refer to the Handover Documentation of the battery.\n\
+          \t"
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: dismantling and removal information
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#dismantlingAndRemovalInformation
+  idShort: dismantlingAndRemovalInformation
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: company
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of the company.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: company
+      shortName:
+      - language: en
+        text: company
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#company
+  idShort: company
+  modelType: ConceptDescription
+- displayName:
+  - language: de
+    text: "L\xE4nderk\xFCrzel"
+  - language: en
+    text: national code
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: de
+        text: "L\xE4nderk\xFCrzel."
+      - language: en
+        text: Code of a country (Country codes defined accord. to DIN EN ISO 3166-1).
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: de
+        text: "L\xE4nderk\xFCrzel"
+      - language: en
+        text: National Code
+      shortName:
+      - language: en
+        text: nationalCode
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#nationalCode
+  idShort: nationalCode
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: postal code
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: postal code of address.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: postal code
+      shortName:
+      - language: en
+        text: postalCode
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#postalCode
+  idShort: postalCode
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: street
+  - language: de
+    text: "Stra\xDFe"
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: de
+        text: "Stra\xDFe und Nummer."
+      - language: en
+        text: Street name and house number.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: street
+      - language: de
+        text: "Stra\xDFe"
+      shortName:
+      - language: en
+        text: street
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#street
+  idShort: street
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: address of supplier
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Postal address of supplier for spare parts.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: address of supplier
+      shortName:
+      - language: en
+        text: addressOfSupplier
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#addressOfSupplier
+  idShort: addressOfSupplier
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: email address
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Electronic mail address of a business partner.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: email address
+      shortName:
+      - language: en
+        text: emailAddress
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#emailAddress
+  idShort: emailAddress
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: public key
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Public part of an unsymmetrical key pair to sign or encrypt text or
+          messages.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: public key
+      shortName:
+      - language: en
+        text: publicKey
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#publicKey
+  idShort: publicKey
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: type of email address
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Characterization of an e-mail address according to its location or
+          usage
+
+          enumeration: 0173-1#07-AAS754#001 (office), 0173-1#07-AAS756#001 (secretary),
+          0173-1#07-AAS757#001 (substitute), 0173-1#07-AAS758#001 (home).'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: type of email address
+      shortName:
+      - language: en
+        text: typeOfEmailAddress
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#typeOfEmailAddress
+  idShort: typeOfEmailAddress
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: type of public key
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Characterization of a public key according to its encryption process.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: type of public key
+      shortName:
+      - language: en
+        text: typeOfPublicKey
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#typeOfPublicKey
+  idShort: typeOfPublicKey
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: email
+  - language: de
+    text: Email
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: E-mail address and encryption method.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: email
+      - language: de
+        text: Email
+      shortName:
+      - language: en
+        text: email
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#email
+  idShort: email
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: address of additional link
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Web site address where information about the product or contact is given.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: address of additional link
+  id: urn:samm:io.admin-shell.idta.contact_information:1.0.0#addressOfAdditionalLink
+  idShort: addressOfAdditionalLink
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: part name
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of the part.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: part name
+      shortName:
+      - language: en
+        text: partName
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#partName
+  idShort: partName
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: part number
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Part number of Component.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: part number
+      shortName:
+      - language: en
+        text: partNumber
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#partNumber
+  idShort: partNumber
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: components
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Components available at supplier.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: components
+      shortName:
+      - language: en
+        text: components
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#components
+  idShort: components
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: spare part sources
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Contact details of sources for replacement spares. Postal address,
+          including name and brand names, postal code and place, street and number,
+          country, telephone, if any. BR Annex XIII (2b)
+
+
+          DIN DKE Spec 99100 chapter reference: 6.6.1.3'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: spare part sources
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#sparePartSources
+  idShort: sparePartSources
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: spare part supplier
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'The part numbers for components should be provided together with the
+          postal address, e-mail address and web address of the sources for spare
+          parts. \n\nDIN DKE Spec 99100 chapter reference: 6.6.1.3'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: spare part supplier
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#SparePartSupplier
+  idShort: SparePartSupplier
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: pre consumer share
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Recycled material share from pre-consumer waste (manufacturing waste,
+          excluding run-around scrap) of the active material.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: pre consumer share
+      shortName:
+      - language: en
+        text: preConsumerShare
+      unit: '%'
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#preConsumerShare
+  idShort: preConsumerShare
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: recycled material
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Name of recycled material
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: recycled material
+      shortName:
+      - language: en
+        text: recycledMaterial
+      valueList:
+        valueReferencePairs:
+        - value: Cobalt
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledMaterial:_Cobalt9eae7576
+            type: ExternalReference
+        - value: Nickel
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledMaterial:_Nickel17af1c2d
+            type: ExternalReference
+        - value: Lithium
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledMaterial:_Lithiumb422ec11
+            type: ExternalReference
+        - value: Lead
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledMaterial:_Lead64597828
+            type: ExternalReference
+        - value: Cobalt
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledMaterial:_Cobalt9eae7576
+            type: ExternalReference
+        - value: Nickel
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledMaterial:_Nickel17af1c2d
+            type: ExternalReference
+        - value: Lithium
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledMaterial:_Lithiumb422ec11
+            type: ExternalReference
+        - value: Lead
+          valueId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledMaterial:_Lead64597828
+            type: ExternalReference
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#recycledMaterial
+  idShort: recycledMaterial
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: post consumer share
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: REAL_MEASURE
+      definition:
+      - language: en
+        text: Recycled material share from post-consumer waste (end-of-life scrap)
+          of the active material.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: post consumer share
+      shortName:
+      - language: en
+        text: postConsumerShare
+      unit: '%'
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#postConsumerShare
+  idShort: postConsumerShare
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: recycled content
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: A battery passport must include recycled content information.\n\nThe
+          content information must include the percentage share of nickel that is
+          present in active materials and that has been recovered from battery manufacturing
+          waste, for each battery model per year and per manufacturing plant.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: recycled content
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledContent
+  idShort: RecycledContent
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: recycled content
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Share of material recovered from waste present in active materials
+          for each battery model per year and per manufacturing plant.
+
+
+          DIN DKE Spec 99100 chapter reference:  6.6.2.3 - 6.6.2.10'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: recycled content
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#recycledContent
+  idShort: recycledContent
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: safety instructions
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Necessary safety instructions to handle waste batteries, including in
+          relation to the risks associated with, and the handling of, batteries containing
+          lithium.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: safety instructions
+      shortName:
+      - language: en
+        text: safetyInstructions
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#safetyInstructions
+  idShort: safetyInstructions
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: extinguishing agents
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Usable extinguishing agents refering to classes of extinguishers (A,
+          B, C, D, K). EUBR: Annex XIII (1a), Annex VI Part A (9)'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: extinguishing agents
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#extinguishingAgents
+  idShort: extinguishingAgents
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: safety measures
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Safety measures and instructions should also take past negative and
+          extreme events as well as the separate data attributes ''battery status''
+          and ''battery composition/chemistry'' into account.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.6.1.5'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: safety measures
+      shortName:
+      - language: en
+        text: safetyMeasures
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#safetyMeasures
+  idShort: safetyMeasures
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: waste prevention
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Prevention and management of waste batteries: Point (a) of Article
+          60(1): Information on the role of end-users in contributing to waste prevention,
+          including by information on good practices and recommendations concerning
+          the use of batteries aiming at extending their use phase and the possibilities
+          of re-use, preparing for re-use, preparing for repurpose, repurposing and
+          remanufacturing'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: waste prevention
+      shortName:
+      - language: en
+        text: wastePrevention
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#wastePrevention
+  idShort: wastePrevention
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: separate collection
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Prevention and management of waste batteries: Point (b) of Article
+          60(1): Information on the role of end-users in contributing to the separate
+          collection of waste batteries in accordance with their obligations under
+          Article 51 so as to allow their treatment'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: separate collection
+      shortName:
+      - language: en
+        text: separateCollection
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#separateCollection
+  idShort: separateCollection
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: end of life information
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Producer or producer responsibility organisations shall make information
+          available to distributors and end-users on: the role of end-users in contributing
+          to waste prevention, including by information on good practices and recommendations
+          concerning the use of batteries aiming at extending their use phase and
+          the possibilities of re-use, preparing for re-use, preparing for repurpose,
+          repurposing and remanufacturing.
+
+
+          DIN DKE Spec 99100 chapter reference: 6.6.3.2 - 6.6.3.4'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: end of life information
+      shortName:
+      - language: en
+        text: endOfLifeInfo
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#endOfLifeInformation
+  idShort: endOfLifeInformation
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: extinguishing agent
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Extinguishing agent.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: extinguishing agent
+  id: urn:samm:io.adminshell.idta.batterypass.circularity:1.0.0#ExtinguishingAgent
+  idShort: ExtinguishingAgent
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: information on collection
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: 'Prevention and management of waste batteries: Point (c) of Article
+          60(1): information on the separate collection, the take back, the collection
+          points and preparing for re-use, preparing for repurposing, and recycling
+          operations available for waste batteries'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: information on collection
+      shortName:
+      - language: en
+        text: infoOnCollection
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#informationOnCollection
+  idShort: informationOnCollection
+  modelType: ConceptDescription
+- displayName:
+  - language: en
+    text: document identifier
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      dataType: STRING
+      definition:
+      - language: en
+        text: Alphanumeric character sequence uniquely identifying a document.
+      - language: de
+        text: Alphanumerische Zeichenfolge, die ein Dokument eindeutig identifiziert.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: document identifier (ID)
+      - language: de
+        text: Dokumentennummer
+  id: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentIdentifier
+  idShort: DocumentIdentifier
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/idta-02035-7
+    version: '1'
+  description:
+  - language: en
+    text: "Dismantling information (including at least: exploded diagrams of the battery\
+      \ system/pack showing the location of battery cells; disassembly sequences;\
+      \ type and number of fastening techniques to be unlocked; tools required for\
+      \ disassembly; warnings if risk of damaging parts exists; amount of cells used\
+      \ and layout); part numbers for components and contact details of sources for\
+      \ replacement spares; safety measures \n   \n   (Annex XIII (2b-d)); usable\
+      \ extinguishing agent (Annex VI, Part A(9))."
+  displayName:
+  - language: en
+    text: Circularity
+  id: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#Circularity/submodel
+  idShort: Circularity
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: GlobalReference
+      value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#Circularity
+    type: ExternalReference
+  submodelElements:
+  - displayName:
+    - language: en
+      text: dismantling and removal information
+    idShort: DismantlingAndRemovalInformation
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#dismantlingAndRemovalInformation
+      type: ExternalReference
+    typeValueListElement: Property
+    value:
+    - displayName:
+      - language: en
+        text: document identifier
+      idShort: DocumentIdentifier
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: OneToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentIdentifier
+        type: ExternalReference
+      valueType: xs:string
+    valueTypeListElement: xs:string
+  - displayName:
+    - language: en
+      text: spare part sources
+    idShort: SparePartSources
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#sparePartSources
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - displayName:
+      - language: en
+        text: spare part supplier
+      idShort: SparePartSupplier
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#SparePartSupplier
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: name of supplier
+        idShort: NameOfSupplier
+        modelType: MultiLanguageProperty
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#company
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:irdi:0173-1#02-AAW001#001
+          type: ExternalReference
+      - displayName:
+        - language: en
+          text: address of supplier
+        idShort: AddressOfSupplier
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#addressOfSupplier
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: https://schema.org/PostalAddress
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: de
+            text: "L\xE4nderk\xFCrzel"
+          - language: en
+            text: national code
+          idShort: NationalCode
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#nationalCode
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: urn:irdi:0173-1#02-AAO134#002
+            type: ExternalReference
+        - displayName:
+          - language: en
+            text: postal code
+          idShort: PostalCode
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#postalCode
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: https://schema.org/postalCode
+            type: ExternalReference
+          - keys:
+            - type: GlobalReference
+              value: urn:irdi:0173-1#02-AAO129#002
+            type: ExternalReference
+        - displayName:
+          - language: en
+            text: street
+          - language: de
+            text: "Stra\xDFe"
+          idShort: Street
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#street
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: https://schema.org/streetAddress
+            type: ExternalReference
+          - keys:
+            - type: GlobalReference
+              value: urn:irdi:0173-1#02-AAO128#002
+            type: ExternalReference
+      - displayName:
+        - language: en
+          text: email address of supplier
+        - language: de
+          text: Email
+        idShort: EmailAddressOfSupplier
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#email
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:irdi:0173-1#02-AAQ836#005
+          type: ExternalReference
+        value:
+        - displayName:
+          - language: en
+            text: email address
+          idShort: EmailAddress
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#emailAddress
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: urn:irdi:0173-1#02-AAO198#002
+            type: ExternalReference
+          valueType: xs:string
+        - description:
+          - language: en
+            text: Public part of an unsymmetrical key pair to sign or encrypt text
+              or messages.
+          displayName:
+          - language: en
+            text: public key
+          idShort: PublicKey
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#publicKey
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: urn:irdi:0173-1#02-AAO200#002
+            type: ExternalReference
+        - displayName:
+          - language: en
+            text: type of email address
+          idShort: TypeOfEmailAddress
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#typeOfEmailAddress
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: urn:irdi:0173-1#02-AAO199#003
+            type: ExternalReference
+          valueType: xs:string
+        - displayName:
+          - language: en
+            text: type of public key
+          idShort: TypeOfPublicKey
+          modelType: MultiLanguageProperty
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#typeOfPublicKey
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: urn:irdi:0173-1#02-AAO201#002
+            type: ExternalReference
+      - displayName:
+        - language: en
+          text: supplier web address
+        idShort: SupplierWebAddress
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.contact_information:1.0.0#addressOfAdditionalLink
+          type: ExternalReference
+        supplementalSemanticIds:
+        - keys:
+          - type: GlobalReference
+            value: urn:irdi:0173-1#02-AAQ326#002
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: components
+        idShort: Components
+        modelType: SubmodelElementList
+        orderRelevant: false
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#components
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: Components available at supplier
+          displayName:
+          - language: en
+            text: Component
+          idShort: Component
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#Component
+            type: ExternalReference
+          value:
+          - displayName:
+            - language: en
+              text: part name
+            idShort: PartName
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#partName
+              type: ExternalReference
+            valueType: xs:string
+          - displayName:
+            - language: en
+              text: part number
+            idShort: PartNumber
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#partNumber
+              type: ExternalReference
+            valueType: xs:string
+  - displayName:
+    - language: en
+      text: recycled content information
+    idShort: RecycledContentInformation
+    modelType: SubmodelElementList
+    orderRelevant: false
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#recycledContent
+      type: ExternalReference
+    typeValueListElement: SubmodelElementCollection
+    value:
+    - displayName:
+      - language: en
+        text: recycled content
+      idShort: RecycledContent
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: OneToMany
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#RecycledContent
+        type: ExternalReference
+      value:
+      - displayName:
+        - language: en
+          text: pre consumer share
+        idShort: PreConsumerShare
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#preConsumerShare
+          type: ExternalReference
+        valueType: xs:float
+      - displayName:
+        - language: en
+          text: recycled material
+        idShort: RecycledMaterial
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#recycledMaterial
+          type: ExternalReference
+        valueType: xs:string
+      - displayName:
+        - language: en
+          text: post consumer share
+        idShort: PostConsumerShare
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#postConsumerShare
+          type: ExternalReference
+        valueType: xs:float
+  - displayName:
+    - language: en
+      text: safety measures
+    idShort: SafetyMeasures
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#safetyMeasures
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: safety instructions
+      idShort: SafetyInstructions
+      modelType: SubmodelElementList
+      orderRelevant: false
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#safetyInstructions
+        type: ExternalReference
+      typeValueListElement: Property
+      value:
+      - displayName:
+        - language: en
+          text: document identifier
+        idShort: DocumentIdentifier
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentIdentifier
+          type: ExternalReference
+        valueType: xs:string
+      valueTypeListElement: xs:string
+    - displayName:
+      - language: en
+        text: extinguishing agents
+      idShort: ExtinguishingAgents
+      modelType: SubmodelElementList
+      orderRelevant: false
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#extinguishingAgents
+        type: ExternalReference
+      typeValueListElement: Property
+      value:
+      - displayName:
+        - language: en
+          text: extinguishing agent
+        idShort: ExtinguishingAgent
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#ExtinguishingAgent
+          type: ExternalReference
+        valueType: xs:string
+      valueTypeListElement: xs:string
+  - displayName:
+    - language: en
+      text: end of life information
+    idShort: EndOfLifeInformation
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#endOfLifeInformation
+      type: ExternalReference
+    value:
+    - displayName:
+      - language: en
+        text: waste prevention
+      idShort: WastePrevention
+      modelType: SubmodelElementList
+      orderRelevant: false
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#wastePrevention
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL855#001
+        type: ExternalReference
+      typeValueListElement: Property
+      value:
+      - displayName:
+        - language: en
+          text: document identifier
+        idShort: DocumentIdentifier
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentIdentifier
+          type: ExternalReference
+        valueType: xs:string
+      valueTypeListElement: xs:string
+    - displayName:
+      - language: en
+        text: separate collection
+      idShort: SeparateCollection
+      modelType: SubmodelElementList
+      orderRelevant: false
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#separateCollection
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:idi:0173-1#02-ABL854#001
+        type: ExternalReference
+      typeValueListElement: Property
+      value:
+      - displayName:
+        - language: en
+          text: document identifier
+        idShort: DocumentIdentifier
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentIdentifier
+          type: ExternalReference
+        valueType: xs:string
+      valueTypeListElement: xs:string
+    - displayName:
+      - language: en
+        text: information on collection
+      idShort: InformationOnCollection
+      modelType: SubmodelElementList
+      orderRelevant: false
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: One
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#informationOnCollection
+        type: ExternalReference
+      supplementalSemanticIds:
+      - keys:
+        - type: GlobalReference
+          value: urn:irdi:0173-1#02-ABL856#001
+        type: ExternalReference
+      typeValueListElement: Property
+      value:
+      - displayName:
+        - language: en
+          text: document identifier
+        idShort: DocumentIdentifier
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: OneToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: urn:samm:io.admin-shell.idta.handover_documentation:2.0.0#DocumentIdentifier
+          type: ExternalReference
+        valueType: xs:string
+      valueTypeListElement: xs:string
+  - displayName:
+    - language: en
+      text: renewable content
+    idShort: RenewableContent
+    modelType: Property
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: One
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: urn:samm:io.admin-shell.idta.batterypass.circularity:1.0.0#renewableContent
+      type: ExternalReference
+    supplementalSemanticIds:
+    - keys:
+      - type: GlobalReference
+        value: urn:irdi:0173-1#02-ABL867#001
+      type: ExternalReference
+    valueType: xs:float

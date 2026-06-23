@@ -1,0 +1,3434 @@
+assetAdministrationShells:
+- assetInformation:
+    assetKind: Type
+    assetType: Type
+    defaultThumbnail:
+      contentType: image/png
+      path: /aasx/files/title-page.png
+    globalAssetId: https://admin-shell.io/idta/asset/en18065materialdata/1/0
+  id: https://admin-shell.io/idta/aas/en18065materialdata/1/0
+  idShort: MaterialDataForEN18065ClassificationOfPlasticsAAS
+  modelType: AssetAdministrationShell
+  submodels:
+  - keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/en18065materialdata/1/0
+    type: ModelReference
+conceptDescriptions:
+- description:
+  - language: en
+    text: Submodel template for material data enabling classification of plastics
+      according to EN 18065
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Submodel template for material data enabling classification of plastics
+          according to EN 18065
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaterialDataForEN18065ClassificationOfPlastics
+  id: https://admin-shell.io/idta/SubmodelTemplate/en18065materialdata/en18065MaterialData/1/0
+  idShort: MaterialDataForEN18065ClassificationOfPlastics
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Data Quality Level (DQL) as per EN 18065
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Data Quality Level (DQL) as per EN 18065
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DataQuality
+  id: https://admin-shell.io/idta/en18065materialdata/DataQuality/1/0
+  idShort: DataQuality
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: DataQualityLevel (DQL) as per DIN EN 18065, Section 4 and elsewhere
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: DataQualityLevel (DQL) as per DIN EN 18065, Section 4 and elsewhere
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DataQualityLevel
+  id: https://admin-shell.io/idta/en18065materialdata/DataQualityLevel/1/0
+  idShort: DataQualityLevel
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Relevant application-specific standards other than EN 18065
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Relevant application-specific standards other than EN 18065
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ApplicationSpecificStandards
+  id: https://admin-shell.io/idta/en18065materialdata/ApplicationSpecificStandards/1/0
+  idShort: ApplicationSpecificStandards
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Standard or norm
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Standard or norm
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ApplicationSpecificStandard
+  id: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+  idShort: ApplicationSpecificStandard
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Group of informational characteristics that identify and classify the
+          plastic waste material (e.g. polymer type, formulation, origin-related data)
+          according to EN 18065
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: InformationCharacteristics
+  id: https://admin-shell.io/idta/en18065materialdata/InformationCharacteristics/1/0
+  idShort: InformationCharacteristics
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Main polymer type according to EN ISO 1043-1 (e.g., PE, PP, PET, ...)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Main polymer type according to EN ISO 1043-1 (e.g., PE, PP, PET, ...)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MainMaterialType
+  id: https://admin-shell.io/idta/en18065materialdata/MainMaterialType/1/0
+  idShort: MainMaterialType
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Packaging of the material (e.g., octabins, bagged goods, bale goods, silo,
+      ...)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Packaging of the material (e.g., octabins, bagged goods, bale goods,
+          silo, ...)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfPackaging
+  id: https://admin-shell.io/idta/en18065materialdata/TypeOfPackaging/1/0
+  idShort: TypeOfPackaging
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Color of the material determined by visual inspection (e.g., black, natural,
+      white, ...)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Color of the material determined by visual inspection (e.g., black,
+          natural, white, ...)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ColorByVisualInspection
+  id: https://admin-shell.io/idta/en18065materialdata/ColorByVisualInspection/1/0
+  idShort: ColorByVisualInspection
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Physical form of the recyclate (e.g., agglomerate, flake, regrind, regenerate,
+      regranulate, ...)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Physical form of the recyclate (e.g., agglomerate, flake, regrind, regenerate,
+          regranulate, ...)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Form
+  id: https://admin-shell.io/idta/en18065materialdata/Form/1/0
+  idShort: Form
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Commercial trade name of the recyclate
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Commercial trade name of the recyclate
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TradeName
+  id: https://admin-shell.io/idta/en18065materialdata/TradeName/1/0
+  idShort: TradeName
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Percentage by weight of recycled plastic in the material as calculated according
+      to Section 5.1 of EN 18065
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Percentage by weight of recycled plastic in the material as calculated
+          according to Section 5.1 of EN 18065
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RecycledContent
+  id: https://admin-shell.io/idta/en18065materialdata/RecycledContent/1/0
+  idShort: RecycledContent
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Physical segregation, controlled blending, mass balance etc. (with indication,
+      which attribution model has been used pursuant to European or international
+      standard)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Physical segregation, controlled blending, mass balance etc. (with indication,
+          which attribution model has been used pursuant to European or international
+          standard)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ChainOfCustody
+  id: https://admin-shell.io/idta/en18065materialdata/ChainOfCustody/1/0
+  idShort: ChainOfCustody
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Attribution model
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Attribution model
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AttributionModel
+  id: https://admin-shell.io/idta/en18065materialdata/ChainOfCustody/AttributionModel/1/0
+  idShort: AttributionModel
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Relevant European or international norm
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Relevant European or international norm
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RelevantEuropeanOrInternationalNorm
+  id: https://admin-shell.io/idta/en18065materialdata/ChainOfCustody/RelevantEuropeanOrInternationalNorm/1/0
+  idShort: RelevantEuropeanOrInternationalNorm
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Information about a mechanical recycling process, solvent-based process,
+      etc.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Information about a mechanical recycling process, solvent-based process,
+          etc.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RecyclingMethod
+  id: https://admin-shell.io/idta/en18065materialdata/RecyclingMethod/1/0
+  idShort: RecyclingMethod
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Source of the material (e.g., post-consumer, post-industrial/ pre-consumer,
+      ...)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Source of the material (e.g., post-consumer, post-industrial/ pre-consumer,
+          ...)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Source
+  id: https://admin-shell.io/idta/en18065materialdata/Source/1/0
+  idShort: Source
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Types of fillers
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Types of fillers
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypesOfFillers
+  id: https://admin-shell.io/idta/en18065materialdata/TypesOfFillers/1/0
+  idShort: TypesOfFillers
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Types of fillers and mass percentages
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Types of fillers and mass percentages
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfFiller
+  id: https://admin-shell.io/idta/en18065materialdata/TypeOfFiller/1/0
+  idShort: TypeOfFiller
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Filler type
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Filler type
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Filler
+  id: https://admin-shell.io/idta/en18065materialdata/TypesOfFillers/Filler/1/0
+  idShort: Filler
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Mass percentage of the filler
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Mass percentage of the filler
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FillerMassPercentage
+  id: https://admin-shell.io/idta/en18065materialdata/TypesOfFillers/FillerMassPercentage/1/0
+  idShort: FillerMassPercentage
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Batch or lot number for the material
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Batch or lot number for the material
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: LotNumber
+  id: https://admin-shell.io/idta/en18065materialdata/LotNumber/1/0
+  idShort: LotNumber
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Reference to certificate of analysis according to EN 10204:2005, clause
+      3.1
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Reference to certificate of analysis according to EN 10204:2005, clause
+          3.1
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CertificateOfAnalysis
+  id: https://admin-shell.io/idta/en18065materialdata/CertificateOfAnalysis/1/0
+  idShort: CertificateOfAnalysis
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Type of inspection certificate according to EN 10204 (2.1, 2.2, 3.1, or
+      3.2), or none
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Type of inspection certificate according to EN 10204 (2.1, 2.2, 3.1,
+          or 3.2), or none
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TypeOfInspectionCertificate
+  id: https://admin-shell.io/idta/en18065materialdata/CertificateOfAnalysis/TypeOfInspectionCertificate/1/0
+  idShort: TypeOfInspectionCertificate
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Documentation for the certificate of analysis
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Documentation for the certificate of analysis
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Documentation
+  id: https://admin-shell.io/idta/en18065materialdata/CertificateOfAnalysis/Documentation/1/0
+  idShort: Documentation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Content (mass percentage) of the main plastic type in the material
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Content (mass percentage) of the main plastic type in the material
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ContentOfTheMainPlasticType
+  id: https://admin-shell.io/idta/en18065materialdata/ContentOfTheMainPlasticType/1/0
+  idShort: ContentOfTheMainPlasticType
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Percentage confidence level of the certificate of analysis (CEN/TS 16010,
+      CEN/TS 16011 - as explained in sec. 4.5.3 of EN 18065)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Percentage confidence level of the certificate of analysis (CEN/TS 16010,
+          CEN/TS 16011 - as explained in sec. 4.5.3 of EN 18065)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PercentConfidenceOfCertificateOfAnalysis
+  id: https://admin-shell.io/idta/en18065materialdata/PercentConfidenceOfCertificateOfAnalysis/1/0
+  idShort: PercentConfidenceOfCertificateOfAnalysis
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Coefficient of variation with respect to the certificate of analysis (CEN/TS
+      16010, CEN/TS 16011 - as explained in sec. 4.5.3 of EN 18065)
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Coefficient of variation with respect to the certificate of analysis
+          (CEN/TS 16010, CEN/TS 16011 - as explained in sec. 4.5.3 of EN 18065)
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: CoefficientOfVariationWRTCertificateOfAnalysis
+  id: https://admin-shell.io/idta/en18065materialdata/CoefficientOfVariationWRTCertificateOfAnalysis/1/0
+  idShort: CoefficientOfVariationWRTCertificateOfAnalysis
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Stabilizers, plasticizers, flame retardants, etc.
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Stabilizers, plasticizers, flame retardants, etc.
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PresenceOfModifyingAdditives
+  id: https://admin-shell.io/idta/en18065materialdata/PresenceOfModifyingAdditives/1/0
+  idShort: PresenceOfModifyingAdditives
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Modifying additive
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Modifying additive
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ModifyingAdditive
+  id: https://admin-shell.io/idta/en18065materialdata/PresenceOfModifyingAdditives/ModifyingAdditive/1/0
+  idShort: ModifyingAdditive
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Name of the modifying additive
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Name of the modifying additive
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ModifyingAdditiveName
+  id: https://admin-shell.io/idta/en18065materialdata/PresenceOfModifyingAdditives/ModifyingAdditive/ModifyingAdditiveName/1/0
+  idShort: ModifyingAdditiveName
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: CAS number of the modifying additive
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: CAS number of the modifying additive
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ModifyingAdditiveCASNumber
+  id: https://admin-shell.io/idta/en18065materialdata/PresenceOfModifyingAdditives/ModifyingAdditive/ModifyingAdditiveCASNumber/1/0
+  idShort: ModifyingAdditiveCASNumber
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Original use of the material: what is it derived from, how has it been
+      processed, and what was it in contact with?'
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Original use of the material: what is it derived from, how has it been
+          processed, and what was it in contact with?'
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: OriginalUseOfMaterial
+  id: https://admin-shell.io/idta/en18065materialdata/OriginalUseOfMaterial/1/0
+  idShort: OriginalUseOfMaterial
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Technology for the conversion of waste-derived feedstock for recycling
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Technology for the conversion of waste-derived feedstock for recycling
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: RecyclingFeedstockConversionTechnology
+  id: https://admin-shell.io/idta/en18065materialdata/OriginalUseOfMaterial/RecyclingFeedstockConversionTechnology/1/0
+  idShort: RecyclingFeedstockConversionTechnology
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Group of physical and chemical property characteristics of the plastic
+          waste material (e.g. viscosity, density, mechanical values) as specified
+          in EN 18065
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: PropertyCharacteristics
+  id: https://admin-shell.io/idta/en18065materialdata/PropertyCharacteristics/1/0
+  idShort: PropertyCharacteristics
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Measurements of viscosity (MVR/ MFR, IV, VN) - according to EN ISO 1133
+      series, EN ISO 307, or EN ISO 1628 series
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Measurements of viscosity (MVR/ MFR, IV, VN) - according to EN ISO 1133
+          series, EN ISO 307, or EN ISO 1628 series
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Viscosity
+  id: https://admin-shell.io/idta/en18065materialdata/Viscosity/1/0
+  idShort: Viscosity
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: This is the measured value of the sensor output
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: This is the measured value of the sensor output
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MeasuredValue
+  id: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+  idShort: MeasuredValue
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The value of the of measured sensor output
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The value of the of measured sensor output
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Value
+  id: https://admin-shell.io/idta/measurementvalue/value/1/0
+  idShort: Value
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: The unit of the measured value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: The unit of the measured value
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Unit
+  id: 0112/2///62720#UBA000
+  idShort: Unit
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Kind of measured value
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Kind of measured value
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Kind
+  id: 0112/2///62683#ACI144
+  idShort: Kind
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Measurements of ash content - according to EN ISO 3451 series, or EN ISO
+      1172
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Measurements of ash content - according to EN ISO 3451 series, or EN
+          ISO 1172
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: AshContent
+  id: https://admin-shell.io/idta/en18065materialdata/AshContent/1/0
+  idShort: AshContent
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Measurements of residual moisture content - according to EN ISO 15512, ASTM
+      D6980-17, EN 12099, or EN 15348, Annex B
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Measurements of residual moisture content - according to EN ISO 15512,
+          ASTM D6980-17, EN 12099, or EN 15348, Annex B
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ResidualHumidity
+  id: https://admin-shell.io/idta/en18065materialdata/ResidualHumidity/1/0
+  idShort: ResidualHumidity
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Measurements of density - according to EN ISO 1183 series
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Measurements of density - according to EN ISO 1183 series
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Density
+  id: https://admin-shell.io/idta/en18065materialdata/Density/1/0
+  idShort: Density
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Measurements of bulk density - according to EN ISO 60 or ASTM D1895, Method
+      C, EN 15345, Annex A, or EN 15342, Annex A
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Measurements of bulk density - according to EN ISO 60 or ASTM D1895,
+          Method C, EN 15345, Annex A, or EN 15342, Annex A
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: BulkDensity
+  id: https://admin-shell.io/idta/en18065materialdata/BulkDensity/1/0
+  idShort: BulkDensity
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Measurements of particle size distribution - according to EN 15346 Annex
+      D, EN 15348 Annex A, ISO 22498, or ASTM D 1921
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Measurements of particle size distribution - according to EN 15346 Annex
+          D, EN 15348 Annex A, ISO 22498, or ASTM D 1921
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: ParticleSizeDistribution
+  id: https://admin-shell.io/idta/en18065materialdata/ParticleSizeDistribution/1/0
+  idShort: ParticleSizeDistribution
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Measurements of tensile properties - according to EN ISO 527-1, EN ISO 527-2,
+      EN ISO 527-3, or EN ISO 527-4
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Measurements of tensile properties - according to EN ISO 527-1, EN ISO
+          527-2, EN ISO 527-3, or EN ISO 527-4
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: TensileProperties
+  id: https://admin-shell.io/idta/en18065materialdata/TensileProperties/1/0
+  idShort: TensileProperties
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Template collection to capture a list of measurement values
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Template collection to capture a list of measurement values
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MeasuredValues
+  id: https://admin-shell.io/idta/en18065materialdata/MeasuredValues/1/0
+  idShort: MeasuredValues
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Material identification (FTIR or DSC) - using IR (database comparison) or
+      DSC according to EN ISO 11357-1, EN ISO 11357-2, EN ISO 11357-3
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Material identification (FTIR or DSC) - using IR (database comparison)
+          or DSC according to EN ISO 11357-1, EN ISO 11357-2, EN ISO 11357-3
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: MaterialIdentification
+  id: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/1/0
+  idShort: MaterialIdentification
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: 'Material identification - using IR (database comparison) '
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: 'Material identification - using IR (database comparison) '
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: FTIR
+  id: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/FTIR/1/0
+  idShort: FTIR
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Documentation for Fourier-transform infrared (FTIR) material identification,
+          e.g. measurement report, spectra, method, and database comparison
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Documentation
+  id: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/FTIR/Documentation/1/0
+  idShort: Documentation
+  modelType: ConceptDescription
+- description:
+  - language: en
+    text: Material identification - using DSC according to EN ISO 11357-1, EN ISO
+      11357-2, EN ISO 11357-3
+  embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Material identification - using DSC according to EN ISO 11357-1, EN
+          ISO 11357-2, EN ISO 11357-3
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: DSC
+  id: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/DSC/1/0
+  idShort: DSC
+  modelType: ConceptDescription
+- embeddedDataSpecifications:
+  - dataSpecification:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0
+      type: ExternalReference
+    dataSpecificationContent:
+      definition:
+      - language: en
+        text: Documentation for differential scanning calorimetry (DSC) material identification
+          according to EN ISO 11357-1, EN ISO 11357-2, and EN ISO 11357-3
+      modelType: DataSpecificationIec61360
+      preferredName:
+      - language: en
+        text: Documentation
+  id: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/DSC/Documentation/1/0
+  idShort: Documentation
+  modelType: ConceptDescription
+submodels:
+- administration:
+    revision: '0'
+    templateId: https://admin-shell.io/IDTA 02080-1-0
+    version: '1'
+  description:
+  - language: en
+    text: Submodel template for material data enabling classification of plastics
+      according to EN 18065
+  displayName:
+  - language: en
+    text: Material data for classification of plastics according to EN 18065
+  id: https://admin-shell.io/idta/SubmodelTemplate/en18065materialdata/1/0
+  idShort: MaterialDataForEN18065ClassificationOfPlastics
+  kind: Template
+  modelType: Submodel
+  semanticId:
+    keys:
+    - type: Submodel
+      value: https://admin-shell.io/idta/SubmodelTemplate/en18065materialdata/en18065MaterialData/1/0
+    type: ModelReference
+  submodelElements:
+  - description:
+    - language: en
+      text: Data Quality Level (DQL) as per EN 18065
+    displayName:
+    - language: en
+      text: Data quality
+    idShort: DataQuality
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/en18065materialdata/DataQuality/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: DataQualityLevel (DQL) as per DIN EN 18065, Section 4 and elsewhere
+      displayName:
+      - language: en
+        text: Data Quality Level (DQL)
+      idShort: DataQualityLevel
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/DataQualityLevel/1/0
+        type: ExternalReference
+      valueType: xs:string
+  - description:
+    - language: en
+      text: Relevant application-specific standards other than EN 18065
+    displayName:
+    - language: en
+      text: Application-specific standards
+    idShort: ApplicationSpecificStandards
+    modelType: SubmodelElementList
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/en18065materialdata/ApplicationSpecificStandards/1/0
+      type: ExternalReference
+    semanticIdListElement:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+      type: ExternalReference
+    typeValueListElement: Property
+    value:
+    - description:
+      - language: en
+        text: Standard or norm
+      displayName:
+      - language: en
+        text: Application-specific standard
+      idShort: ApplicationSpecificStandard
+      modelType: Property
+      qualifiers:
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+        type: ExternalReference
+      valueType: xs:string
+    valueTypeListElement: xs:string
+  - displayName:
+    - language: en
+      text: Information characteristics
+    idShort: InformationCharacteristics
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/en18065materialdata/InformationCharacteristics/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: Main polymer type according to EN ISO 1043-1 (e.g., PE, PP, PET, ...)
+      displayName:
+      - language: en
+        text: Main material type
+      idShort: MainMaterialType
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '1'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/MainMaterialType/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Packaging of the material (e.g., octabins, bagged goods, bale goods,
+          silo, ...)
+      displayName:
+      - language: en
+        text: Type of packaging
+      idShort: TypeOfPackaging
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '1'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/TypeOfPackaging/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Color of the material determined by visual inspection (e.g., black,
+          natural, white, ...)
+      displayName:
+      - language: en
+        text: Color by visual inspection
+      idShort: ColorByVisualInspection
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '1'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/ColorByVisualInspection/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Physical form of the recyclate (e.g., agglomerate, flake, regrind, regenerate,
+          regranulate, ...)
+      displayName:
+      - language: en
+        text: Form
+      idShort: Form
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '1'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/Form/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Commercial trade name of the recyclate
+      displayName:
+      - language: en
+        text: Trade name
+      idShort: TradeName
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '1'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/TradeName/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Percentage by weight of recycled plastic in the material as calculated
+          according to Section 5.1 of EN 18065
+      displayName:
+      - language: en
+        text: Recycled content
+      idShort: RecycledContent
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '1'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/AllowedRange/1/0
+          type: ExternalReference
+        type: SMT/AllowedRange
+        value: '[0,100]'
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/RecycledContent/1/0
+        type: ExternalReference
+      valueType: xs:decimal
+    - description:
+      - language: en
+        text: Physical segregation, controlled blending, mass balance etc. (with indication,
+          which attribution model has been used pursuant to European or international
+          standard)
+      displayName:
+      - language: en
+        text: Chain of Custody
+      idShort: ChainOfCustody
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/ChainOfCustody/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Attribution model
+        displayName:
+        - language: en
+          text: Attribution model
+        idShort: AttributionModel
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/ChainOfCustody/AttributionModel/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: Relevant European or international norm
+        displayName:
+        - language: en
+          text: Relevant European or international norm
+        idShort: RelevantEuropeanOrInternationalNorm
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/ChainOfCustody/RelevantEuropeanOrInternationalNorm/1/0
+          type: ExternalReference
+        valueType: xs:string
+    - description:
+      - language: en
+        text: Information about a mechanical recycling process, solvent-based process,
+          etc.
+      displayName:
+      - language: en
+        text: Recycling Method
+      idShort: RecyclingMethod
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/RecyclingMethod/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Source of the material (e.g., post-consumer, post-industrial/ pre-consumer,
+          ...)
+      displayName:
+      - language: en
+        text: Source
+      idShort: Source
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/Source/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Types of fillers
+      displayName:
+      - language: en
+        text: Types of fillers
+      idShort: TypesOfFillers
+      modelType: SubmodelElementList
+      orderRelevant: true
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/TypesOfFillers/1/0
+        type: ExternalReference
+      semanticIdListElement:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/TypeOfFiller/1/0
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - description:
+        - language: en
+          text: Types of fillers and mass percentages
+        displayName:
+        - language: en
+          text: Type of filler
+        idShort: TypeOfFiller
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/TypeOfFiller/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Filler type
+          displayName:
+          - language: en
+            text: Filler
+          idShort: Filler
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/en18065materialdata/TypesOfFillers/Filler/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - description:
+          - language: en
+            text: Mass percentage of the filler
+          displayName:
+          - language: en
+            text: Filler Mass Percentage
+          idShort: FillerMassPercentage
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/AllowedRange/1/0
+              type: ExternalReference
+            type: SMT/AllowedRange
+            value: '[0,100]'
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/en18065materialdata/TypesOfFillers/FillerMassPercentage/1/0
+            type: ExternalReference
+          valueType: xs:decimal
+    - description:
+      - language: en
+        text: Batch or lot number for the material
+      displayName:
+      - language: en
+        text: Lot number
+      idShort: LotNumber
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/LotNumber/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Reference to certificate of analysis according to EN 10204:2005, clause
+          3.1
+      displayName:
+      - language: en
+        text: Certificate of analysis
+      idShort: CertificateOfAnalysis
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/CertificateOfAnalysis/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Type of inspection certificate according to EN 10204 (2.1, 2.2, 3.1,
+            or 3.2), or none
+        displayName:
+        - language: en
+          text: Type of Inspection Certificate
+        idShort: TypeOfInspectionCertificate
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/CertificateOfAnalysis/TypeOfInspectionCertificate/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - contentType: application/pdf
+        description:
+        - language: en
+          text: Documentation for the certificate of analysis
+        displayName:
+        - language: en
+          text: Documentation
+        idShort: Documentation
+        modelType: File
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/CertificateOfAnalysis/Documentation/1/0
+          type: ExternalReference
+    - description:
+      - language: en
+        text: Content (mass percentage) of the main plastic type in the material
+      displayName:
+      - language: en
+        text: Content of the main plastic type
+      idShort: ContentOfTheMainPlasticType
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '3'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/AllowedRange/1/0
+          type: ExternalReference
+        type: SMT/AllowedRange
+        value: '[0,100]'
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/ContentOfTheMainPlasticType/1/0
+        type: ExternalReference
+      valueType: xs:decimal
+    - description:
+      - language: en
+        text: Percentage confidence level of the certificate of analysis (CEN/TS 16010,
+          CEN/TS 16011 - as explained in sec. 4.5.3 of EN 18065)
+      displayName:
+      - language: en
+        text: Percent Confidence of certificate of analysis
+      idShort: PercentConfidenceOfCertificateOfAnalysis
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '3'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/AllowedRange/1/0
+          type: ExternalReference
+        type: SMT/AllowedRange
+        value: '[0,100]'
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/PercentConfidenceOfCertificateOfAnalysis/1/0
+        type: ExternalReference
+      valueType: xs:decimal
+    - description:
+      - language: en
+        text: Coefficient of variation with respect to the certificate of analysis
+          (CEN/TS 16010, CEN/TS 16011 - as explained in sec. 4.5.3 of EN 18065)
+      displayName:
+      - language: en
+        text: Coefficient of variation with respect to the certificate of analysis
+      idShort: CoefficientOfVariationWRTCertificateOfAnalysis
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '3'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/AllowedRange/1/0
+          type: ExternalReference
+        type: SMT/AllowedRange
+        value: '[0,100]'
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/CoefficientOfVariationWRTCertificateOfAnalysis/1/0
+        type: ExternalReference
+      valueType: xs:decimal
+    - description:
+      - language: en
+        text: Stabilizers, plasticizers, flame retardants, etc.
+      displayName:
+      - language: en
+        text: Presence of Modifying Additives
+      idShort: PresenceOfModifyingAdditives
+      modelType: SubmodelElementList
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/PresenceOfModifyingAdditives/1/0
+        type: ExternalReference
+      semanticIdListElement:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/PresenceOfModifyingAdditives/ModifyingAdditive/1/0
+        type: ExternalReference
+      typeValueListElement: SubmodelElementCollection
+      value:
+      - description:
+        - language: en
+          text: Modifying additive
+        displayName:
+        - language: en
+          text: Modifying additive
+        idShort: ModifyingAdditive
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToMany
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/PresenceOfModifyingAdditives/ModifyingAdditive/1/0
+          type: ExternalReference
+        value:
+        - description:
+          - language: en
+            text: Name of the modifying additive
+          displayName:
+          - language: en
+            text: Modifying additive name
+          idShort: ModifyingAdditiveName
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/en18065materialdata/PresenceOfModifyingAdditives/ModifyingAdditive/ModifyingAdditiveName/1/0
+            type: ExternalReference
+          valueType: xs:string
+        - description:
+          - language: en
+            text: CAS number of the modifying additive
+          displayName:
+          - language: en
+            text: Modifying additive CAS number
+          idShort: ModifyingAdditiveCASNumber
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/en18065materialdata/PresenceOfModifyingAdditives/ModifyingAdditive/ModifyingAdditiveCASNumber/1/0
+            type: ExternalReference
+          valueType: xs:string
+    - description:
+      - language: en
+        text: 'Original use of the material: what is it derived from, how has it been
+          processed, and what was it in contact with?'
+      displayName:
+      - language: en
+        text: Original use of the material
+      idShort: OriginalUseOfMaterial
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '4'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/OriginalUseOfMaterial/1/0
+        type: ExternalReference
+      valueType: xs:string
+    - description:
+      - language: en
+        text: Technology for the conversion of waste-derived feedstock for recycling
+      displayName:
+      - language: en
+        text: Recycling feedstock conversion technology
+      idShort: RecyclingFeedstockConversionTechnology
+      modelType: Property
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '4'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/OriginalUseOfMaterial/RecyclingFeedstockConversionTechnology/1/0
+        type: ExternalReference
+      valueType: xs:string
+  - displayName:
+    - language: en
+      text: Property characteristics
+    idShort: PropertyCharacteristics
+    modelType: SubmodelElementCollection
+    qualifiers:
+    - kind: TemplateQualifier
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+        type: ExternalReference
+      type: SMT/Cardinality
+      value: ZeroToOne
+      valueType: xs:string
+    semanticId:
+      keys:
+      - type: GlobalReference
+        value: https://admin-shell.io/idta/en18065materialdata/PropertyCharacteristics/1/0
+      type: ExternalReference
+    value:
+    - description:
+      - language: en
+        text: Measurements of viscosity (MVR/ MFR, IV, VN) - according to EN ISO 1133
+          series, EN ISO 307, or EN ISO 1628 series
+      displayName:
+      - language: en
+        text: Viscosity measurements
+      idShort: Viscosity
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '1'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/Viscosity/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Standard or norm
+        displayName:
+        - language: en
+          text: Application-specific standard
+        idShort: StandardOrNorm
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: This is the measured value of the sensor output
+        displayName:
+        - language: en
+          text: Measured Value
+        idShort: MeasuredValue
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+          type: ExternalReference
+        value:
+        - category: VARIABLE
+          description:
+          - language: en
+            text: The value of the of measured sensor output
+          displayName:
+          - language: en
+            text: Value
+          idShort: Value
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/measurementvalue/value/1/0
+            type: ExternalReference
+          value: '17.356'
+          valueType: xs:float
+        - category: PARAMETER
+          description:
+          - language: en
+            text: The unit of the measured value
+          displayName:
+          - language: en
+            text: Unit
+          idShort: Unit
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62720#UBA000
+            type: ExternalReference
+          value: m
+          valueType: xs:string
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Kind of measured value
+          displayName:
+          - language: en
+            text: Kind
+          idShort: Kind
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          value: Distance
+          valueType: xs:string
+    - description:
+      - language: en
+        text: Measurements of ash content - according to EN ISO 3451 series, or EN
+          ISO 1172
+      displayName:
+      - language: en
+        text: Ash content measurements
+      idShort: AshContent
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/AshContent/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Standard or norm
+        displayName:
+        - language: en
+          text: Application-specific standard
+        idShort: StandardOrNorm
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: This is the measured value of the sensor output
+        displayName:
+        - language: en
+          text: Measured Value
+        idShort: MeasuredValue
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+          type: ExternalReference
+        value:
+        - category: VARIABLE
+          description:
+          - language: en
+            text: The value of the of measured sensor output
+          displayName:
+          - language: en
+            text: Value
+          idShort: Value
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/measurementvalue/value/1/0
+            type: ExternalReference
+          value: '17.356'
+          valueType: xs:float
+        - category: PARAMETER
+          description:
+          - language: en
+            text: The unit of the measured value
+          displayName:
+          - language: en
+            text: Unit
+          idShort: Unit
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62720#UBA000
+            type: ExternalReference
+          value: m
+          valueType: xs:string
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Kind of measured value
+          displayName:
+          - language: en
+            text: Kind
+          idShort: Kind
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          value: Distance
+          valueType: xs:string
+    - description:
+      - language: en
+        text: Measurements of residual moisture content - according to EN ISO 15512,
+          ASTM D6980-17, EN 12099, or EN 15348, Annex B
+      displayName:
+      - language: en
+        text: Residual moisture content measurements
+      idShort: ResidualHumidity
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/ResidualHumidity/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Standard or norm
+        displayName:
+        - language: en
+          text: Application-specific standard
+        idShort: StandardOrNorm
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: This is the measured value of the sensor output
+        displayName:
+        - language: en
+          text: Measured Value
+        idShort: MeasuredValue
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+          type: ExternalReference
+        value:
+        - category: VARIABLE
+          description:
+          - language: en
+            text: The value of the of measured sensor output
+          displayName:
+          - language: en
+            text: Value
+          idShort: Value
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/measurementvalue/value/1/0
+            type: ExternalReference
+          value: '17.356'
+          valueType: xs:float
+        - category: PARAMETER
+          description:
+          - language: en
+            text: The unit of the measured value
+          displayName:
+          - language: en
+            text: Unit
+          idShort: Unit
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62720#UBA000
+            type: ExternalReference
+          value: m
+          valueType: xs:string
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Kind of measured value
+          displayName:
+          - language: en
+            text: Kind
+          idShort: Kind
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          value: Distance
+          valueType: xs:string
+    - description:
+      - language: en
+        text: Measurements of density - according to EN ISO 1183 series
+      displayName:
+      - language: en
+        text: Density measurements
+      idShort: Density
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '2'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/Density/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Standard or norm
+        displayName:
+        - language: en
+          text: Application-specific standard
+        idShort: StandardOrNorm
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: This is the measured value of the sensor output
+        displayName:
+        - language: en
+          text: Measured Value
+        idShort: MeasuredValue
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+          type: ExternalReference
+        value:
+        - category: VARIABLE
+          description:
+          - language: en
+            text: The value of the of measured sensor output
+          displayName:
+          - language: en
+            text: Value
+          idShort: Value
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/measurementvalue/value/1/0
+            type: ExternalReference
+          value: '17.356'
+          valueType: xs:float
+        - category: PARAMETER
+          description:
+          - language: en
+            text: The unit of the measured value
+          displayName:
+          - language: en
+            text: Unit
+          idShort: Unit
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62720#UBA000
+            type: ExternalReference
+          value: m
+          valueType: xs:string
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Kind of measured value
+          displayName:
+          - language: en
+            text: Kind
+          idShort: Kind
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          value: Distance
+          valueType: xs:string
+    - description:
+      - language: en
+        text: Measurements of bulk density - according to EN ISO 60 or ASTM D1895,
+          Method C, EN 15345, Annex A, or EN 15342, Annex A
+      displayName:
+      - language: en
+        text: Bulk density measurements
+      idShort: BulkDensity
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '3'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/BulkDensity/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Standard or norm
+        displayName:
+        - language: en
+          text: Application-specific standard
+        idShort: StandardOrNorm
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: This is the measured value of the sensor output
+        displayName:
+        - language: en
+          text: Measured Value
+        idShort: MeasuredValue
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+          type: ExternalReference
+        value:
+        - category: VARIABLE
+          description:
+          - language: en
+            text: The value of the of measured sensor output
+          displayName:
+          - language: en
+            text: Value
+          idShort: Value
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/measurementvalue/value/1/0
+            type: ExternalReference
+          value: '17.356'
+          valueType: xs:float
+        - category: PARAMETER
+          description:
+          - language: en
+            text: The unit of the measured value
+          displayName:
+          - language: en
+            text: Unit
+          idShort: Unit
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62720#UBA000
+            type: ExternalReference
+          value: m
+          valueType: xs:string
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Kind of measured value
+          displayName:
+          - language: en
+            text: Kind
+          idShort: Kind
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          value: Distance
+          valueType: xs:string
+    - description:
+      - language: en
+        text: Measurements of particle size distribution - according to EN 15346 Annex
+          D, EN 15348 Annex A, ISO 22498, or ASTM D 1921
+      displayName:
+      - language: en
+        text: Particle size distribution measurements
+      idShort: ParticleSizeDistribution
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '4'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/ParticleSizeDistribution/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Standard or norm
+        displayName:
+        - language: en
+          text: Application-specific standard
+        idShort: StandardOrNorm
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+          type: ExternalReference
+        valueType: xs:string
+      - description:
+        - language: en
+          text: This is the measured value of the sensor output
+        displayName:
+        - language: en
+          text: Measured Value
+        idShort: MeasuredValue
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+          type: ExternalReference
+        value:
+        - category: VARIABLE
+          description:
+          - language: en
+            text: The value of the of measured sensor output
+          displayName:
+          - language: en
+            text: Value
+          idShort: Value
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/measurementvalue/value/1/0
+            type: ExternalReference
+          value: '17.356'
+          valueType: xs:float
+        - category: PARAMETER
+          description:
+          - language: en
+            text: The unit of the measured value
+          displayName:
+          - language: en
+            text: Unit
+          idShort: Unit
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62720#UBA000
+            type: ExternalReference
+          value: m
+          valueType: xs:string
+        - category: PARAMETER
+          description:
+          - language: en
+            text: Kind of measured value
+          displayName:
+          - language: en
+            text: Kind
+          idShort: Kind
+          modelType: Property
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          supplementalSemanticIds:
+          - keys:
+            - type: GlobalReference
+              value: 0112/2///62683#ACI144
+            type: ExternalReference
+          value: Distance
+          valueType: xs:string
+    - description:
+      - language: en
+        text: Measurements of tensile properties - according to EN ISO 527-1, EN ISO
+          527-2, EN ISO 527-3, or EN ISO 527-4
+      displayName:
+      - language: en
+        text: Tensile properties measurements
+      idShort: TensileProperties
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '4'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/TensileProperties/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: Template collection to capture a list of measurement values
+        displayName:
+        - language: en
+          text: Measured Values
+        idShort: MeasuredValues
+        modelType: SubmodelElementList
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: One
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/MeasuredValues/1/0
+          type: ExternalReference
+        semanticIdListElement:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+          type: ExternalReference
+        typeValueListElement: SubmodelElementCollection
+        value:
+        - description:
+          - language: en
+            text: This is the measured value of the sensor output
+          displayName:
+          - language: en
+            text: Measured Value
+          idShort: MeasuredValue
+          modelType: SubmodelElementCollection
+          qualifiers:
+          - type: SMT/Cardinality
+            value: One
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/measurementvalue/measuredvalue/1/0
+            type: ExternalReference
+          value:
+          - category: VARIABLE
+            description:
+            - language: en
+              text: The value of the of measured sensor output
+            displayName:
+            - language: en
+              text: Value
+            idShort: Value
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/idta/measurementvalue/value/1/0
+              type: ExternalReference
+            value: '17.356'
+            valueType: xs:float
+          - category: PARAMETER
+            description:
+            - language: en
+              text: The unit of the measured value
+            displayName:
+            - language: en
+              text: Unit
+            idShort: Unit
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0112/2///62720#UBA000
+              type: ExternalReference
+            value: m
+            valueType: xs:string
+          - category: PARAMETER
+            description:
+            - language: en
+              text: Kind of measured value
+            displayName:
+            - language: en
+              text: Kind
+            idShort: Kind
+            modelType: Property
+            qualifiers:
+            - kind: TemplateQualifier
+              semanticId:
+                keys:
+                - type: GlobalReference
+                  value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+                type: ExternalReference
+              type: SMT/Cardinality
+              value: One
+              valueType: xs:string
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: 0112/2///62683#ACI144
+              type: ExternalReference
+            supplementalSemanticIds:
+            - keys:
+              - type: GlobalReference
+                value: 0112/2///62683#ACI144
+              type: ExternalReference
+            value: Distance
+            valueType: xs:string
+      - description:
+        - language: en
+          text: Standard or norm
+        displayName:
+        - language: en
+          text: Application-specific standard
+        idShort: StandardOrNorm
+        modelType: Property
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/StandardOrNorm/1/0
+          type: ExternalReference
+        valueType: xs:string
+    - description:
+      - language: en
+        text: Material identification (FTIR or DSC) - using IR (database comparison)
+          or DSC according to EN ISO 11357-1, EN ISO 11357-2, EN ISO 11357-3
+      displayName:
+      - language: en
+        text: Material identification
+      idShort: MaterialIdentification
+      modelType: SubmodelElementCollection
+      qualifiers:
+      - kind: ConceptQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/en18065materialdata/RequiredAtDQL
+          type: ExternalReference
+        type: RequiredAtDQL
+        value: '4'
+        valueType: xs:positiveInteger
+      - kind: TemplateQualifier
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+          type: ExternalReference
+        type: SMT/Cardinality
+        value: ZeroToOne
+        valueType: xs:string
+      semanticId:
+        keys:
+        - type: GlobalReference
+          value: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/1/0
+        type: ExternalReference
+      value:
+      - description:
+        - language: en
+          text: 'Material identification - using IR (database comparison) '
+        displayName:
+        - language: en
+          text: FTIR
+        idShort: FTIR
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/FTIR/1/0
+          type: ExternalReference
+        value:
+        - contentType: application/pdf
+          displayName:
+          - language: en
+            text: Documentation
+          idShort: Documentation
+          modelType: File
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: ZeroToOne
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/FTIR/Documentation/1/0
+            type: ExternalReference
+      - description:
+        - language: en
+          text: Material identification - using DSC according to EN ISO 11357-1, EN
+            ISO 11357-2, EN ISO 11357-3
+        displayName:
+        - language: en
+          text: DSC
+        idShort: DSC
+        modelType: SubmodelElementCollection
+        qualifiers:
+        - kind: TemplateQualifier
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+            type: ExternalReference
+          type: SMT/Cardinality
+          value: ZeroToOne
+          valueType: xs:string
+        semanticId:
+          keys:
+          - type: GlobalReference
+            value: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/DSC/1/0
+          type: ExternalReference
+        value:
+        - contentType: application/pdf
+          displayName:
+          - language: en
+            text: Documentation
+          idShort: Documentation
+          modelType: File
+          qualifiers:
+          - kind: TemplateQualifier
+            semanticId:
+              keys:
+              - type: GlobalReference
+                value: https://admin-shell.io/SubmodelTemplates/Cardinality/1/0
+              type: ExternalReference
+            type: SMT/Cardinality
+            value: OneToMany
+            valueType: xs:string
+          semanticId:
+            keys:
+            - type: GlobalReference
+              value: https://admin-shell.io/idta/en18065materialdata/MaterialIdentification/DSC/Documentation/1/0
+            type: ExternalReference
